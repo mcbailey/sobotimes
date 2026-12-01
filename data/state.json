@@ -4462,6 +4462,36 @@
       "processed_at": "2026-11-25T20:41:27Z",
       "prompt_version": "2026-10-16",
       "last_error": null
+    },
+    "Ga1M-0Ym1Dc": {
+      "id": "Ga1M-0Ym1Dc",
+      "title": "Governance Study",
+      "description": "",
+      "published_at": "2026-11-30T23:32:49Z",
+      "duration_s": null,
+      "live": "live",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-01T00:23:11Z",
+      "week": "2026-11-30"
+    },
+    "tffuQc1dN4k": {
+      "id": "tffuQc1dN4k",
+      "title": "Personnel Board 11/30/26",
+      "description": "",
+      "published_at": "2026-11-30T13:26:34Z",
+      "duration_s": 1998,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 1,
+      "discovered_at": "2026-12-01T00:23:11Z",
+      "meeting_date": "2026-11-30",
+      "week": "2026-11-30",
+      "last_error": "static processing: interaction failed: There was a problem processing your request. You will only be charged for tokens successfully generated. (PERMISSION_DENIED)"
     }
   },
   "usage": {
@@ -4848,13 +4878,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-11-30": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-11-29T19:33:44Z",
-    "discovered": 26,
+    "at": "2026-12-01T00:23:02Z",
+    "discovered": 27,
     "summarized": 0,
     "refreshed": 0,
-    "errors": 0
+    "errors": 1
   }
 }
