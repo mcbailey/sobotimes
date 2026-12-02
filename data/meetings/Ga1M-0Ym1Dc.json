@@ -1,0 +1,119 @@
+{
+  "video": {
+    "id": "Ga1M-0Ym1Dc",
+    "title": "Governance Study",
+    "published_at": "2026-11-30T23:32:49Z",
+    "duration_s": 4836
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Select Board",
+    "meeting_date": "2026-11-30",
+    "headline": "A town governance consultant presented preliminary findings recommending committee consolidation, streamlined administrative operations, and stronger strategic focus for the Select Board.",
+    "summary": "Consultant Bill Keegan hosted the second public listening session on Southborough's governance study to gather resident and staff feedback ahead of his final report. Keegan highlighted challenges including an aged governance structure, a 25 percent vacancy rate across town committees, and an overloaded Town Administrator role. Residents and town staff shared perspectives on committee autonomy, volunteer recruitment, departmental consolidation, and maintaining town services. The draft governance report and five-year implementation plan are scheduled for presentation to the Select Board on December 15.",
+    "topics": [
+      {
+        "title": "Governance study preliminary findings and recommendations overview",
+        "category": "Town administration",
+        "importance": "high",
+        "summary": "Consultant Bill Keegan summarized preliminary observations from months of interviews and data collection across Southborough government. He noted that the town operates under an aged, linear governance model dating back over a century, resulting in siloed communications, administrative bottlenecks, and difficulty staffing dozens of volunteer committees. His upcoming recommendations will propose consolidating similar committees, grouping municipal administrative functions, establishing performance management goals, and redirecting the Select Board away from routine operations toward long-range strategic policy.",
+        "key_details": [
+          "Committees across town currently experience an average vacancy rate of approximately 25 percent.",
+          "The Town Administrator role is overloaded with too many direct reports handling daily operational tasks.",
+          "The recommendations will propose a five-year implementation plan, with initial administrative adjustments planned within the first six months.",
+          "The final draft report is scheduled for presentation to the Select Board on December 15."
+        ],
+        "outcome": "Draft report will be completed and presented to the Select Board on December 15.",
+        "why_it_matters": "The study could lead to structural reorganization of town departments, consolidation of citizen boards and committees, and changes in how municipal services are delivered and managed.",
+        "start_seconds": 1,
+        "end_seconds": null
+      },
+      {
+        "title": "Public feedback on committee structure, staffing, and municipal operations",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "Residents, committee members, and municipal staff offered feedback and questioned the consultant regarding his methodology and emerging recommendations. Topics included the outreach process for committee surveys, the potential impact of consolidating specialized committees, town staff workload from committee requests, school capital maintenance, and regional service sharing. Keegan clarified that the study focuses on high-level organizational structure rather than evaluating individual employee jobs, emphasizing improved interdepartmental communication.",
+        "key_details": [
+          "A committee survey sent out in September received strong participation, though some members reported not receiving it directly.",
+          "Participants debated whether statutory and advisory committees can be effectively merged without losing essential local knowledge.",
+          "Attendees raised concerns about Select Board involvement in day-to-day administrative matters rather than broad policy.",
+          "Keegan confirmed he held an all-inclusive meeting with department heads and is holding follow-up interviews with individual officials."
+        ],
+        "outcome": "Feedback will be incorporated into the draft report and five-year implementation roadmap.",
+        "why_it_matters": null,
+        "start_seconds": 974,
+        "end_seconds": null
+      }
+    ],
+    "votes": [],
+    "public_comment": [
+      {
+        "summary": "A member of the Taxation Aid Committee discussed the difficulty of navigating multiple tax relief avenues across different boards and noted that some committees are created by specific bylaws.",
+        "start_seconds": 974
+      },
+      {
+        "summary": "A resident questioned how the committee survey was distributed, how many stakeholder interviews were conducted, and requested clear comparisons between the current and proposed organizational charts.",
+        "start_seconds": 1205
+      },
+      {
+        "summary": "A former member of the Select Board and School Committee raised concerns about the Select Board interfering in administrative affairs, staff overload, and late warrant articles at Town Meeting.",
+        "start_seconds": 2146
+      },
+      {
+        "summary": "A remote resident noted poor room microphone audio for remote listeners.",
+        "start_seconds": 2431
+      },
+      {
+        "summary": "A remote resident cautioned against consolidating departments without analyzing individual employee roles, emphasizing school facility capital needs and town zoning enforcement.",
+        "start_seconds": 2520
+      },
+      {
+        "summary": "A resident asked whether an all-inclusive meeting had occurred with department heads and how interdepartmental communication would be fostered under the proposed model.",
+        "start_seconds": 3141
+      },
+      {
+        "summary": "A resident asked about evaluating town committee charges and whether existing surveys could be used in the study.",
+        "start_seconds": 3331
+      },
+      {
+        "summary": "A town employee asked whether the study addressed committees overreaching into staff core duties and inquired about typical adoption rates for similar town governance recommendations.",
+        "start_seconds": 3776
+      },
+      {
+        "summary": "A former Select Board member spoke in favor of the governance review, stating that past boards spent excessive time on minor administrative details rather than strategic priorities due to siloed town structures.",
+        "start_seconds": 4695
+      }
+    ],
+    "upcoming": [
+      {
+        "what": "Presentation of the draft governance assessment report and five-year plan to the Select Board",
+        "when": "December 15, 2026"
+      }
+    ],
+    "caveats": "Remote participants experienced intermittent audio issues early in the comment period until in-room seating adjustments were made."
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-02T09:29:56Z",
+  "usage": {
+    "total_tokens": 189173,
+    "total_input_tokens": 185695,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 184724
+      },
+      {
+        "modality": "text",
+        "tokens": 971
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1340,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 2138,
+    "initial_input_tokens": 185695
+  }
+}

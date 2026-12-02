@@ -1,0 +1,133 @@
+{
+  "video": {
+    "id": "tffuQc1dN4k",
+    "title": "Personnel Board 11/30/26",
+    "published_at": "2026-11-30T13:26:34Z",
+    "duration_s": 1988
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Personnel Board",
+    "meeting_date": "2026-11-30",
+    "headline": "The Personnel Board approved $925 for municipal finance training and reviewed next steps for 14 salary study reconsideration requests.",
+    "summary": "At a brief morning meeting, the Personnel Board voted to approve $925 for staff professional development in municipal finance. The board received an update on the ongoing MGT salary study, noting that 14 employee reconsideration requests were received by the deadline and are currently under review. Members also reviewed a recent staff transfer and tentatively scheduled their next meeting for early January.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The board called the meeting to order and approved the minutes of the October 30 meeting with corrections to name spelling and phrasing regarding Cindy McLeod. No public comments were offered.",
+        "key_details": [
+          "October 30 minutes approved with corrections.",
+          "No public comments were submitted."
+        ],
+        "outcome": "Minutes approved.",
+        "why_it_matters": null,
+        "start_seconds": 994,
+        "end_seconds": null
+      },
+      {
+        "title": "Employee transition report",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "Staff reported that Lisa Novello transitioned from a part-time role in the Recreation Department to a full-time position as primary business administrator in Youth and Family Services.",
+        "key_details": [
+          "Employee: Lisa Novello.",
+          "Moved from part-time Recreation to full-time Youth and Family Services."
+        ],
+        "outcome": "Information noted.",
+        "why_it_matters": null,
+        "start_seconds": 1244,
+        "end_seconds": null
+      },
+      {
+        "title": "MGT salary study status update",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "The board reviewed a memorandum from consultant Katie regarding the townwide salary study. A total of 14 employee reconsideration requests were submitted by the November 24 deadline. A working group consisting of the consultant, Town Administrator Mark Purple, and board member Doriann Jasinski will review the requests the week of December 14 before bringing recommendations to the full board.",
+        "key_details": [
+          "14 reconsideration requests received prior to the November 24 deadline.",
+          "Review team meets the week of December 14.",
+          "Consultant and working group recommendations will be presented to the board in early January."
+        ],
+        "outcome": "Update received; recommendations expected in January.",
+        "why_it_matters": null,
+        "start_seconds": 1283,
+        "end_seconds": null
+      },
+      {
+        "title": "Professional development funding request for Chris Creamer",
+        "category": "Budget & taxes",
+        "importance": "low",
+        "summary": "The board considered and approved a request to fund attendance for Chris Creamer in the MMA Suffolk University Certificate in Municipal Finance program. The five-session online program will run on Fridays in March.",
+        "key_details": [
+          "Applicant: Chris Creamer.",
+          "Cost: $925 funded from the board's professional development budget.",
+          "Program: MMA Suffolk University Certificate in Municipal Finance held over five Fridays in March."
+        ],
+        "outcome": "Approved unanimously (4-0).",
+        "why_it_matters": null,
+        "start_seconds": 1505,
+        "end_seconds": null
+      },
+      {
+        "title": "Meeting schedule planning",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "Members discussed whether to hold a regular December meeting and decided instead to tentatively plan for a meeting on January 7, pending consultant availability, to review the salary study reconsideration findings.",
+        "key_details": [
+          "December meeting bypassed due to the holidays and review timelines.",
+          "Target next meeting date tentatively set for January 7, 2027."
+        ],
+        "outcome": "Meeting tentatively set for January 7, 2027.",
+        "why_it_matters": null,
+        "start_seconds": 1635,
+        "end_seconds": null
+      }
+    ],
+    "votes": [
+      {
+        "motion": "Approve $925 from the Personnel Board budget for Chris Creamer to attend the MMA Suffolk University Municipal Finance Certificate program.",
+        "result": "passed",
+        "tally": "4-0",
+        "start_seconds": 1601
+      }
+    ],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "Working group review of 14 salary study reconsideration requests",
+        "when": "Week of December 14"
+      },
+      {
+        "what": "Next Personnel Board meeting to review salary study reconsideration recommendations",
+        "when": "January 7, 2027 (tentative)"
+      }
+    ],
+    "caveats": "The start of the recording (first 16 minutes) contains technical difficulties and pre-meeting conversation prior to the formal call to order."
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-02T09:31:21Z",
+  "usage": {
+    "total_tokens": 78505,
+    "total_input_tokens": 76867,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 981
+      },
+      {
+        "modality": "video",
+        "tokens": 75886
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1214,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 424,
+    "initial_input_tokens": 76867
+  }
+}

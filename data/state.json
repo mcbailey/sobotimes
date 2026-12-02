@@ -4468,30 +4468,65 @@
       "title": "Governance Study",
       "description": "",
       "published_at": "2026-11-30T23:32:49Z",
-      "duration_s": null,
-      "live": "live",
-      "status": "queued",
+      "duration_s": 4836,
+      "live": "none",
+      "status": "done",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
       "attempts": 0,
       "discovered_at": "2026-12-01T00:23:11Z",
-      "week": "2026-11-30"
+      "week": "2026-11-30",
+      "meeting_date": "2026-11-30",
+      "processed_at": "2026-12-02T09:29:56Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
     },
     "tffuQc1dN4k": {
       "id": "tffuQc1dN4k",
       "title": "Personnel Board 11/30/26",
       "description": "",
       "published_at": "2026-11-30T13:26:34Z",
-      "duration_s": 1998,
+      "duration_s": 1988,
       "live": "none",
-      "status": "queued",
+      "status": "done",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
       "attempts": 1,
       "discovered_at": "2026-12-01T00:23:11Z",
       "meeting_date": "2026-11-30",
       "week": "2026-11-30",
-      "last_error": "static processing: interaction failed: There was a problem processing your request. You will only be charged for tokens successfully generated. (PERMISSION_DENIED)"
+      "last_error": null,
+      "processed_at": "2026-12-02T09:31:21Z",
+      "prompt_version": "2026-10-16"
+    },
+    "Hc8F1ogVWCA": {
+      "id": "Hc8F1ogVWCA",
+      "title": "Test",
+      "description": "",
+      "published_at": "2026-12-01T19:35:44Z",
+      "duration_s": 34,
+      "live": "none",
+      "status": "not_meeting",
+      "reason": "Gemini reported this is not a public meeting",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-02T09:28:19Z",
+      "week": "2026-11-30"
+    },
+    "MOA__Mw8Dtg": {
+      "id": "MOA__Mw8Dtg",
+      "title": "Northborough and Combined School Committee Meeting / December 2, 2026",
+      "description": "Meeting Agenda: \nhttps://www.northboroughma.gov/sites/g/files/vyhlif12221/f/agendas/final_combined_meeting_agenda_2026_12_02.pdf",
+      "published_at": "2026-12-01T23:29:01Z",
+      "duration_s": null,
+      "live": "upcoming",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCWOnY_sfze_J5tIE6lkVy7w",
+      "attempts": 0,
+      "discovered_at": "2026-12-02T09:28:21Z",
+      "meeting_date": "2026-12-02",
+      "week": "2026-11-30"
     }
   },
   "usage": {
@@ -4886,13 +4921,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-02": {
+      "video_minutes": 115,
+      "calls": 10,
+      "input_tokens": 354823,
+      "output_tokens": 7065,
+      "thought_tokens": 20134,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-01T00:23:02Z",
+    "at": "2026-12-02T09:28:18Z",
     "discovered": 27,
-    "summarized": 0,
+    "summarized": 3,
     "refreshed": 0,
-    "errors": 1
+    "errors": 0
   }
 }

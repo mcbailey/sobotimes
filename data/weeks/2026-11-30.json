@@ -1,0 +1,63 @@
+{
+  "headline": "A governance consultant presented preliminary findings recommending committee consolidation and operational restructuring in Southborough, while the Personnel Board advanced its ongoing salary study.",
+  "synopsis": "A consultant presented preliminary findings from Southborough's governance study at a Select Board listening session, proposing committee consolidations and a reduced operational load for the Town Administrator. Residents and municipal staff provided feedback on committee autonomy, volunteer vacancies, and interdepartmental coordination ahead of the draft report release. Meanwhile, the Personnel Board reviewed 14 employee reconsideration requests received for the townwide salary study, which a working group will evaluate in December. The Personnel Board also voted to approve $925 in municipal finance training funds for an employee.",
+  "highlights": [
+    {
+      "title": "Preliminary findings from town governance study",
+      "why": "Consultant Bill Keegan outlined structural challenges including a 25 percent committee vacancy rate and proposed consolidating committees and streamlining administration.",
+      "body": "Select Board",
+      "importance": "high",
+      "video_id": "Ga1M-0Ym1Dc",
+      "start_seconds": 1
+    },
+    {
+      "title": "Resident and staff feedback on municipal governance",
+      "why": "Participants discussed committee autonomy, staff workloads, and Select Board focus, with input slated for inclusion in a five-year implementation roadmap.",
+      "body": "Select Board",
+      "importance": "medium",
+      "video_id": "Ga1M-0Ym1Dc",
+      "start_seconds": 974
+    },
+    {
+      "title": "Salary study reconsideration requests",
+      "why": "Fourteen employee reconsideration requests were submitted by the November deadline, which a working group will review before making recommendations in January.",
+      "body": "Personnel Board",
+      "importance": "medium",
+      "video_id": "tffuQc1dN4k",
+      "start_seconds": 1283
+    },
+    {
+      "title": "Professional development funding approval",
+      "why": "The board voted 4-0 to approve $925 from its budget for Chris Creamer to attend a municipal finance certificate program.",
+      "body": "Personnel Board",
+      "importance": "low",
+      "video_id": "tffuQc1dN4k",
+      "start_seconds": 1505
+    }
+  ],
+  "looking_ahead": [
+    {
+      "what": "Working group review of 14 salary study reconsideration requests",
+      "when": "Week of December 14",
+      "body": "Personnel Board"
+    },
+    {
+      "what": "Presentation of the draft governance assessment report and five-year plan to the Select Board",
+      "when": "December 15, 2026",
+      "body": "Select Board"
+    },
+    {
+      "what": "Next Personnel Board meeting to review salary study reconsideration recommendations",
+      "when": "January 7, 2027 (tentative)",
+      "body": "Personnel Board"
+    }
+  ],
+  "week": "2026-11-30",
+  "fingerprint": "bc7ad4e8a1708963",
+  "video_ids": [
+    "Ga1M-0Ym1Dc",
+    "tffuQc1dN4k"
+  ],
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-02T09:31:47Z"
+}

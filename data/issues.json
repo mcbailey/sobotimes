@@ -1215,28 +1215,28 @@
       "description": "A comprehensive classification and compensation study evaluating 48 non-union municipal employee positions.",
       "category": "Staffing & operations",
       "first_seen": "2026-05-25",
-      "last_seen": "2026-10-30",
-      "status": "The draft non-union classification and compensation study is currently in the reconsideration review phase following the November 24, 2026 employee appeal deadline. A three-member review panel is evaluating staff challenges to proposed job titles, grades, and responsibilities. The Personnel Board will review the panel's recommendations in open session, working toward a warrant article for the Annual Town Meeting to implement the new 12-grade structure on July 1, 2027.",
-      "status_as_of": "2026-10-30",
+      "last_seen": "2026-11-30",
+      "status": "The municipal classification and compensation study is under review following the receipt of 14 employee reconsideration requests submitted by the November deadline. Department heads and staff voiced substantial dissatisfaction with draft job gradings and titles, notably arguing that the broad 'Business Administrator' category obscures distinct levels of responsibility. A three-member working group will review all appeals in mid-December before presenting revised recommendations to the Personnel Board in January 2027.",
+      "status_as_of": "2026-11-30",
       "positions": [
         {
           "body": "Personnel Board",
           "stance": "support",
-          "detail": "Voted unanimously on October 30, 2026 to adopt the 60th percentile benchmark and establish the employee appeals panel."
+          "detail": "Voted unanimously on Oct 30 to adopt the 60th percentile salary benchmark and created a three-member panel to evaluate employee appeals."
         },
         {
           "body": "Select Board",
           "stance": "support",
-          "detail": "Voted 5-0 on March 10, 2026 to support the Town Meeting article authorizing the study."
+          "detail": "Voted 5-0 on March 10 to recommend the Annual Town Meeting warrant article funding the classification study."
         },
         {
           "body": "Public comment",
-          "stance": "mixed",
-          "detail": "Town staff and department heads voiced concerns over specific job gradings, the grouping of disparate duties under the Business Administrator title, and preserving step longevity."
+          "stance": "oppose",
+          "detail": "Department heads and staff criticized proposed job titles and grades as undervaluing specialized roles and lumping disparate responsibilities together."
         }
       ],
-      "next": "Personnel Board virtual meeting to review reconsideration volume on November 30, 2026.",
-      "status_fingerprint": "59c21a5205b38e16",
+      "next": "Working group review of 14 reconsideration requests during the week of December 14, 2026.",
+      "status_fingerprint": "78c0fa361d261ad8",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -1814,23 +1814,23 @@
       "category": "Budget & taxes",
       "first_seen": "2026-10-19",
       "last_seen": "2026-11-16",
-      "status": "The Capital Improvement and Planning Committee is currently reviewing departmental requests totaling approximately $2.2 million against a Select Board placeholder of about $1.2 million for tax levy appropriations. The committee is seeking Select Board guidance on whether to lower the town's bonding threshold from $300,000 to $200,000, which would shift more large capital items into borrowing articles requiring a two-thirds Town Meeting vote. Departments, including the public schools with $710,000 in requests, have been asked to provide phased implementation options and lower-cost alternatives to address the funding gap. The committee plans to rank and vote on its project recommendations on November 30 before presenting to the Select Board on December 15, 2026.",
+      "status": "The FY28 capital budget is under review as Southborough faces approximately $2.2 million in departmental requests against a Select Board placeholder of about $1.2 million for tax levy appropriations. The Capital Improvement and Planning Committee is evaluating priorities across town departments and seeking Select Board guidance on whether to lower the bonding threshold from $300,000 to $200,000, which would shift more items into borrowing articles requiring a two-thirds Town Meeting vote. The committee is scheduled to present its prioritized capital recommendations to the Select Board on December 15, 2026.",
       "status_as_of": "2026-11-16",
       "positions": [
         {
           "body": "Capital Improvement and Planning Committee",
           "stance": "undecided",
-          "detail": "Reviewing $2.2 million in town-wide requests against a $1.2 million placeholder while seeking Select Board guidance on bonding thresholds."
+          "detail": "Reviewing departmental requests against available levy funding while seeking Select Board guidance on adjusting the town bonding threshold."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Proposed $710,000 in capital requests prioritizing Woodward School stair repairs, Finn School fencing, and Trottier and Finn sink replacements."
+          "detail": "Proposed $710,000 in capital requests across three schools, prioritizing Woodward School stair replacement ahead of fencing and sink projects."
         }
       ],
-      "next": "November 30, 2026 (Capital Improvement and Planning Committee meets to rank and vote on capital project recommendations)",
+      "next": "Capital Improvement and Planning Committee presentation to the Select Board on December 15, 2026",
       "significance": 4,
-      "status_fingerprint": "2cf1f3718d8d9f44",
+      "status_fingerprint": "b76134653699895a",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-operating-budget": {
@@ -3912,23 +3912,23 @@
       "description": "A consultant-led study evaluating Southborough's municipal government structure, town manager authority, and committee organization.",
       "category": "Governance & committees",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-11-13",
-      "status": "The municipal governance study is currently in progress, with the consultant gathering public feedback on town operations, committee organization, and administrative reporting lines ahead of final recommendations. Public listening sessions have sparked vocal opposition to any potential restructuring that would merge the Senior Center or Council on Aging with other departments. A final listening session is expected in early December before the consultant presents recommendations to the Select Board on December 15, 2026.",
-      "status_as_of": "2026-11-13",
+      "last_seen": "2026-11-30",
+      "status": "A consultant-led study of Southborough's municipal governance is under review following the presentation of preliminary findings on November 30. Emerging recommendations suggest consolidating volunteer committees, reorganizing administrative functions under the Town Administrator, and shifting the Select Board from daily operations toward strategic policy. Residents, staff, and committee members have raised questions regarding committee survey outreach, staff workload, and whether consolidating specialized bodies would erode local expertise. A draft assessment report and a five-year implementation roadmap are scheduled for delivery to the Select Board on December 15, 2026.",
+      "status_as_of": "2026-11-30",
       "positions": [
         {
           "body": "Select Board",
-          "stance": "undecided",
-          "detail": "Voted 4-1 in August to commission the $24,650 study and is awaiting the consultant's final recommendations."
+          "stance": "support",
+          "detail": "Voted 4-1 on Aug 11 to approve the $24,650 consultant contract to evaluate town government structure and is currently reviewing preliminary findings."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Senior Center participants strongly opposed consolidating senior services into a merged department, while other residents pressed for clear rationales and project timelines."
+          "detail": "Residents and officials supported refocusing the Select Board on long-range policy, but voiced concerns regarding survey outreach, staff capacity, and merging specialized committees."
         }
       ],
-      "next": "Second public listening session in early December 2026, followed by the presentation of final recommendations on December 15, 2026.",
-      "status_fingerprint": "4f240cfa49568c3b",
+      "next": "Presentation of the draft governance report and five-year implementation roadmap to the Select Board on December 15, 2026.",
+      "status_fingerprint": "1c90420db0cc4704",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -3939,22 +3939,22 @@
       "category": "Governance & committees",
       "first_seen": "2026-09-21",
       "last_seen": "2026-11-17",
-      "status": "The 2026 Resident Satisfaction Survey is currently open and has collected roughly 200 responses as of mid-November. The Municipal Technology Committee has expanded outreach using reusable banners, electronic roadway signage, and paper copies at the Senior Center transcribed with artificial intelligence models. The survey will close at the end of November 2026, after which a volunteer data scientist will analyze the findings.",
+      "status": "The 2026 Resident Satisfaction Survey closed at the end of November after collecting more than 200 responses online and via paper copies at the Senior Center. The Municipal Technology Committee incorporated topics covering senior digital accessibility, commercial delivery drones, and affordable housing questions developed with the Affordable Housing Trust. Survey data will now be transcribed and evaluated by a volunteer data analyst before results are reported to town officials.",
       "status_as_of": "2026-11-17",
       "positions": [
         {
           "body": "Municipal Technology Committee",
           "stance": "support",
-          "detail": "Administering the townwide survey and conducting outreach to gather resident sentiment on municipal services, delivery drones, and local housing."
+          "detail": "Organized and promoted the townwide survey, partnering with the Senior Center for paper submissions and coordinating volunteer data analysis."
         },
         {
           "body": "Affordable Housing Trust",
           "stance": "support",
-          "detail": "Requested and secured the addition of survey questions evaluating resident preferences on housing typologies, locations, and workforce housing needs."
+          "detail": "Submitted tailored questions assessing housing typologies and demographic needs while choosing to exclude questions on a real estate transfer fee."
         }
       ],
-      "next": "Resident Satisfaction Survey closes on November 30, 2026.",
-      "status_fingerprint": "150da935e84af865",
+      "next": "",
+      "status_fingerprint": "e29c155823b2f976",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },

@@ -1,0 +1,55 @@
+{
+  "week": "2026-11-30",
+  "fingerprint": "87ca2d34027e7f4b",
+  "topics": {
+    "Ga1M-0Ym1Dc#0": {
+      "issue": "town-governance-study",
+      "category": "Governance & committees"
+    },
+    "Ga1M-0Ym1Dc#1": {
+      "issue": "town-governance-study",
+      "category": "Governance & committees"
+    },
+    "tffuQc1dN4k#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "tffuQc1dN4k#1": {
+      "issue": null,
+      "category": "Staffing & operations"
+    },
+    "tffuQc1dN4k#2": {
+      "issue": "classification-and-compensation-study",
+      "category": "Staffing & operations"
+    },
+    "tffuQc1dN4k#3": {
+      "issue": null,
+      "category": "Staffing & operations"
+    },
+    "tffuQc1dN4k#4": {
+      "issue": null,
+      "category": "Governance & committees"
+    }
+  },
+  "votes": {
+    "tffuQc1dN4k#v0": {
+      "issue": null
+    }
+  },
+  "upcoming": {
+    "Ga1M-0Ym1Dc#u0": {
+      "date": "2026-12-15",
+      "issue": "town-governance-study"
+    },
+    "tffuQc1dN4k#u0": {
+      "date": null,
+      "issue": "classification-and-compensation-study"
+    },
+    "tffuQc1dN4k#u1": {
+      "date": "2027-01-07",
+      "issue": "classification-and-compensation-study"
+    }
+  },
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-02T09:33:11Z"
+}
