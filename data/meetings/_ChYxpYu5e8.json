@@ -1,0 +1,118 @@
+{
+  "video": {
+    "id": "_ChYxpYu5e8",
+    "title": "Capital Improvement & Planning Committee 11/16/26",
+    "published_at": "2026-12-02T21:18:49Z",
+    "duration_s": 5005
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Capital Improvement and Planning Committee",
+    "meeting_date": "2026-11-30",
+    "headline": "The Capital Improvement and Planning Committee reviewed FY28 capital requests to help avoid a townwide tax override.",
+    "summary": "The Capital Improvement and Planning Committee conducted a line-by-line review of municipal and school capital requests for the FY28 budget and 2027 Annual Town Meeting. Facing a projected budget deficit of roughly $500,000 that could trigger a Proposition 2 1/2 override, town officials urged the committee to hold tax-levy capital spending near $1.2 million against requests totaling over $2.1 million. The committee recommended prioritizing life-safety projects like the Woodward School stairs, deferring or scaling back DPW vehicle purchases and school fencing, and reviewing years of unspent capital account balances.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The committee called the meeting to order and postponed approval of the prior meeting's minutes to the next session.",
+        "key_details": [
+          "All voting and ex-officio members were present."
+        ],
+        "outcome": "Minutes review postponed to the next meeting.",
+        "why_it_matters": null,
+        "start_seconds": 0,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 capital requests prioritization and override avoidance",
+        "category": "Budget & taxes",
+        "importance": "high",
+        "summary": "The committee conducted a detailed review of all departmental FY28 capital requests to align town spending with target figures and avoid a Proposition 2 1/2 operating override. Finance officials noted total general fund capital requests stand around $2.14 million against an informal Select Board target of approximately $1.2 million.",
+        "key_details": [
+          "Every $400,000 in capital expenditures equals roughly a 1 percent change in local property taxes.",
+          "The committee gave full support to $250,000 for Woodward School staircase replacement due to immediate safety hazards.",
+          "School fencing and birdbath sinks were recommended for partial repair, phasing, or temporary code-compliance fixes rather than full replacements.",
+          "The committee recommended approving only one of two requested $275,000 DPW heavy trucks under the levy, suggesting the second could either be cut or submitted as a separate ballot capital exclusion question.",
+          "Fire Department SCBA station replacement may be withdrawn if recent equipment repairs hold, while a fire prevention replacement vehicle remains under review."
+        ],
+        "outcome": "The committee formed consensus recommendations on which items to support, reduce, or request further data from department heads before formal voting.",
+        "why_it_matters": "Capital decisions directly influence whether the town must present an override question to voters on the ballot and affect future residential property tax rates.",
+        "start_seconds": 43,
+        "end_seconds": null
+      },
+      {
+        "title": "Quarterly capital spending and unspent account balances",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "Members reviewed the first-quarter capital status report provided by the town accountant, focusing on lingering unspent funds from projects approved years earlier. The finance director and committee members discussed enforcing tighter close-out procedures to return unused balances to free cash.",
+        "key_details": [
+          "Several Community Preservation Act projects and departmental appropriations have remained open without spending for multiple years, including accounts dating back to 2007.",
+          "Unspent appropriated funds returned to town accounts close out into free cash, which can then be certified and used to fund future operating or capital needs.",
+          "Bonded project funds face federal IRS expenditure timing deadlines and cannot be held indefinitely."
+        ],
+        "outcome": "The committee plans to request explanations from department heads and invite the Community Preservation Committee chair to discuss plans to close out older balances.",
+        "why_it_matters": null,
+        "start_seconds": 3506,
+        "end_seconds": null
+      },
+      {
+        "title": "Draft capital policy review",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "The finance director discussed an updated draft capital policy based on prior state Department of Revenue recommendations. The policy aims to define clear rules for capital thresholds, multi-year carryovers, and funding criteria across town departments.",
+        "key_details": [
+          "The draft policy incorporates best-practice guidelines proposed by the state Division of Local Services.",
+          "Existing town capital policy specifies that appropriations generally should not carry over across fiscal years without written explanation and committee approval.",
+          "Officials aim to finalize the updated capital policy before the close of FY27 on June 30."
+        ],
+        "outcome": "Members will review redline comparisons between the existing and proposed policies for further discussion at an upcoming meeting.",
+        "why_it_matters": null,
+        "start_seconds": 4375,
+        "end_seconds": null
+      }
+    ],
+    "votes": [],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "Select Board discussion on options and costs for Atwood site environmental remediation",
+        "when": "December 2"
+      },
+      {
+        "what": "Capital Improvement and Planning Committee meeting to finalize FY28 recommendations",
+        "when": "December 7 at 6:00 PM"
+      },
+      {
+        "what": "Committee presentation of FY28 capital recommendations to the Select Board",
+        "when": "December 15"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-03T13:53:20Z",
+  "usage": {
+    "total_tokens": 194398,
+    "total_input_tokens": 192160,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 191173
+      },
+      {
+        "modality": "text",
+        "tokens": 987
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1297,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 941,
+    "initial_input_tokens": 192160
+  }
+}

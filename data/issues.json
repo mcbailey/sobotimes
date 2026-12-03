@@ -1055,28 +1055,28 @@
       "category": "Environment & conservation",
       "first_seen": "2026-03-09",
       "last_seen": "2026-03-18",
-      "status": "Remediation of lead-contaminated soil at the former Atwood Road water tank site is slated for a borrowing vote under Article 9 at the fall Special Town Meeting, following a spring decision to postpone the estimated $800,000 to $850,000 appropriation. Officials previously canceled active bids to allow time for temporary site stabilization and public discussion on future site uses. Key resident questions focus on how contractors will verify lead removal and whether remediation will be separated on the warrant from potential affordable housing proposals.",
+      "status": "Remediation of lead-contaminated soil at the former Atwood Road water tank site is stalled after officials canceled active bids and pulled the estimated $800,000 to $850,000 appropriation from the spring warrant. The Advisory Committee recommended delaying the funding vote to allow residents time to evaluate future uses for the municipal parcel. Town officials plan to perform temporary site stabilization and present a revised remediation article at a future Special Town Meeting.",
       "status_as_of": "2026-03-18",
       "positions": [
         {
           "body": "Select Board",
-          "stance": "support",
-          "detail": "Agreed to cancel earlier bids and prepare Article 9 for fall Town Meeting action after reviewing an $800,000 to $850,000 soil removal plan."
+          "stance": "undecided",
+          "detail": "Canceled active contractor bids and withdrew the spring warrant article to allow temporary stabilization and further review of remediation options and costs."
         },
         {
           "body": "Advisory Committee",
-          "stance": "neutral",
-          "detail": "Voted 5-0 to recommend postponing the appropriation to the fall special town meeting to give residents time to consider future site uses."
+          "stance": "undecided",
+          "detail": "Voted 5-0 in March 2026 to postpone funding to a special town meeting so residents can determine future site uses before spending."
         },
         {
           "body": "Public comment",
           "stance": "neutral",
-          "detail": "Atwood Road residents asked how lead removal would be verified during excavation and whether cleanup would remain distinct from future housing plans."
+          "detail": "Neighborhood residents questioned how contractors will verify complete lead removal and asked whether remediation will be voted separately from any future affordable housing plans."
         }
       ],
-      "next": "Select Board discussion on Atwood tank soil remediation options later in November 2026.",
+      "next": "",
       "significance": 4,
-      "status_fingerprint": "291f9f9f0e34dd8a",
+      "status_fingerprint": "5228dab2a9a28a7e",
       "status_model": "gemini-3.8-flash"
     },
     "board-of-health-body-art-regulations": {
@@ -1596,32 +1596,32 @@
       "category": "Parks, trails & recreation",
       "first_seen": "2026-05-04",
       "last_seen": "2026-11-18",
-      "status": "The town has secured an up to $632,000 state Land and Water Conservation Fund grant covering roughly half of the estimated $1.4 million Fayville Memorial Park redesign, which includes a splash pad, dog park, and walking trail. Because the grant is reimbursable, Town Meeting must appropriate the full project cost upfront through Community Preservation Act funds before state reimbursements are returned to town accounts. Design plans remain under review as officials resolve parking configurations along Central Street and open-space legal restrictions under Article 97. The proposal is slated for consideration at the March 20, 2027 Annual Town Meeting.",
+      "status": "The proposed $1.4 million renovation of Harold E. Fay Memorial Park—featuring a splash pad, dog park, walking trail, and parking redesign—is being prepared for the March 2027 Annual Town Meeting after securing an up to $632,000 reimbursable state grant covering roughly half the cost. Because the state grant operates by reimbursement, Town Meeting must vote to appropriate the full project amount upfront from Community Preservation Act funds. Key remaining details include resolving Article 97 open space legal conditions and finalizing roadway parking configurations along Central Street.",
       "status_as_of": "2026-11-18",
       "positions": [
         {
           "body": "Recreation Commission",
           "stance": "support",
-          "detail": "Champions the redesign and is coordinating parking layout options, department approvals, and grant matching requirements ahead of the 2027 Annual Town Meeting."
+          "detail": "Champions the park redesign and secured the state grant, aiming to submit the full matching CPA funding request for spring 2027."
         },
         {
           "body": "Community Preservation Committee",
           "stance": "undecided",
-          "detail": "Awaiting a revised funding application with finalized budget and contingency lines following the Select Board's parking review."
+          "detail": "Reviewing the updated application for full upfront funding after removing traffic-calming items deemed ineligible for CPA money."
         },
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Examining proposed angled parking along Central Street, traffic considerations, and Article 97 legal questions regarding park encroachment."
+          "detail": "Reviewing proposed angled parking designs along Central Street and potential parkland encroachment issues under Article 97."
         },
         {
           "body": "Public comment",
           "stance": "oppose",
-          "detail": "A resident objected to angled street parking on Central Street, citing blind spots and vehicle speeds and suggesting alternate parking near the railroad tracks."
+          "detail": "A resident objected to angled parking along Central Street, citing fast traffic and blind spots and suggesting alternate parking near the baseball field."
         }
       ],
-      "next": "Select Board review of Central Street parking on December 2, 2026.",
-      "status_fingerprint": "7877f37ac007823d",
+      "next": "Annual Town Meeting vote on March 20, 2027.",
+      "status_fingerprint": "64c9fbcb32397f95",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -1813,24 +1813,24 @@
       "description": "Planning, departmental request review, and debt financing prioritization for the fiscal year 2028 capital improvement plan.",
       "category": "Budget & taxes",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-11-16",
-      "status": "The FY28 capital budget is under review as Southborough faces approximately $2.2 million in departmental requests against a Select Board placeholder of about $1.2 million for tax levy appropriations. The Capital Improvement and Planning Committee is evaluating priorities across town departments and seeking Select Board guidance on whether to lower the bonding threshold from $300,000 to $200,000, which would shift more items into borrowing articles requiring a two-thirds Town Meeting vote. The committee is scheduled to present its prioritized capital recommendations to the Select Board on December 15, 2026.",
-      "status_as_of": "2026-11-16",
+      "last_seen": "2026-11-30",
+      "status": "The FY28 capital budget is under review as the Capital Improvement and Planning Committee works to reduce approximately $2.14 million in departmental requests to meet an informal Select Board target of $1.2 million and avoid a Proposition 2 1/2 operating override. The committee supports urgent safety needs like the $250,000 Woodward School staircase replacement, but is recommending cuts, phasing, or separate ballot exclusions for lower-priority projects and DPW vehicles. The committee is also seeking Select Board guidance on whether to lower the borrowing threshold from $300,000 to $200,000 to shift more projects into Town Meeting borrowing articles. Final committee recommendations will be presented to the Select Board on December 15.",
+      "status_as_of": "2026-11-30",
       "positions": [
         {
           "body": "Capital Improvement and Planning Committee",
-          "stance": "undecided",
-          "detail": "Reviewing departmental requests against available levy funding while seeking Select Board guidance on adjusting the town bonding threshold."
+          "stance": "mixed",
+          "detail": "Supports funding high-priority safety projects like the Woodward stairs while recommending reductions, phasing, or separate ballot exclusions for other capital requests to meet the $1.2 million levy target."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Proposed $710,000 in capital requests across three schools, prioritizing Woodward School stair replacement ahead of fencing and sink projects."
+          "detail": "Put forward $710,000 in FY28 capital requests for Woodward School stair replacement, Finn School perimeter fencing, and multi-school sink replacements."
         }
       ],
-      "next": "Capital Improvement and Planning Committee presentation to the Select Board on December 15, 2026",
-      "significance": 4,
-      "status_fingerprint": "b76134653699895a",
+      "next": "Capital Improvement and Planning Committee meeting to finalize FY28 recommendations on December 7, 2026.",
+      "significance": 5,
+      "status_fingerprint": "5bc1f624ab1e2270",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-operating-budget": {
@@ -1840,52 +1840,52 @@
       "category": "Budget & taxes",
       "first_seen": "2026-07-06",
       "last_seen": "2026-11-17",
-      "status": "Town officials are preparing the fiscal year 2028 operating budget while considering whether to place a Proposition 2 1/2 operational override on the spring 2027 ballot. Departments have submitted two budget tracks: a level-services Budget A assuming an override passes, and a reduced Budget B absorbing service and staffing cuts if it fails. The Select Board is currently examining reserve fund balances to offset projected deficits and exploring bundled warrant presentation models to help voters evaluate options. The board will continue hearings with department heads in December before finalizing a recommended budget in January 2027.",
+      "status": "Southborough officials are actively assembling the FY28 operating budget while evaluating whether to pursue a Proposition 2 1/2 operational override to address projected multi-year deficits. Town departments have prepared dual budget scenarios—a level-service Budget A assuming an override passes and a reduced Budget B detailing service cuts if it fails. The Select Board is reviewing departmental requests and analyzing reserve and revolving fund balances to help close the shortfall, while considering changes to how the budget is formatted on the Town Meeting warrant. The Select Board is scheduled to finalize its recommended FY28 budget for submission to the Advisory Committee on January 5, 2027.",
       "status_as_of": "2026-11-17",
       "positions": [
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Reviewing departmental submissions, potential reserve fund offsets, and warrant presentation formats ahead of a planned budget vote in January 2027."
+          "detail": "Reviewing departmental Budget A and B submissions and evaluating reserve funds and warrant presentation models before finalizing a recommendation."
         },
         {
           "body": "Advisory Committee",
           "stance": "mixed",
-          "detail": "Urged caution on large multi-year overrides, advocating for productivity plans, hiring freezes, and alternative borrowing mechanisms for pension liabilities."
-        },
-        {
-          "body": "Southborough School Committee",
-          "stance": "support",
-          "detail": "Voted 5-0 on October 14 to approve its FY28 budget priorities to guide the district's preliminary budget build."
-        },
-        {
-          "body": "Personnel Board",
-          "stance": "support",
-          "detail": "Voted unanimously on October 30 to approve its Budget A and B requests after recommending a 5% total salary grid adjustment in September."
+          "detail": "Urged caution against large multi-year overrides, recommending stricter fiscal controls like hiring freezes and exploring debt exclusions for pension liabilities."
         },
         {
           "body": "Board of Health",
           "stance": "support",
-          "detail": "Voted 3-0 on October 20 to approve its $329,835 budget request alongside a contingency scenario that would reduce staff hours and town flu clinics."
+          "detail": "Voted 3-0 on Oct 20 to approve its FY28 budget requests while warning that contingency reductions would curtail office hours, clinic services, and septic reviews."
         },
         {
           "body": "Library Board of Trustees",
           "stance": "support",
-          "detail": "Voted 6-0 on October 5 to approve its FY28 operating budget while cautioning that an override failure would eliminate programming and staff training."
+          "detail": "Voted 6-0 on Oct 5 to approve its FY28 budget, noting an override failure would eliminate programming and staff travel while halving subscriptions."
+        },
+        {
+          "body": "Southborough School Committee",
+          "stance": "support",
+          "detail": "Voted 5-0 on Oct 14 to approve its FY28 budget priorities to steer the administration's preliminary budget build."
+        },
+        {
+          "body": "Personnel Board",
+          "stance": "support",
+          "detail": "Voted unanimously on Oct 30 to approve its FY28 budget requests after previously endorsing a 5% total salary adjustment."
         },
         {
           "body": "Recreation Commission",
           "stance": "support",
-          "detail": "Voted unanimously on October 7 to approve its FY28 operating budget request of $4,250."
+          "detail": "Voted unanimously on Oct 7 to approve its FY28 budget request of $4,250."
         },
         {
           "body": "Conservation Commission",
           "stance": "mixed",
-          "detail": "Expressed frustration in September over contingency guidelines requiring staff hour reductions, postponing formal action to submit an explanatory memo."
+          "detail": "Voiced frustration that town-mandated contingency cuts would reduce staff hours by 125 hours annually, deferring a vote pending an explanatory memo."
         }
       ],
-      "next": "Select Board review of departmental budget memos and meetings with department heads on December 2, 2026.",
-      "status_fingerprint": "335ebd76d657f8b6",
+      "next": "Select Board vote to finalize recommended FY28 budget on January 5, 2027",
+      "status_fingerprint": "ef44743f6a2bcce8",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -1896,18 +1896,18 @@
       "category": "Schools",
       "first_seen": "2026-10-05",
       "last_seen": "2026-11-16",
-      "status": "District administrators have proposed a preliminary FY28 regional operating budget of $32.36 million, representing a 3.01 percent increase driven by contractual salaries, specialized transportation, and rising health care costs. Because both Southborough and Northborough face potential Proposition 2 1/2 operating overrides, the district is also preparing a zero percent level-funded scenario that would require cutting five staff positions. Administrators are concurrently negotiating health insurance deductible changes with employee unions to achieve an estimated $600,000 in regional savings. The Regional School Committee unanimously adopted the FY28 budget priorities on November 16, ahead of recommended budget and capital plan presentations scheduled for December.",
+      "status": "The regional school district is developing a preliminary FY28 operating budget of $32.36 million, a 3.01 percent increase driven by rising health insurance and specialized transportation costs. Because both Southborough and Northborough face potential municipal operating overrides, administrators are modeling both a 3 percent increase and a level-funded budget that would require five staff cuts. The district is also negotiating employee health insurance changes that could yield approximately $600,000 in regional savings. The Regional School Committee unanimously approved its budget priorities and will review finalized operating and capital plans in December.",
       "status_as_of": "2026-11-16",
       "positions": [
         {
           "body": "Northborough-Southborough Regional School Committee",
           "stance": "support",
-          "detail": "Voted unanimously on Nov 16 to approve the FY28 budget priorities, advancing a preliminary 3.01 percent budget increase while preparing a zero percent contingency scenario."
+          "detail": "Voted unanimously on Nov 16 to approve the FY28 budget priorities and directed administrators to develop both a 3 percent and a level-funded budget scenario."
         }
       ],
-      "next": "Combined meeting with the Regional and Northborough School Committees on December 2, 2026.",
+      "next": "Joint budget meeting with Northborough town boards on December 14, 2026, followed by the Regional School Committee's recommended budget presentation on December 16, 2026.",
       "significance": 5,
-      "status_fingerprint": "420e01ec5d12c716",
+      "status_fingerprint": "e893a286bda183fa",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-school-operating-budget": {
@@ -2477,19 +2477,24 @@
       "description": "Review and formal adoption of town financial policies recommended by the Massachusetts Division of Local Services.",
       "category": "Budget & taxes",
       "first_seen": "2026-04-06",
-      "last_seen": "2026-10-06",
-      "status": "Adoption of the town's comprehensive municipal financial policies is largely stalled following the approval of six individual policies earlier this year. The Select Board previously shelved recommended state reserve policies because the town cannot meet the reserve levels, and it placed budget development policies on hold pending clarification from town counsel and state officials. Most recently, on October 6, the board tabled the draft procurement and conflict of interest policy indefinitely, criticizing it as overly rigid and redundant with state ethics laws.",
-      "status_as_of": "2026-10-06",
+      "last_seen": "2026-11-30",
+      "status": "Southborough is adopting state-recommended municipal financial policies in stages, with several policies enacted and others shelved, tabled, or under active review. The Select Board has approved six policies—including investments and purchasing—but shelved reserve targets the town cannot meet and tabled a proposed procurement and conflict of interest policy on October 6 as overly rigid. Meanwhile, the Capital Improvement and Planning Committee is reviewing an updated draft capital policy with the goal of finalizing it before June 30, 2027. A proposed budget development policy defining board roles also remains on hold pending guidance from town counsel and state officials.",
+      "status_as_of": "2026-11-30",
       "positions": [
         {
           "body": "Select Board",
           "stance": "mixed",
-          "detail": "Has adopted six financial policies, but shelved the reserve policy and indefinitely tabled the procurement and ethics policy due to burdensome contractor requirements."
+          "detail": "Adopted six financial policies including purchasing and investments, but shelved recommended reserve policies and voted by consensus on Oct 6 to indefinitely table a draft procurement and conflict of interest policy."
+        },
+        {
+          "body": "Capital Improvement and Planning Committee",
+          "stance": "undecided",
+          "detail": "Reviewing redline comparisons of an updated draft capital policy incorporating state guidelines, aiming to finalize it before June 30."
         }
       ],
       "next": "",
       "significance": 4,
-      "status_fingerprint": "d3669afedfeb343e",
+      "status_fingerprint": "8091db0327be70d5",
       "status_model": "gemini-3.8-flash"
     },
     "municipal-grants-management-policy": {
@@ -3083,23 +3088,23 @@
       "category": "Schools",
       "first_seen": "2026-09-14",
       "last_seen": "2026-11-16",
-      "status": "The 2027–2028 regional school calendar remains under review following a districtwide survey of families and staff on start dates, holiday observances, and vacation schedules. The combined school committees are weighing options to prevent winter storm cancellations from extending classes past late June, including adjusting start dates, altering vacation weeks, or modifying religious holiday observances. Survey results and administration recommendations are scheduled to come before the committees on December 2, 2026.",
+      "status": "The district's school committees are reviewing framework options for the 2027-2028 academic calendar, focusing on religious holiday observances, start dates, and vacation schedules. The primary challenge is preventing winter snow cancellations from pushing the school year past June 25, which impacts student attendance and final exams. District administration recently gathered input from roughly 1,500 parents and staff members through a districtwide survey to guide committee decisions. Formal calendar options and recommendations remain pending review following the survey analysis.",
       "status_as_of": "2026-11-16",
       "positions": [
         {
-          "body": "Combined School Committees",
+          "body": "Northborough-Southborough Regional School Committee",
           "stance": "undecided",
-          "detail": "Debating whether to modify vacation weeks, start dates, or religious holiday observances to avoid pushing the end of the school year past late June."
+          "detail": "Weighing whether to adjust vacation weeks, alter start dates, or modify religious holiday observances to keep the school year from running late into June."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Speakers urged the district to preserve major religious holiday observances and questioned whether the survey structure biased responses against keeping them."
+          "detail": "Speakers urged the district to retain major Jewish religious holiday observances and cautioned that the district's survey structure could bias community responses."
         }
       ],
-      "next": "Presentation of survey findings and calendar recommendations to the combined school committees on December 2, 2026.",
+      "next": "",
       "significance": 3,
-      "status_fingerprint": "403336ff48109082",
+      "status_fingerprint": "ec70e2266721fc83",
       "status_model": "gemini-3.8-flash"
     },
     "regional-school-religious-observance-policy": {
@@ -3130,33 +3135,33 @@
       "category": "Schools",
       "first_seen": "2026-09-14",
       "last_seen": "2026-09-16",
-      "status": "All four school committees approved a $22,750 market adjustment to Superintendent Gregory Martineau's contract on September 16, 2026, increasing his 2026–2027 base salary to $270,213 retroactive to July 1. The committees also approved his 2026–2027 evaluation goals, which focus on leadership transitions and major capital projects, including Southborough's Neary School project. Officials confirmed the salary increase will be absorbed within current operating budgets without requiring additional tax revenue. A mid-cycle evaluation update is scheduled for December 2, 2026.",
+      "status": "The four governing school committees have approved Superintendent Gregory Martineau's 2026-2027 evaluation goals and a $22,750 market salary adjustment retroactive to July 1, 2026. District officials confirmed the salary increase to $270,213 will be absorbed within existing approved budgets rather than requiring tax increases. The adopted evaluation goals focus on district initiatives including the Neary School project in Southborough and Peaslee School project in Northborough ahead of final evaluations in June 2027.",
       "status_as_of": "2026-09-16",
       "positions": [
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Voted 5-0 to approve the salary market adjustment and 4-0 to approve the 2026–2027 evaluation goals on September 16."
+          "detail": "Voted 5-0 on Sep 16, 2026 to approve the salary adjustment and 4-0 to approve the 2026-2027 evaluation goals."
         },
         {
           "body": "Northborough-Southborough Regional School Committee",
           "stance": "support",
-          "detail": "Voted unanimously on September 16 to approve both the salary adjustment and the 2026–2027 evaluation goals."
-        },
-        {
-          "body": "Northborough School Committee",
-          "stance": "support",
-          "detail": "Voted 4-1 on September 16 to approve the salary adjustment and unanimously to approve the evaluation goals."
+          "detail": "Voted unanimously on Sep 16, 2026 to approve both the market salary adjustment and the 2026-2027 evaluation goals."
         },
         {
           "body": "Superintendency Union No. 3",
           "stance": "support",
-          "detail": "Voted 6-0 to approve the salary adjustment and 5-0 to approve the evaluation goals on September 16."
+          "detail": "Voted 6-0 on Sep 16, 2026 to approve the salary adjustment and 5-0 to adopt the evaluation goals."
+        },
+        {
+          "body": "Northborough School Committee",
+          "stance": "support",
+          "detail": "Voted 4-1 on Sep 16, 2026 to approve the market salary adjustment and voted unanimously in favor of the evaluation goals."
         }
       ],
-      "next": "Superintendent mid-cycle evaluation update at the combined School Committee meeting on December 2, 2026.",
+      "next": "Public presentation of the superintendent's evaluation on June 14, 2027",
       "significance": 3,
-      "status_fingerprint": "4c2c515605701e66",
+      "status_fingerprint": "997c5462e960373a",
       "status_model": "gemini-3.8-flash"
     },
     "rescinding-unissued-borrowing": {

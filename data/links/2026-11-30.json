@@ -1,6 +1,6 @@
 {
   "week": "2026-11-30",
-  "fingerprint": "87ca2d34027e7f4b",
+  "fingerprint": "c35d8e3b84210dcd",
   "topics": {
     "Ga1M-0Ym1Dc#0": {
       "issue": "town-governance-study",
@@ -9,6 +9,22 @@
     "Ga1M-0Ym1Dc#1": {
       "issue": "town-governance-study",
       "category": "Governance & committees"
+    },
+    "_ChYxpYu5e8#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "_ChYxpYu5e8#1": {
+      "issue": "fy28-capital-budget",
+      "category": "Budget & taxes"
+    },
+    "_ChYxpYu5e8#2": {
+      "issue": null,
+      "category": "Budget & taxes"
+    },
+    "_ChYxpYu5e8#3": {
+      "issue": "municipal-financial-policies",
+      "category": "Budget & taxes"
     },
     "tffuQc1dN4k#0": {
       "issue": null,
@@ -41,6 +57,18 @@
       "date": "2026-12-15",
       "issue": "town-governance-study"
     },
+    "_ChYxpYu5e8#u0": {
+      "date": "2026-12-02",
+      "issue": "atwood-property-remediation"
+    },
+    "_ChYxpYu5e8#u1": {
+      "date": "2026-12-07",
+      "issue": "fy28-capital-budget"
+    },
+    "_ChYxpYu5e8#u2": {
+      "date": "2026-12-15",
+      "issue": "fy28-capital-budget"
+    },
     "tffuQc1dN4k#u0": {
       "date": null,
       "issue": "classification-and-compensation-study"
@@ -51,5 +79,5 @@
     }
   },
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-02T09:33:11Z"
+  "generated_at": "2026-12-03T13:57:24Z"
 }
