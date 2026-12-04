@@ -1,0 +1,69 @@
+{
+  "headline": "The Select Board examined tight FY28 municipal department budgets, debated cleanup plans for the contaminated Atwood site, and advanced open space conveyances.",
+  "synopsis": "In December 2026, town officials focused on upcoming fiscal challenges as the Select Board reviewed initial FY28 department budgets, where library officials warned that deep operational cuts could endanger state accreditation. The board also evaluated remediation alternatives for lead contamination at the former Atwood water tank parcel amid resident opposition to residential development, and continued review of 6.2 acres of open space offered by a Turnpike Road developer. Meanwhile, the Cultural Arts Council awarded $8,800 across 13 community programs while rejecting 17 others due to limited funds. The Trails Committee prepared support letters for a state MassTrails grant to fund the Stony Brook pedestrian bridge and finalized Peninsula Trail signage ahead of Southborough's Tricentennial kickoff.",
+  "top_items": [
+    {
+      "title": "Select Board Reviews FY28 Library Budget Scenarios",
+      "why": "Library trustees warned that flat funding could threaten state accreditation standards under severe budget pressure.",
+      "body": "During preliminary FY28 budget hearings, Library Director Ryan Donovan and trustees presented two scenarios, contrasting baseline operating needs with a level-funded option. Library officials cautioned that severe operational cuts under a flat-budget model could put state accreditation at risk, while the Select Board delayed final budget decisions to January.",
+      "importance": "high",
+      "video_id": "RGynYhVqyEE",
+      "start_seconds": 1575,
+      "issue": "fy28-operating-budget"
+    },
+    {
+      "title": "Remediation Options Evaluated for Atwood Water Tank Site",
+      "why": "Town officials reviewed cleanup methods for lead-contaminated soil as neighbors advocated to keep the parcel as open space.",
+      "body": "The Select Board and DPW discussed consultant alternatives for cleaning up lead-contaminated soil at the former Atwood water tank property. Neighborhood residents voiced strong concerns about potential residential development and traffic impacts, advocating for open space preservation as the board continues cost evaluations ahead of the 2027 Annual Town Meeting.",
+      "importance": "high",
+      "video_id": "RGynYhVqyEE",
+      "start_seconds": 7051,
+      "issue": "atwood-property-remediation"
+    },
+    {
+      "title": "120 Turnpike Road Open Space Land Conveyance Continued",
+      "why": "The Select Board postponed a vote on accepting 6.2 acres of open space to clarify maintenance and liability concerns.",
+      "body": "Ferris Development Group presented terms to convey 6.2 acres of open space to the town as required under a Chapter 40B approval at 120 Turnpike Road. The Select Board discussed potential town liability, environmental records, and developer-maintained drainage swale easements before continuing the matter to December 15.",
+      "importance": "medium",
+      "video_id": "RGynYhVqyEE",
+      "start_seconds": 1042,
+      "issue": "120-turnpike-road-open-space"
+    },
+    {
+      "title": "Cultural Arts Council Awards $8,800 in FY27 Grants",
+      "why": "The council unanimously approved funding for 13 arts and culture projects while denying 17 others due to limited funds.",
+      "body": "The Southborough Cultural Arts Council allocated $8,800 across 13 community programs, including local theater, concerts, and historical projects, while denying 17 other applications. Denied applicants were provided a 15-day reconsideration window through the state system before final award distributions are formalized.",
+      "importance": "medium",
+      "video_id": "986TdfraUqY",
+      "start_seconds": 220,
+      "issue": "fy27-cultural-council-grants"
+    },
+    {
+      "title": "Support Letters Mobilized for MassTrails Bridge Grant",
+      "why": "The Trails Committee began drafting letters to support a grant application for the Stony Brook pedestrian bridge.",
+      "body": "The Trails Committee organized outreach to state legislators, the Select Board, and regional school districts to secure letters of support for a MassTrails grant of up to $100,000. The grant would fund the proposed Stony Brook pedestrian footbridge for Phase 2 of the Peninsula Trail ahead of the February 1, 2027 submission deadline.",
+      "importance": "medium",
+      "video_id": "XhMoNcaxPzc",
+      "start_seconds": 4238,
+      "issue": "2027-masstrails-grant"
+    },
+    {
+      "title": "Peninsula Trail Signage and Surplus Funds Finalized",
+      "why": "The Trails Committee finalized new signs and reallocated surplus grant money ahead of year-end installation.",
+      "body": "The Trails Committee reported that bench installations and pad expansions along the Peninsula Trail are complete. Trustees approved reallocating approximately $230 in surplus Choate Fund grant money to install additional directional signage along the trail before the end of December.",
+      "importance": "low",
+      "video_id": "XhMoNcaxPzc",
+      "start_seconds": 235,
+      "issue": "peninsula-trail-phase-1"
+    }
+  ],
+  "month": "2026-12",
+  "fingerprint": "f1ebb00689a723e4",
+  "video_ids": [
+    "986TdfraUqY",
+    "RGynYhVqyEE",
+    "XhMoNcaxPzc"
+  ],
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-04T20:09:29Z"
+}

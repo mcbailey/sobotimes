@@ -1,7 +1,23 @@
 {
   "week": "2026-11-30",
-  "fingerprint": "c35d8e3b84210dcd",
+  "fingerprint": "501923f6522621ce",
   "topics": {
+    "986TdfraUqY#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "986TdfraUqY#1": {
+      "issue": "fy27-cultural-council-grants",
+      "category": "Library, arts & community"
+    },
+    "986TdfraUqY#2": {
+      "issue": "fy27-cultural-council-grants",
+      "category": "Library, arts & community"
+    },
+    "986TdfraUqY#3": {
+      "issue": "fy27-cultural-council-grants",
+      "category": "Library, arts & community"
+    },
     "Ga1M-0Ym1Dc#0": {
       "issue": "town-governance-study",
       "category": "Governance & committees"
@@ -9,6 +25,66 @@
     "Ga1M-0Ym1Dc#1": {
       "issue": "town-governance-study",
       "category": "Governance & committees"
+    },
+    "RGynYhVqyEE#0": {
+      "issue": null,
+      "category": "Schools"
+    },
+    "RGynYhVqyEE#1": {
+      "issue": "120-turnpike-road-open-space",
+      "category": "Parks, trails & recreation"
+    },
+    "RGynYhVqyEE#2": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "RGynYhVqyEE#3": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "RGynYhVqyEE#4": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "RGynYhVqyEE#5": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "RGynYhVqyEE#6": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "RGynYhVqyEE#7": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "RGynYhVqyEE#8": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "RGynYhVqyEE#9": {
+      "issue": "atwood-property-remediation",
+      "category": "Environment & conservation"
+    },
+    "XhMoNcaxPzc#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "XhMoNcaxPzc#1": {
+      "issue": "peninsula-trail-phase-1",
+      "category": "Parks, trails & recreation"
+    },
+    "XhMoNcaxPzc#2": {
+      "issue": null,
+      "category": "Parks, trails & recreation"
+    },
+    "XhMoNcaxPzc#3": {
+      "issue": "tricentennial-first-day",
+      "category": "Library, arts & community"
+    },
+    "XhMoNcaxPzc#4": {
+      "issue": "2027-masstrails-grant",
+      "category": "Parks, trails & recreation"
     },
     "_ChYxpYu5e8#0": {
       "issue": null,
@@ -48,14 +124,98 @@
     }
   },
   "votes": {
+    "986TdfraUqY#v0": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v1": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v2": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v3": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v4": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v5": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v6": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v7": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v8": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v9": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v10": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v11": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v12": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "986TdfraUqY#v13": {
+      "issue": "fy27-cultural-council-grants"
+    },
+    "RGynYhVqyEE#v0": {
+      "issue": null
+    },
+    "RGynYhVqyEE#v1": {
+      "issue": null
+    },
     "tffuQc1dN4k#v0": {
       "issue": null
     }
   },
   "upcoming": {
+    "986TdfraUqY#u0": {
+      "date": "2027-01-19",
+      "issue": null
+    },
     "Ga1M-0Ym1Dc#u0": {
       "date": "2026-12-15",
       "issue": "town-governance-study"
+    },
+    "RGynYhVqyEE#u0": {
+      "date": "2026-12-15",
+      "issue": null
+    },
+    "RGynYhVqyEE#u1": {
+      "date": "2027-01-05",
+      "issue": "fy28-operating-budget"
+    },
+    "RGynYhVqyEE#u2": {
+      "date": null,
+      "issue": "town-satisfaction-survey"
+    },
+    "RGynYhVqyEE#u3": {
+      "date": null,
+      "issue": "neary-school-building-project"
+    },
+    "RGynYhVqyEE#u4": {
+      "date": "2027-03-20",
+      "issue": null
+    },
+    "XhMoNcaxPzc#u0": {
+      "date": "2026-12-12",
+      "issue": null
+    },
+    "XhMoNcaxPzc#u1": {
+      "date": "2026-12-17",
+      "issue": null
+    },
+    "XhMoNcaxPzc#u2": {
+      "date": "2027-01-01",
+      "issue": "tricentennial-first-day"
     },
     "_ChYxpYu5e8#u0": {
       "date": "2026-12-02",
@@ -79,5 +239,5 @@
     }
   },
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-03T13:57:24Z"
+  "generated_at": "2026-12-04T20:03:39Z"
 }

@@ -1,0 +1,193 @@
+{
+  "video": {
+    "id": "986TdfraUqY",
+    "title": "Cultural Arts Council 12/3/26",
+    "published_at": "2026-12-04T14:27:20Z",
+    "duration_s": 6723
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Southborough Cultural Arts Council",
+    "meeting_date": "2026-12-03",
+    "headline": "The Southborough Cultural Arts Council awarded $8,800 in cultural grants across 13 local arts and community programs.",
+    "summary": "At its December 3, 2026 meeting, the Southborough Cultural Arts Council reviewed and finalized grant allocations for the 2027 grant cycle. Working from an available funding pool of $8,809.43, the council deliberated on individual project proposals, applicant budgets, and public accessibility before voting to approve funding for 13 projects totaling $8,800. Council members also voted to deny the remaining unallocated applications and scheduled their next meeting for January 19, 2027, to work on local guidelines.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The council reviewed and approved the meeting minutes from November 19, 2026, and later adjourned the meeting.",
+        "key_details": [
+          "Minutes from November 19, 2026 approved."
+        ],
+        "outcome": "Minutes approved.",
+        "why_it_matters": null,
+        "start_seconds": 24,
+        "end_seconds": null
+      },
+      {
+        "title": "Treasurer report and available grant funds",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "The treasurer reported on the council's financial accounts, noting a total grant allocation pool of $8,809.43 comprised of the state allocation, town general fund, and revolving account money. The council discussed tracking timelines to ensure any general fund dollars are spent and reimbursed before the close of the fiscal year on June 30.",
+        "key_details": [
+          "Total grant allocation funds available: $8,809.43.",
+          "Council agreed not to withhold administrative fees this year.",
+          "General fund expenditures must be completed before June 30."
+        ],
+        "outcome": "Report accepted.",
+        "why_it_matters": null,
+        "start_seconds": 70,
+        "end_seconds": null
+      },
+      {
+        "title": "Grant application reviews and funding decisions",
+        "category": "Town administration",
+        "importance": "high",
+        "summary": "Council members conducted a comprehensive review of all submitted grant applications, considering follow-up responses, venues, admissions fees, and target audiences. After debating individual line items and partial allocations, the council voted individually to approve funding for 13 projects and passed a consolidated vote denying the remaining proposals.",
+        "key_details": [
+          "13 projects awarded grants totaling $8,800.",
+          "Top awards of $1,000 granted to Curtain Up Theater, Southborough Gardeners, Southborough Historical Society, and Southborough Public Schools.",
+          "Council members voted to deny 17 grant proposals due to limited funds and relative community impact."
+        ],
+        "outcome": "13 grant awards approved; 17 applications denied.",
+        "why_it_matters": "Determines the allocation of municipal and state cultural funds to support public arts, school enrichment, and cultural events in Southborough.",
+        "start_seconds": 220,
+        "end_seconds": null
+      },
+      {
+        "title": "Grant administration and notification procedures",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "The council discussed post-meeting administrative requirements, including sending rejection notices through the Massachusetts Cultural Council system, observing the 15-day reconsideration window, issuing approval letters, and preparing reimbursement instructions. Members also discussed social media promotion and setting their next meeting.",
+        "key_details": [
+          "Rejected applicants have 15 days to request reconsideration.",
+          "Approval letters will specify reimbursement rules and deadlines.",
+          "Council will draft local guidelines at future meetings."
+        ],
+        "outcome": "Administrative procedures outlined.",
+        "why_it_matters": null,
+        "start_seconds": 5775,
+        "end_seconds": null
+      }
+    ],
+    "votes": [
+      {
+        "motion": "Award $300 to Assabet Valley Mastersingers for two spring concerts.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5045
+      },
+      {
+        "motion": "Award $300 to Interboro Community Band for the annual spring concert.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5068
+      },
+      {
+        "motion": "Award $1,000 to Curtain Up Theater for the fall 2027 musical.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5085
+      },
+      {
+        "motion": "Award $600 to Friends of Southborough 300 for the Summer Nights music spectacular.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5111
+      },
+      {
+        "motion": "Award $750 to Mass Ed Theater Guild for the Massachusetts High School Drama Festival.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5137
+      },
+      {
+        "motion": "Award $500 to Northborough Area Community Chorus for Music in the Key of Love.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5161
+      },
+      {
+        "motion": "Award $1,000 to Southborough Gardeners for History in Bloom.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5181
+      },
+      {
+        "motion": "Award $350 to Southborough Library for Oversized Teapot.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5200
+      },
+      {
+        "motion": "Award $1,000 to Southborough Historical Society for the Southborough Salon Series.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5221
+      },
+      {
+        "motion": "Award $750 to Catherine Weber for Art on the Trails 2027.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5235
+      },
+      {
+        "motion": "Award $600 to Women of Note for the 2026-2027 concert season.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5250
+      },
+      {
+        "motion": "Award $650 to Michelle Lu for Memory in Motion.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5353
+      },
+      {
+        "motion": "Award $1,000 to Southborough Public Schools for StoryBridge.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5366
+      },
+      {
+        "motion": "Award zero funding to all remaining grant proposals on the rejection list.",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 5482
+      }
+    ],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "Southborough Cultural Arts Council regular meeting on Zoom",
+        "when": "January 19 at 7:30 PM"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-04T19:57:39Z",
+  "usage": {
+    "total_tokens": 260428,
+    "total_input_tokens": 257743,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 256760
+      },
+      {
+        "modality": "text",
+        "tokens": 983
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1919,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 766,
+    "initial_input_tokens": 257743
+  }
+}

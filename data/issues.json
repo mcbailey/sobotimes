@@ -184,24 +184,29 @@
       "description": "Conveyance of 6.2 acres of open space land adjacent to Breakneck Hill Farm to the town from the 120 Turnpike Road residential development.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-19",
-      "status": "The proposed conveyance of 6.2 acres of open space connecting to Breakneck Hill Farm is under review by the Conservation Commission. While commissioners informally favor accepting the donation from the residential developer, they deferred action to seek Town Counsel guidance on liability and indemnification terms for an on-site private stormwater swale. The Stewardship Committee also plans to review the deed to evaluate maintenance and safety concerns before the commission takes a formal vote. The applicant is seeking approval before the end of 2026, and discussion will resume on December 10, 2026.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-02",
+      "status": "The proposed conveyance of 6.2 acres of open space to the town, required as a condition of the 120 Turnpike Road Chapter 40B residential development, is currently under review. Both the Conservation Commission and the Select Board must accept the deed donation, but both boards have raised concerns regarding town liability, environmental records, and developer-maintained drainage swale easements. The Conservation Commission is scheduled to resume discussions on December 10, followed by a formal Select Board vote on December 15.",
+      "status_as_of": "2026-12-02",
       "positions": [
         {
           "body": "Conservation Commission",
           "stance": "support",
-          "detail": "Informally favors accepting the open space donation but postponed a formal vote pending legal review of liability protections regarding an on-site drainage swale."
+          "detail": "Informally supports accepting the 6.2-acre parcel connecting to Breakneck Hill Farm, but deferred a formal vote to December 10 pending Town Counsel review of liability and indemnification terms."
+        },
+        {
+          "body": "Select Board",
+          "stance": "undecided",
+          "detail": "Continued discussions to December 15 to allow Town Counsel and the board to review municipal liability, environmental testing, and drainage swale easements."
         },
         {
           "body": "Stewardship Committee",
           "stance": "undecided",
-          "detail": "Has not yet formally reviewed the draft deed, though members previously raised concerns regarding safety hazards and taking on drainage swales."
+          "detail": "Noted past concerns regarding safety hazards and taking on land with drainage swales, though it has not yet formally reviewed the final deed."
         }
       ],
-      "next": "Conservation Commission continued discussion on December 10, 2026.",
+      "next": "Conservation Commission review on December 10, 2026",
       "significance": 3,
-      "status_fingerprint": "2b987dabfb050a6c",
+      "status_fingerprint": "685bcbbacbd4407f",
       "status_model": "gemini-3.8-flash"
     },
     "14-newton-street": {
@@ -299,24 +304,24 @@
       "description": "Application and regional school partnerships for up to $100,000 in state MassTrails grant funding for trail improvements.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-10-26",
-      "last_seen": "2026-11-19",
-      "status": "The Trails Committee is finalizing documentation and partnership materials for up to $100,000 in state MassTrails grant funding to construct a Peninsula Trail pedestrian bridge. Recent state guidance confirmed that the shovel-ready bridge must be ADA compliant and that existing Community Preservation Act funds satisfy local leverage requirements. With the Recreation Commission endorsing the project, the committee is preparing the full application ahead of the winter deadline.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-03",
+      "status": "The Trails Committee is actively preparing an application for up to $100,000 in state MassTrails grant funding to construct the Stony Brook pedestrian bridge. The project is considered shovel-ready with engineering and permits in place, using secured Community Preservation Act funds to satisfy the 20 percent local match requirement. The committee is currently drafting and gathering letters of support from local school districts, the Select Board, and state legislators ahead of the February 1, 2027 application deadline.",
+      "status_as_of": "2026-12-03",
       "positions": [
         {
           "body": "Trails Committee",
           "stance": "support",
-          "detail": "Proceeding with final application documentation and letters of support for the shovel-ready trail bridge project."
+          "detail": "Leading the grant application effort and securing required documentation and regional partner support."
         },
         {
           "body": "Recreation Commission",
           "stance": "support",
-          "detail": "Voted 4-0 on Nov 12 to provide a letter of support for the Peninsula Trail bridge grant application."
+          "detail": "Voted 4-0 on Nov 12 to provide a formal letter of support for the Peninsula Trail bridge grant application."
         }
       ],
-      "next": "MassTrails grant application submission deadline on February 1, 2027.",
+      "next": "FY27 MassTrails Grant application deadline on February 1, 2027",
       "significance": 3,
-      "status_fingerprint": "12be09c6da1ef2c6",
+      "status_fingerprint": "95c361d5298f23d2",
       "status_model": "gemini-3.8-flash"
     },
     "2030-master-plan-update": {
@@ -1054,29 +1059,24 @@
       "description": "Capital borrowing and environmental site remediation planning for the municipal Atwood property.",
       "category": "Environment & conservation",
       "first_seen": "2026-03-09",
-      "last_seen": "2026-03-18",
-      "status": "Remediation of lead-contaminated soil at the former Atwood Road water tank site is stalled after officials canceled active bids and pulled the estimated $800,000 to $850,000 appropriation from the spring warrant. The Advisory Committee recommended delaying the funding vote to allow residents time to evaluate future uses for the municipal parcel. Town officials plan to perform temporary site stabilization and present a revised remediation article at a future Special Town Meeting.",
-      "status_as_of": "2026-03-18",
+      "last_seen": "2026-12-02",
+      "status": "The town is evaluating remediation options for lead-contaminated soil at the former Atwood water tank property, weighing an estimated $823,000 full soil excavation against a lower-cost capping and containment alternative. Abutting residents strongly oppose future housing development on the parcel, urging the town to implement previously funded interim coverings and preserve the site as open space. The Select Board is continuing to review cleanup methods and cost estimates ahead of the 2027 Annual Town Meeting.",
+      "status_as_of": "2026-12-02",
       "positions": [
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Canceled active contractor bids and withdrew the spring warrant article to allow temporary stabilization and further review of remediation options and costs."
-        },
-        {
-          "body": "Advisory Committee",
-          "stance": "undecided",
-          "detail": "Voted 5-0 in March 2026 to postpone funding to a special town meeting so residents can determine future site uses before spending."
+          "detail": "Reviewing consultant remediation options and costs to decide between soil excavation and capping ahead of the 2027 Annual Town Meeting."
         },
         {
           "body": "Public comment",
-          "stance": "neutral",
-          "detail": "Neighborhood residents questioned how contractors will verify complete lead removal and asked whether remediation will be voted separately from any future affordable housing plans."
+          "stance": "oppose",
+          "detail": "Abutters oppose developing the property due to traffic and density concerns, urging the town to execute interim containment and keep the land as open space."
         }
       ],
-      "next": "",
+      "next": "2027 Annual Town Meeting",
       "significance": 4,
-      "status_fingerprint": "5228dab2a9a28a7e",
+      "status_fingerprint": "3458edc25ac2826b",
       "status_model": "gemini-3.8-flash"
     },
     "board-of-health-body-art-regulations": {
@@ -1657,24 +1657,19 @@
       "description": "Review, budgeting, and allocation of state and local grant funds by the Southborough Cultural Arts Council for FY27 community arts projects.",
       "category": "Library, arts & community",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-19",
-      "status": "The Southborough Cultural Arts Council has completed an initial screening of 33 applications requesting approximately $33,000 for the FY27 grant cycle. On November 19, the council voted unanimously to allocate its entire $8,809.43 funding pool directly to grant awards rather than retaining administrative fees. Applications preliminarily supported total approximately $8,100, with remaining decisions hinging on applicant follow-ups regarding dates, venues, and budgets. Final grant amounts will be determined at the council's next meeting.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-03",
+      "status": "On December 3, 2026, the Southborough Cultural Arts Council finalized its FY27 funding allocations, unanimously approving $8,800 across 13 community arts projects and denying 17 other applications due to limited funds. Denied applicants have a 15-day window to request reconsideration once notices are sent through the Massachusetts Cultural Council system. Following that reconsideration period, the council will issue formal approval letters with reimbursement requirements and work on drafting local guidelines.",
+      "status_as_of": "2026-12-03",
       "positions": [
         {
           "body": "Southborough Cultural Arts Council",
           "stance": "support",
-          "detail": "Voted unanimously on November 19 to dedicate all $8,809.43 in available funds to grant awards and preliminarily approved about $8,100 in applications."
-        },
-        {
-          "body": "Public comment",
-          "stance": "support",
-          "detail": "A representative of the Southborough Tricentennial Committee and Friends of Summer Nights requested a $5,000 grant for shade tents, seating, and accessible facilities for an August concert."
+          "detail": "Voted unanimously on December 3, 2026, to award $8,800 to 13 projects and deny 17 others based on available funds and community impact."
         }
       ],
-      "next": "Southborough Cultural Arts Council meeting to finalize grant award amounts on December 3, 2026.",
+      "next": "",
       "significance": 2,
-      "status_fingerprint": "5b315925b0cb9a17",
+      "status_fingerprint": "b1b57b87abf8cb09",
       "status_model": "gemini-3.8-flash"
     },
     "fy27-operating-budget": {
@@ -1839,53 +1834,53 @@
       "description": "Operating budget planning, multi-year deficit forecasting, and consideration of a Proposition 2 1/2 operational override for fiscal year 2028.",
       "category": "Budget & taxes",
       "first_seen": "2026-07-06",
-      "last_seen": "2026-11-17",
-      "status": "Southborough officials are actively assembling the FY28 operating budget while evaluating whether to pursue a Proposition 2 1/2 operational override to address projected multi-year deficits. Town departments have prepared dual budget scenarios—a level-service Budget A assuming an override passes and a reduced Budget B detailing service cuts if it fails. The Select Board is reviewing departmental requests and analyzing reserve and revolving fund balances to help close the shortfall, while considering changes to how the budget is formatted on the Town Meeting warrant. The Select Board is scheduled to finalize its recommended FY28 budget for submission to the Advisory Committee on January 5, 2027.",
-      "status_as_of": "2026-11-17",
+      "last_seen": "2026-12-02",
+      "status": "Southborough officials and department heads are preparing the FY28 operating budget and evaluating whether to pursue a Proposition 2 1/2 operational override to address projected multi-year deficits. Town departments have submitted dual budget proposals—a baseline service budget and a reduced contingency budget—raising concerns among several boards about potential service and staffing cuts if additional revenue is not approved. The Select Board is currently reviewing department requests alongside revenue offsets and unspent capital balances before finalizing its recommended budget on January 5, 2027.",
+      "status_as_of": "2026-12-02",
       "positions": [
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Reviewing departmental Budget A and B submissions and evaluating reserve funds and warrant presentation models before finalizing a recommendation."
+          "detail": "Reviewing departmental budgets and analyzing special revenue funds to offset operating expenses before finalizing recommendations in January."
         },
         {
           "body": "Advisory Committee",
           "stance": "mixed",
-          "detail": "Urged caution against large multi-year overrides, recommending stricter fiscal controls like hiring freezes and exploring debt exclusions for pension liabilities."
+          "detail": "Urged caution regarding large multi-year overrides, recommending stricter fiscal controls like hiring freezes and exploring debt exclusions for pension liabilities."
         },
         {
           "body": "Board of Health",
           "stance": "support",
-          "detail": "Voted 3-0 on Oct 20 to approve its FY28 budget requests while warning that contingency reductions would curtail office hours, clinic services, and septic reviews."
+          "detail": "Voted 3-0 on October 20 to approve its budget and an explanatory memo warning of reduced clinic services and office closures under contingency Option B."
         },
         {
           "body": "Library Board of Trustees",
           "stance": "support",
-          "detail": "Voted 6-0 on Oct 5 to approve its FY28 budget, noting an override failure would eliminate programming and staff travel while halving subscriptions."
-        },
-        {
-          "body": "Southborough School Committee",
-          "stance": "support",
-          "detail": "Voted 5-0 on Oct 14 to approve its FY28 budget priorities to steer the administration's preliminary budget build."
+          "detail": "Voted 6-0 on October 5 to approve its FY28 budget request, warning that contingency cuts would eliminate programming and jeopardize state materials ratios."
         },
         {
           "body": "Personnel Board",
           "stance": "support",
-          "detail": "Voted unanimously on Oct 30 to approve its FY28 budget requests after previously endorsing a 5% total salary adjustment."
+          "detail": "Voted unanimously on October 30 to approve its budget requests and recommended a town-wide 5% total salary adjustment."
+        },
+        {
+          "body": "Southborough School Committee",
+          "stance": "support",
+          "detail": "Voted 5-0 on October 14 to approve its FY28 budget priorities to guide administrative planning."
         },
         {
           "body": "Recreation Commission",
           "stance": "support",
-          "detail": "Voted unanimously on Oct 7 to approve its FY28 budget request of $4,250."
+          "detail": "Voted unanimously on October 7 to approve its FY28 operating budget request of $4,250."
         },
         {
           "body": "Conservation Commission",
           "stance": "mixed",
-          "detail": "Voiced frustration that town-mandated contingency cuts would reduce staff hours by 125 hours annually, deferring a vote pending an explanatory memo."
+          "detail": "Voiced frustration over proposed cuts to the conservation agent's hours under contingency Request B and delayed formal action to draft an explanatory memo."
         }
       ],
-      "next": "Select Board vote to finalize recommended FY28 budget on January 5, 2027",
-      "status_fingerprint": "ef44743f6a2bcce8",
+      "next": "Select Board review of staff recommendations on special revenue fund reallocations on December 15, 2026.",
+      "status_fingerprint": "37da495716b23248",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -1896,18 +1891,23 @@
       "category": "Schools",
       "first_seen": "2026-10-05",
       "last_seen": "2026-11-16",
-      "status": "The regional school district is developing a preliminary FY28 operating budget of $32.36 million, a 3.01 percent increase driven by rising health insurance and specialized transportation costs. Because both Southborough and Northborough face potential municipal operating overrides, administrators are modeling both a 3 percent increase and a level-funded budget that would require five staff cuts. The district is also negotiating employee health insurance changes that could yield approximately $600,000 in regional savings. The Regional School Committee unanimously approved its budget priorities and will review finalized operating and capital plans in December.",
+      "status": "The Northborough-Southborough Regional School District is developing its FY28 operating budget and capital plan, presenting a preliminary operating budget of $32,361,950 that represents a 3.01% increase over FY27. Because both member towns anticipate operational override votes, administrators are also modeling a 0% level-funded scenario that would require cutting five positions and nearly $900,000 in expenses. Key budget pressures include contractual salaries, an 8% increase in health insurance, and a 43.7% spike in special education transportation, though proposed health insurance deductible restructuring could save roughly $600,000 across the region. The district is also refining its multi-year capital requests before presenting a recommended budget and capital plan in December.",
       "status_as_of": "2026-11-16",
       "positions": [
         {
           "body": "Northborough-Southborough Regional School Committee",
           "stance": "support",
-          "detail": "Voted unanimously on Nov 16 to approve the FY28 budget priorities and directed administrators to develop both a 3 percent and a level-funded budget scenario."
+          "detail": "Voted unanimously on Nov 16 to approve the FY28 budget priorities and is reviewing preliminary 3% increase and 0% level-funded scenarios."
+        },
+        {
+          "body": "Public comment",
+          "stance": "neutral",
+          "detail": "A resident suggested scheduling earlier joint discussions during the budget cycle so municipal financial committees and the school district share common terminology and assumptions."
         }
       ],
-      "next": "Joint budget meeting with Northborough town boards on December 14, 2026, followed by the Regional School Committee's recommended budget presentation on December 16, 2026.",
+      "next": "Joint budget meeting with Northborough municipal boards on December 14, 2026, followed by the Regional School Committee recommended budget presentation on December 16, 2026.",
       "significance": 5,
-      "status_fingerprint": "e893a286bda183fa",
+      "status_fingerprint": "20f4cf4ae214e913",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-school-operating-budget": {
@@ -2628,42 +2628,27 @@
       "category": "Schools",
       "first_seen": "2026-08-17",
       "last_seen": "2026-11-12",
-      "status": "The Elementary School Building Committee has advanced Option 3—a comprehensive addition and renovation estimated at roughly $39.8 million—into schematic design after finding that an earlier $15 million budget cap cannot meet code or educational requirements. The School Committee is currently weighing whether to seek state reimbursement through the MSBA in January 2027 or proceed with a town-funded project to avoid multi-year inflationary construction delays. Municipal boards plan to convene for joint discussions in December to seek consensus on project scope and Southborough's overall capital capacity.",
+      "status": "The Elementary School Building Committee has advanced Option 3—a comprehensive addition and renovation estimated at $39.8 million that adds a full-sized gymnasium and modernizes classrooms—after concluding that an earlier $15 million budget cap was unfeasible. The School Committee is currently weighing whether to finance the project locally or submit a Statement of Interest to the MSBA in January 2027, balancing potential state aid against construction inflation and a four- to five-year delay. Architects are finalizing schematic designs along with civil, site, and septic cost estimates ahead of joint presentations with municipal boards. The project is targeted for an informational presentation and potential funding vote at the March 2027 Annual Town Meeting.",
       "status_as_of": "2026-11-12",
       "positions": [
         {
           "body": "Elementary School Building Committee",
           "stance": "support",
-          "detail": "Voted 4-0 on Oct 21 to advance Option 3 to schematic design, concluding a $15 million baseline scope cannot adequately address code or educational needs."
+          "detail": "Voted 4-0 on October 21, 2026, to advance Option 3 to schematic design after concluding that a $15 million baseline renovation fails to address code requirements or educational space needs."
         },
         {
           "body": "Southborough School Committee",
           "stance": "undecided",
-          "detail": "Reviewing Option 3 designs while evaluating whether to submit an MSBA application in January 2027 or pursue a town-funded build."
-        },
-        {
-          "body": "Capital Improvement and Planning Committee",
-          "stance": "undecided",
-          "detail": "Monitoring project cost estimates of up to $45 million and coordinating joint sessions to assess townwide capital debt capacity."
-        },
-        {
-          "body": "Select Board",
-          "stance": "undecided",
-          "detail": "Received updates on preliminary renovation and addition scopes and is preparing for joint deliberations with other municipal boards."
-        },
-        {
-          "body": "Advisory Committee",
-          "stance": "neutral",
-          "detail": "Appointed a liaison to track building committee progress and cost estimates ahead of joint board presentations."
+          "detail": "Is weighing whether to submit an MSBA application in January 2027 or pursue local funding, citing concerns that construction cost inflation could outstrip state reimbursements."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Residents raised concerns about project delays and construction inflation under MSBA funding, competing capital needs at Finn School, and the costs of relocating district central offices."
+          "detail": "Residents have cautioned that an MSBA delay could create a net financial loss due to annual inflation, while also urging officials to account for central office relocation costs and townwide maintenance needs."
         }
       ],
-      "next": "Joint presentation and review with town boards in December 2026.",
-      "status_fingerprint": "e4c9548588083168",
+      "next": "Joint presentation to municipal boards in December 2026",
+      "status_fingerprint": "a3f04df13820b390",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -2797,19 +2782,24 @@
       "description": "Closeout and accounting of CPA-funded trailheads, parking, and interpretive signs for Peninsula Trail Phase 1, including transferring unspent funds.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-04-06",
-      "last_seen": "2026-11-19",
-      "status": "Work on the Peninsula Trail is nearing completion as the Trails Committee finishes grant-funded signage and trail improvements. On November 19, 2026, the committee approved final edits to an educational wildlife sign proof following the installation of gravel pads and a sign post by the site contractor. Final closeout paperwork and an accounting presentation for the Community Preservation Committee remain pending.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-03",
+      "status": "Peninsula Trail Phase 1 improvements are wrapping up, with contractor pad expansions and bench installations finished under budget and educational wildlife signs sent to print. Choate Fund trustees approved reallocating roughly $230 in surplus grant funds toward additional directional trail signs. All remaining signage is slated for installation before the end of December 2026.",
+      "status_as_of": "2026-12-03",
       "positions": [
         {
           "body": "Trails Committee",
           "stance": "support",
-          "detail": "Approved final text and graphic edits for the new educational sign on Nov 19 to advance trail completion."
+          "detail": "Is completing final trail signage and bench installations, noting that recent site work was completed under budget."
+        },
+        {
+          "body": "Choate Fund Trustees",
+          "stance": "support",
+          "detail": "Approved reallocating approximately $230 in surplus grant funds toward directional and reassurance trail signs."
         }
       ],
-      "next": "",
+      "next": "Installation of trail signage before December 31, 2026.",
       "significance": 2,
-      "status_fingerprint": "c0c5c9925bbab3df",
+      "status_fingerprint": "8e88430fddc6cd95",
       "status_model": "gemini-3.8-flash"
     },
     "peninsula-trail-phase-2": {
@@ -3264,22 +3254,22 @@
       "category": "Roads, water & infrastructure",
       "first_seen": "2026-04-20",
       "last_seen": "2026-10-22",
-      "status": "Southborough's proposed $40 million to $50 million Route 9 commercial wastewater system is in preliminary planning and site screening, with the Wastewater Study Committee now targeting the spring 2027 Annual Town Meeting. The committee is working in-house on District Improvement Financing framework documents and partnering with an analytics firm on pro bono parcel siting. Key hurdles remain identifying 15 to 20 acres of suitable ground for leaching fields and securing the required engineering and financial projections ahead of any formal vote.",
+      "status": "The proposed $40 million to $50 million Route 9 commercial wastewater project is in preliminary planning, with the Wastewater Study Committee now targeting the 2027 Annual Town Meeting after bypassing the fall 2026 warrant. The committee is utilizing pro bono AI mapping analysis to help locate a required 15- to 20-acre leaching site while exploring ways to draft District Improvement Financing documents in-house to limit consultant expenses. The Select Board has supported the initiative by extending the committee's mandate through June 2027 and funding preliminary financial modeling, though formal engineering and certified projections remain ahead.",
       "status_as_of": "2026-10-22",
       "positions": [
         {
           "body": "Wastewater Study Committee",
           "stance": "support",
-          "detail": "Voted 6-0 on Oct 22 to partner with Artefacts AI for pro bono parcel evaluation and is drafting District Improvement Financing documents for 2027."
+          "detail": "Voted 6-0 in October 2026 to pursue pro bono parcel screening while drafting framework documents for a potential 2027 Town Meeting financing district."
         },
         {
           "body": "Select Board",
           "stance": "support",
-          "detail": "Voted 4-1 on June 16 to reallocate $30,000 for DIF financial modeling, having previously extended the planning committee's charge through June 2027."
+          "detail": "Extended the study committee's charge through June 2027 and voted 4-1 in June 2026 to reallocate $30,000 for corridor financial modeling over one member's procedural objection."
         }
       ],
-      "next": "Wastewater Study Committee meeting on December 3, 2026.",
-      "status_fingerprint": "aebfb9d1186a1485",
+      "next": "",
+      "status_fingerprint": "0de30739f7f13f74",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -3944,22 +3934,27 @@
       "category": "Governance & committees",
       "first_seen": "2026-09-21",
       "last_seen": "2026-11-17",
-      "status": "The 2026 Resident Satisfaction Survey closed at the end of November after collecting more than 200 responses online and via paper copies at the Senior Center. The Municipal Technology Committee incorporated topics covering senior digital accessibility, commercial delivery drones, and affordable housing questions developed with the Affordable Housing Trust. Survey data will now be transcribed and evaluated by a volunteer data analyst before results are reported to town officials.",
+      "status": "The 2026 Resident Satisfaction Survey closed at the end of November after gathering roughly 200 responses. Results are currently being compiled and analyzed by a volunteer data scientist, including sectioned paper copies from the Senior Center transcribed via AI vision models. The final findings are expected to be presented to town leadership early next year.",
       "status_as_of": "2026-11-17",
       "positions": [
         {
           "body": "Municipal Technology Committee",
           "stance": "support",
-          "detail": "Organized and promoted the townwide survey, partnering with the Senior Center for paper submissions and coordinating volunteer data analysis."
+          "detail": "Led survey design and townwide outreach, incorporating questions on delivery drones and affordable housing before closing the survey in late November."
         },
         {
           "body": "Affordable Housing Trust",
           "stance": "support",
-          "detail": "Submitted tailored questions assessing housing typologies and demographic needs while choosing to exclude questions on a real estate transfer fee."
+          "detail": "Drafted and submitted questions assessing resident preferences on workforce housing, senior living needs, and development locations."
+        },
+        {
+          "body": "Public comment",
+          "stance": "neutral",
+          "detail": "Residents requested that future survey questions address data centers and the town's use of Flock safety cameras."
         }
       ],
-      "next": "",
-      "status_fingerprint": "e29c155823b2f976",
+      "next": "Presentation of annual town survey results to the Select Board in January 2027.",
+      "status_fingerprint": "d2c4b1558b5fddac",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -4037,23 +4032,23 @@
       "description": "Planning for Southborough's January 1, 2027 Tricentennial kickoff celebration featuring family activities, a drone show, and a bonfire.",
       "category": "Library, arts & community",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-19",
-      "status": "Planning for Southborough's January 1, 2027 Tricentennial kickoff celebration is proceeding after the Tricentennial Committee authorized organizers to finalize event logistics, police details, and outdoor barrel fires. The celebration will feature a 200-drone aerial light show, commemorative stones, and participation by the Hassanamisco Nipmuc Band. The Trails Committee is also preparing a companion midday historical trail walk originating at the Senior Center. The events remain on track for New Year's Day 2027.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-03",
+      "status": "Plans are finalized and underway for Southborough's Tricentennial kickoff celebration on January 1, 2027, which will feature a historical trail walk, supervised barrel fires, and a 200-drone light show. The Tricentennial Committee has executed the drone show contract, coordinated student art submissions, and approved police details, while shifting away from a large bonfire due to turf safety concerns. Meanwhile, the Trails Committee is organizing a two-mile guided walk departing from the Senior Center. The events are scheduled to take place throughout the day on New Year's Day.",
+      "status_as_of": "2026-12-03",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Authorized organizers on Nov 18, 2026, to proceed with event arrangements, police coverage, and outdoor barrel fires."
+          "detail": "Leading planning for the celebration, having contracted the drone show and arranged police details, barrel fires, and commemorative stones."
         },
         {
           "body": "Trails Committee",
           "stance": "support",
-          "detail": "Agreed on Nov 19, 2026, to coordinate logistics for a guided historical kickoff trail walk."
+          "detail": "Organizing a two-mile guided kickoff walk on local history departing from the Senior Center, capped at 30 participants."
         }
       ],
-      "next": "First Day Tricentennial kickoff celebration and guided trail walk on January 1, 2027",
-      "status_fingerprint": "a93f9eb5920632d7",
+      "next": "First Day 2027 kickoff celebration on January 1, 2027.",
+      "status_fingerprint": "019837cf3b660cb5",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },

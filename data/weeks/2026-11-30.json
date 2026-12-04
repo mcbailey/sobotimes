@@ -1,79 +1,93 @@
 {
-  "headline": "Southborough officials reviewed major capital cuts to prevent a tax override while consultants outlined potential town governance and staffing changes.",
-  "synopsis": "The Capital Improvement and Planning Committee reviewed FY28 capital requests to hold spending near $1.2 million and avert a projected $500,000 deficit and potential tax override. In a listening session with the Select Board, a consultant presented preliminary findings from a governance study that highlighted a 25 percent committee vacancy rate and recommended administrative consolidation. Meanwhile, the Personnel Board reviewed 14 reconsideration requests for the townwide salary study and approved training funds for municipal finance staff.",
+  "headline": "Southborough boards focused on FY28 budget planning to avoid a tax override, while reviewing town governance, capital requests, and site contamination.",
+  "synopsis": "Facing a projected municipal deficit that could trigger a Proposition 2 1/2 override, town committees began tightening FY28 spending by reviewing operating budgets and evaluating more than $2.1 million in capital requests against a $1.2 million target. The Select Board also reviewed remediation options for lead-contaminated soil at the former Atwood water tank parcel and continued consideration of open space conveyance at 120 Turnpike Road. A public listening session detailed governance recommendations to address committee vacancies and restructure administrative workloads. In other business, the Cultural Arts Council approved $8,800 across 13 local grants, and the Personnel Board tracked 14 appeals under the municipal salary study.",
   "highlights": [
     {
-      "title": "FY28 capital requests prioritization to avoid override",
-      "why": "Facing over $2.1 million in requests and a projected $500,000 deficit, the committee reviewed line items to hold spending near $1.2 million and avoid a Proposition 2 1/2 tax override.",
+      "title": "FY28 capital review aims to avoid tax override",
+      "why": "With Southborough facing a projected $500,000 deficit, the committee worked to scale back $2.14 million in capital requests toward a $1.2 million target, prioritizing critical safety repairs such as the Woodward School stairs.",
       "body": "Capital Improvement and Planning Committee",
       "importance": "high",
       "video_id": "_ChYxpYu5e8",
       "start_seconds": 43
     },
     {
-      "title": "Town governance study findings and consolidation proposals",
-      "why": "Consultant Bill Keegan presented preliminary recommendations to address a 25 percent committee vacancy rate, administrative bottlenecks, and an overloaded Town Administrator role.",
+      "title": "Soil remediation options reviewed for Atwood water tank site",
+      "why": "Officials reviewed cleanup strategies for lead paint contamination at the former tank property, where full excavation is estimated at $823,000 and containment capping would require ongoing site monitoring.",
+      "body": "Select Board",
+      "importance": "high",
+      "video_id": "RGynYhVqyEE",
+      "start_seconds": 7051
+    },
+    {
+      "title": "Governance study suggests committee consolidation and restructuring",
+      "why": "A consultant presented findings noting an overloaded Town Administrator role and an average 25 percent vacancy rate across town committees ahead of a final report due December 15.",
       "body": "Select Board",
       "importance": "high",
       "video_id": "Ga1M-0Ym1Dc",
       "start_seconds": 1
     },
     {
-      "title": "Review of unspent prior-year capital balances",
-      "why": "Members examined lingering balances in older capital and Community Preservation Act accounts dating back as far as 2007 to return unused funds to free cash.",
-      "body": "Capital Improvement and Planning Committee",
-      "importance": "medium",
-      "video_id": "_ChYxpYu5e8",
-      "start_seconds": 3506
+      "title": "Select Board begins preliminary FY28 operating budget hearings",
+      "why": "Departments including the Library, Youth and Family Services, Recreation, and Council on Aging outlined spending scenarios, with library officials warning that deep cuts could threaten state accreditation.",
+      "body": "Select Board",
+      "importance": "high",
+      "video_id": "RGynYhVqyEE",
+      "start_seconds": 1575
     },
     {
-      "title": "Salary study employee reconsideration requests",
-      "why": "The board received 14 reconsideration requests submitted by town employees regarding the MGT salary study, with a working group set to review them in mid-December.",
-      "body": "Personnel Board",
+      "title": "120 Turnpike Road conservation land conveyance continued",
+      "why": "The board examined environmental assessments and drainage easements for open space being donated under a Chapter 40B approval, delaying a vote until December 15.",
+      "body": "Select Board",
       "importance": "medium",
-      "video_id": "tffuQc1dN4k",
-      "start_seconds": 1283
+      "video_id": "RGynYhVqyEE",
+      "start_seconds": 1042
+    },
+    {
+      "title": "Cultural Arts Council awards $8,800 in community grants",
+      "why": "The council voted to approve funding for 13 arts, cultural, and school programs across Southborough while denying 17 other requests due to limited funds.",
+      "body": "Southborough Cultural Arts Council",
+      "importance": "medium",
+      "video_id": "986TdfraUqY",
+      "start_seconds": 220
     }
   ],
   "looking_ahead": [
     {
-      "what": "Select Board discussion on options and costs for Atwood site environmental remediation",
-      "when": "December 2",
+      "what": "Finalize FY28 capital recommendations",
+      "when": "December 7 at 6:00 PM",
+      "body": "Capital Improvement and Planning Committee"
+    },
+    {
+      "what": "Volunteer trail clearing and bog bridge construction with Scout Troop 1",
+      "when": "December 12, 2026",
+      "body": "Trails Committee"
+    },
+    {
+      "what": "Presentation of draft governance assessment report and five-year implementation plan",
+      "when": "December 15, 2026",
       "body": "Select Board"
     },
     {
-      "what": "Capital Improvement and Planning Committee meeting to finalize FY28 recommendations",
-      "when": "December 7 at 6:00 PM",
-      "body": "Capital Improvement and Planning Committee"
+      "what": "Capital budget review, FY28 budget presentation, and 120 Turnpike Road land conveyance vote",
+      "when": "December 15, 2026",
+      "body": "Select Board"
     },
     {
       "what": "Working group review of 14 salary study reconsideration requests",
       "when": "Week of December 14",
       "body": "Personnel Board"
-    },
-    {
-      "what": "Presentation of the draft governance assessment report and five-year plan to the Select Board",
-      "when": "December 15, 2026",
-      "body": "Select Board"
-    },
-    {
-      "what": "Committee presentation of FY28 capital recommendations to the Select Board",
-      "when": "December 15",
-      "body": "Capital Improvement and Planning Committee"
-    },
-    {
-      "what": "Next Personnel Board meeting to review salary study reconsideration recommendations",
-      "when": "January 7, 2027 (tentative)",
-      "body": "Personnel Board"
     }
   ],
   "week": "2026-11-30",
-  "fingerprint": "c1c3beaff360b5bd",
+  "fingerprint": "64f52ebe20c0af0b",
   "video_ids": [
+    "986TdfraUqY",
     "Ga1M-0Ym1Dc",
+    "RGynYhVqyEE",
+    "XhMoNcaxPzc",
     "_ChYxpYu5e8",
     "tffuQc1dN4k"
   ],
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-03T13:56:00Z"
+  "generated_at": "2026-12-04T20:00:23Z"
 }

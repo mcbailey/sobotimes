@@ -4515,7 +4515,7 @@
     },
     "MOA__Mw8Dtg": {
       "id": "MOA__Mw8Dtg",
-      "title": "Northborough and Combined School Committee Meeting / December 2, 2026",
+      "title": "Combined School Committee Meeting & Northborough School Committee Meeting / December 2, 2026",
       "description": "Meeting Agenda: \nhttps://www.northboroughma.gov/sites/g/files/vyhlif12221/f/agendas/final_combined_meeting_agenda_2026_12_02.pdf",
       "published_at": "2026-12-01T23:29:01Z",
       "duration_s": 10761,
@@ -4533,16 +4533,18 @@
       "title": "Select Board Meeting 12/2/26",
       "description": "",
       "published_at": "2026-12-02T23:26:38Z",
-      "duration_s": 8980,
+      "duration_s": 8963,
       "live": "none",
-      "status": "queued",
+      "status": "done",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
       "attempts": 1,
       "discovered_at": "2026-12-03T13:52:36Z",
       "meeting_date": "2026-12-02",
       "week": "2026-11-30",
-      "last_error": "static processing: interaction failed: There was a problem processing your request. You will only be charged for tokens successfully generated. (INVALID_ARGUMENT)"
+      "last_error": null,
+      "processed_at": "2026-12-04T19:59:56Z",
+      "prompt_version": "2026-10-16"
     },
     "_ChYxpYu5e8": {
       "id": "_ChYxpYu5e8",
@@ -4617,6 +4619,42 @@
       "attempts": 0,
       "discovered_at": "2026-12-03T13:52:36Z",
       "week": "2026-11-30"
+    },
+    "XhMoNcaxPzc": {
+      "id": "XhMoNcaxPzc",
+      "title": "Trails Committee 12/3/26",
+      "description": "",
+      "published_at": "2026-12-04T15:20:44Z",
+      "duration_s": 4801,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-04T19:54:48Z",
+      "meeting_date": "2026-12-03",
+      "week": "2026-11-30",
+      "processed_at": "2026-12-04T19:56:15Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
+    },
+    "986TdfraUqY": {
+      "id": "986TdfraUqY",
+      "title": "Cultural Arts Council 12/3/26",
+      "description": "",
+      "published_at": "2026-12-04T14:27:20Z",
+      "duration_s": 6723,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-04T19:54:48Z",
+      "meeting_date": "2026-12-03",
+      "week": "2026-11-30",
+      "processed_at": "2026-12-04T19:57:39Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
     }
   },
   "usage": {
@@ -5027,13 +5065,21 @@
       "output_tokens": 8861,
       "thought_tokens": 29334,
       "tool_use_tokens": 0
+    },
+    "2026-12-04": {
+      "video_minutes": 341,
+      "calls": 18,
+      "input_tokens": 949286,
+      "output_tokens": 18368,
+      "thought_tokens": 54196,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-03T13:52:35Z",
+    "at": "2026-12-04T19:54:48Z",
     "discovered": 33,
-    "summarized": 5,
+    "summarized": 3,
     "refreshed": 0,
-    "errors": 1
+    "errors": 0
   }
 }

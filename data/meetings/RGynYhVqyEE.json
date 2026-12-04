@@ -1,0 +1,253 @@
+{
+  "video": {
+    "id": "RGynYhVqyEE",
+    "title": "Select Board Meeting 12/2/26",
+    "published_at": "2026-12-02T23:26:38Z",
+    "duration_s": 8963
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Select Board",
+    "meeting_date": "2026-12-02",
+    "headline": "The Select Board reviewed FY28 department budgets, examined remediation options for the contaminated Atwood water tank site, and advanced conservation land donations.",
+    "summary": "The Select Board held FY28 preliminary budget hearings with the Library, Youth and Family Services, Recreation, and the Council on Aging to evaluate impact scenarios across potential spending constraints. Developer representatives presented plans to convey open space land for conservation at 120 Turnpike Road as part of a 40B approval. The board also reviewed soil remediation pathways and grant options for lead contamination at the former Atwood water tank parcel. In other business, officials received updates on town revenue funds, local school partnerships, and Tricentennial First Day event planning.",
+    "topics": [
+      {
+        "title": "Private schools community update",
+        "category": "Schools",
+        "importance": "medium",
+        "summary": "Heads of school from Fay School and St. Mark's School gave an overview of their collaborative work with the town and ongoing community initiatives. Discussion included St. Mark's hosting town anniversary events such as a drone show and Santa helicopter landing, shared facilities, and student community service involvement.",
+        "key_details": [
+          "Fay School serves over 600 students from Pre-K through 9th grade, including 82 Southborough resident students who receive over $400,000 in financial aid.",
+          "St. Mark's School covers more than 200 acres and partners with town departments for facility use and community events.",
+          "Both schools host biannual community leader luncheons with town officials, emergency services, and local clergy."
+        ],
+        "outcome": "Information received; no formal vote taken.",
+        "why_it_matters": null,
+        "start_seconds": 247,
+        "end_seconds": null
+      },
+      {
+        "title": "120 Turnpike Road conservation land conveyance",
+        "category": "Development & zoning",
+        "importance": "high",
+        "summary": "George Connors of Ferris Development Group presented preliminary details on conveying land to the town for conservation purposes, fulfilling a condition of a Chapter 40B development approval at 120 Turnpike Road. The board discussed town liability, existing swale maintenance easements benefiting the developer's septic system, and environmental testing records.",
+        "key_details": [
+          "The proposed deed donation requires acceptance by both the Select Board and the Conservation Commission.",
+          "A 21E Phase I environmental assessment showed the parcel clean, which town counsel will review.",
+          "Drainage and septic swale easements exist on the property to support the proposed 40B development.",
+          "The Conservation Commission previously reviewed the transfer on November 19 and is set to review it again on December 10."
+        ],
+        "outcome": "Continued to the December 15 Select Board meeting for formal consideration and vote.",
+        "why_it_matters": "Acceptance transfers property into town ownership for permanent conservation while balancing potential town maintenance liabilities for private drainage easements.",
+        "start_seconds": 1042,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 budget review: Library",
+        "category": "Budget & taxes",
+        "importance": "high",
+        "summary": "Library Trustees and Director Ryan Donovan presented FY28 budget scenarios A (actual FY26 operating expenses plus contractual salary adjustments) and B (flat FY27 bottom-line spending). Library officials warned that deep operational cuts could threaten state accreditation under Massachusetts Board of Library Commissioners standards.",
+        "key_details": [
+          "State rules mandate that at least 16 percent of the library's overall budget go toward materials to maintain certification.",
+          "Southborough library funding is currently at 0.93 percent of the municipal operating budget, below the statewide average of 1.24 percent.",
+          "Budget B would require eliminating library programming funds and staff professional development.",
+          "A vacant part-time staff position will remain unfilled to manage payroll costs.",
+          "Active Southborough library cardholders total 5,816 residents."
+        ],
+        "outcome": "Discussion only; final budget decisions will be made in January.",
+        "why_it_matters": "Failure to meet state library spending thresholds could lead to decertification, jeopardizing state aid and reciprocal lending privileges with other libraries.",
+        "start_seconds": 1575,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 budget review: Youth and Family Services",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "Director Sarah Cahill presented budget options for Southborough Youth and Family Services. To reduce expenses, the department reduced the business administrator position from 40 to 35 hours per week and discussed alternative funding models for the mental health Interface referral service contract.",
+        "key_details": [
+          "Non-salary operational budget stands at $41,000 under budget scenario A.",
+          "The Interface referral service contract is projected at $15,000 for the upcoming fiscal year.",
+          "Board members suggested exploring opioid settlement funds to cover the Interface mental health referral contract.",
+          "Department moved operations to the South Union / Flag School building, causing non-recurring furniture and office setup costs in FY26 actuals."
+        ],
+        "outcome": "Discussion only; staff will explore offsetting contract costs with opioid settlement funds.",
+        "why_it_matters": null,
+        "start_seconds": 2619,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 budget review: Recreation Department",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "Recreation Director Travis Farley and Recreation Commission Chair Kristin presented the department's budget plans. The department operates primarily through revolving funds, keeping tax-supported general fund requests limited to basic full-time salaries and contracted maintenance.",
+        "key_details": [
+          "FY28 tax-supported request totals just over $190,000 for two full-time staff salaries.",
+          "Town receives roughly $300,000 in state PILOT funding from DCR for 9-11 Field property and reimburses about $50,000 for the town's portion of use.",
+          "Contracted services include $4,250 for annual playground safety inspections and $2,800 for trail mowing.",
+          "Department is coordinating with the Department of Public Works to merge trail mowing contracts for municipal cost savings."
+        ],
+        "outcome": "Budget review completed; discussions with DPW on combined mowing contracts will continue.",
+        "why_it_matters": null,
+        "start_seconds": 3397,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 budget review: Council on Aging",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "Council on Aging Director Peg Leonard and Board Chair Doug Peck reviewed Senior Center operations and FY28 budget requests. The center transitioned its clinic nursing services to a regional state-funded Visiting Nurse Association grant, reducing local tax spending.",
+        "key_details": [
+          "The previous town nurse worked 7 hours weekly before retirement; the new regional VNA grant currently provides 3 hours weekly on Thursdays from 9 AM to 12 PM.",
+          "The regional grant is shared among Holliston, Northborough, Westborough, and Southborough.",
+          "Removing nursing salary from the town operating budget saves approximately $20,800.",
+          "The town intends to assess service demand under the 3-hour schedule before requesting additional funding."
+        ],
+        "outcome": "Discussion completed; nursing services will start under the grant model with hours monitored.",
+        "why_it_matters": null,
+        "start_seconds": 4119,
+        "end_seconds": null
+      },
+      {
+        "title": "Special revenue funds and unspent balances review",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "Finance staff reviewed special revenue accounts and stagnant balances across municipal departments to identify funds that can offset the FY28 operating budget or close out to free cash.",
+        "key_details": [
+          "The town holds approximately $250,000 in opioid settlement funds under Select Board purview, with additional receipts anticipated.",
+          "Cemetery lot sale balances are being analyzed to help offset general fund costs in FY28.",
+          "Unspent balances in completed capital projects, including tower truck expenses, will be closed out to free cash.",
+          "A $30,000 prior Town Meeting appropriation for tree maintenance and inventories may be used to leverage state matching grants."
+        ],
+        "outcome": "Staff will finalize recommendations on reallocating balances ahead of the December 15 meeting.",
+        "why_it_matters": null,
+        "start_seconds": 4878,
+        "end_seconds": null
+      },
+      {
+        "title": "Town announcements and board reports",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "The board received updates on several town initiatives, including the special act to make the Town Clerk an appointed position, results from the annual town survey, and schedule details for the upcoming 300th Anniversary First Day celebration.",
+        "key_details": [
+          "The town survey received more than 800 responses, up from 200 last year; results will be presented in January.",
+          "First Day celebrations on January 1, 2027 will run from 9:00 AM to 5:30 PM, concluding with a 300-drone light show launched from St. Mark's School.",
+          "Firefighter William Kipp received a state meritorious conduct citation for a tree rescue conducted in June.",
+          "Town staff transitioned business license renewals to an online permitting system."
+        ],
+        "outcome": "Information received.",
+        "why_it_matters": null,
+        "start_seconds": 5655,
+        "end_seconds": null
+      },
+      {
+        "title": "Routine business: licenses, appointments, and meeting schedule",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The board handled routine business including annual license renewals, board appointments, and adjusting upcoming meeting dates to accommodate school vacation calendars.",
+        "key_details": [
+          "Approved consent agenda items C, D, and E by voice vote.",
+          "Approved annual liquor and business license renewals under consent item A.",
+          "Appointed Tony Schoener to fill a vacancy on the Board of Commissioners of Trust Funds through May 2027.",
+          "Rescheduled the February meeting from February 16 to February 23, 2027 to avoid school vacation week."
+        ],
+        "outcome": "All consent agenda motions passed unanimously.",
+        "why_it_matters": null,
+        "start_seconds": 6777,
+        "end_seconds": null
+      },
+      {
+        "title": "Atwood water tank parcel remediation options",
+        "category": "Environment & conservation",
+        "importance": "high",
+        "summary": "Select Board member Andrew Dennington and DPW Director Bill Cundiff reviewed consultant remediation options for lead-contaminated soil at the former Atwood water tank property. Abutting residents raised strong concerns regarding potential future development, neighborhood traffic, and open space preservation.",
+        "key_details": [
+          "The water tank was dismantled in 1991, leaving lead paint contamination in surrounding soil below state mandatory reporting thresholds.",
+          "A full soil excavation and replacement remediation plan was previously estimated at $823,000.",
+          "An alternative capping and containment option would reduce immediate costs but requires ongoing monitoring and limits site reuse.",
+          "October 2025 Special Town Meeting approved $15,000 for interim containment and $85,000 for engineering and design.",
+          "State and federal brownfield cleanup grants generally require an established reuse plan and can pursue the town as the responsible party for past contamination."
+        ],
+        "outcome": "The board will continue reviewing site options and cost estimates ahead of the 2027 Annual Town Meeting.",
+        "why_it_matters": "Remediating the site may require substantial town borrowing or appropriations while determining whether the parcel is preserved as open space or sold for housing.",
+        "start_seconds": 7051,
+        "end_seconds": null
+      }
+    ],
+    "votes": [
+      {
+        "motion": "Approve consent agenda items C, D, and E",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 6804
+      },
+      {
+        "motion": "Approve consent agenda items A (annual license renewals) and B (appointment of Tony Schoener to the Board of Commissioners of Trust Funds)",
+        "result": "passed",
+        "tally": "unanimous",
+        "start_seconds": 7016
+      }
+    ],
+    "public_comment": [
+      {
+        "summary": "A resident of Atwood Road opposed developing the Atwood water tank property, citing traffic congestion on narrow streets, loss of south-side open space, and lack of neighborhood notification regarding housing proposals.",
+        "start_seconds": 7984
+      },
+      {
+        "summary": "A resident of Atwood Road questioned why previously appropriated funds for interim site covering had not been implemented and argued the property should remain protected open space.",
+        "start_seconds": 8188
+      },
+      {
+        "summary": "A resident of Atwood Road requested that town officials consider density and traffic safety before proposing the sale or development of the town-owned water tank parcel.",
+        "start_seconds": 8521
+      }
+    ],
+    "upcoming": [
+      {
+        "what": "Select Board meeting with capital budget review, FY28 budget presentation, and 120 Turnpike land conveyance vote",
+        "when": "December 15, 2026"
+      },
+      {
+        "what": "Select Board vote on FY28 operating budget recommendations to Advisory Committee",
+        "when": "January 5, 2027"
+      },
+      {
+        "what": "Presentation of annual town survey results",
+        "when": "January 2027"
+      },
+      {
+        "what": "Neary School Building Committee joint meeting with town boards",
+        "when": "January 2027"
+      },
+      {
+        "what": "Annual Town Meeting",
+        "when": "March 20, 2027"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-04T19:59:56Z",
+  "usage": {
+    "total_tokens": 348346,
+    "total_input_tokens": 343392,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 983
+      },
+      {
+        "modality": "video",
+        "tokens": 342409
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 3359,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1595,
+    "initial_input_tokens": 343392
+  }
+}

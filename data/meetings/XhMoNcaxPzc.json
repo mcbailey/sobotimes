@@ -1,0 +1,135 @@
+{
+  "video": {
+    "id": "XhMoNcaxPzc",
+    "title": "Trails Committee 12/3/26",
+    "published_at": "2026-12-04T15:20:44Z",
+    "duration_s": 4801
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Trails Committee",
+    "meeting_date": "2026-12-03",
+    "headline": "The Trails Committee finalized new Peninsula Trail signage, scheduled a Scout work day, and advanced preparations for a MassTrails grant application.",
+    "summary": "The Trails Committee reviewed progress on Peninsula Trail Phase 2 improvements, including new educational wildlife signage and trail markers funded by the Choate Fund. Members planned a December 12 service day with Scout Troop 1 to clear trail sections and construct a bog bridge ahead of the town's Tricentennial New Year's Day walk. The committee also prepared outreach letters seeking regional and school support for an upcoming MassTrails grant application to fund a future Stony Brook pedestrian bridge.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The committee held roll call, tabled the approval of the November 19 minutes due to the absence of the secretary, and scheduled its next regular meeting.",
+        "key_details": [
+          "One member was absent out of the country.",
+          "The committee scheduled its next meeting for December 17, 2026, at 7:00 PM."
+        ],
+        "outcome": "Minutes tabled to the next meeting.",
+        "why_it_matters": null,
+        "start_seconds": 0,
+        "end_seconds": null
+      },
+      {
+        "title": "Peninsula Trail signage and Choate Fund grant update",
+        "category": "Parks, recreation & open space",
+        "importance": "medium",
+        "summary": "The chair reported on the completion of pad expansions, the installation of trail benches, and the final design for a large educational wildlife sign. The Choate Fund grant had a surplus of approximately $230 to $235, which trustees approved reallocating toward directional and reassurance trail signs. Members also discussed trail access across Route 85, a temporary sign warning hikers that the Stony Brook footbridge is anticipated for 2027-2028, and online interactive scavenger hunt concepts for youth.",
+        "key_details": [
+          "J&J finished pad expansions and bench installation under budget by about $300.",
+          "A surplus of roughly $230 from the Choate Fund grant was approved for extra directional H-stake signage.",
+          "An educational sign featuring local wildlife, including a Southborough bobcat photo, was sent to print.",
+          "A sign was prepared notifying users of no crossing at Stony Brook pending bridge construction in 2027-2028.",
+          "The committee discussed organizing a future accessible hike for people with mobility challenges."
+        ],
+        "outcome": "Signage will be installed before December 31, 2026.",
+        "why_it_matters": null,
+        "start_seconds": 235,
+        "end_seconds": null
+      },
+      {
+        "title": "Scout Troop 1 service day planning",
+        "category": "Parks, recreation & open space",
+        "importance": "medium",
+        "summary": "The committee coordinated an upcoming volunteer trail service day with Scout Troop 1 scheduled for the morning of December 12. Planned tasks include clearing overgrowth near the Route 85 crossing and the trail stretch between the DPW shed and Middle Road, as well as building a third bog bridge near the wooden footbridge.",
+        "key_details": [
+          "Work session set for Saturday, December 12, 2026, from 9:00 AM to 11:00 AM.",
+          "Key projects include clearing overgrown brush and vines and installing a third bog bridge over muddy terrain.",
+          "The committee will confirm wood supplies with the stewardship group before constructing the bog bridge."
+        ],
+        "outcome": "Members will finalize work assignments and tool needs with troop leaders.",
+        "why_it_matters": null,
+        "start_seconds": 3320,
+        "end_seconds": null
+      },
+      {
+        "title": "Tricentennial New Year's Day hike",
+        "category": "Parks, recreation & open space",
+        "importance": "medium",
+        "summary": "A committee member provided an update on plans for the town Tricentennial kickoff walk scheduled for January 1. The two-mile round-trip walk will depart from the Senior Center, follow the trail past the cemetery toward Parkerville Road, and feature historical photos and facts about the reservoir.",
+        "key_details": [
+          "Scheduled for January 1, 2027, from 1:00 PM to 2:00 PM, weather permitting.",
+          "The walk will start at the Senior Center and cover approximately one mile out to Parkerville Road and one mile back.",
+          "Registration will be capped at around 30 participants through the Tricentennial Committee.",
+          "Committee members will prepare historical information and trail brochures for attendees."
+        ],
+        "outcome": "Information and registration details will be coordinated with the Tricentennial Committee.",
+        "why_it_matters": null,
+        "start_seconds": 3615,
+        "end_seconds": null
+      },
+      {
+        "title": "MassTrails grant outreach and support letters",
+        "category": "Parks, recreation & open space",
+        "importance": "high",
+        "summary": "The committee reviewed the preparation of support letters required for the upcoming MassTrails grant application to fund the Stony Brook pedestrian bridge. The chair outlined plans to draft letters tailored for local state legislators, the Select Board, and regional school districts to establish an outdoor education partnership.",
+        "key_details": [
+          "Support letters are being sought from the Select Board, Senator Eldridge, and Representative Kate Donaghue.",
+          "Outreach will target Southborough and Framingham schools to partner on outdoor educational programming.",
+          "Draft project synopses and request letters are scheduled to be sent to stakeholders for endorsement."
+        ],
+        "outcome": "Draft letters will be finalized over the weekend for distribution.",
+        "why_it_matters": "Grant funding from MassTrails is required to design and build the planned Stony Brook pedestrian footbridge connecting the Peninsula Trail network.",
+        "start_seconds": 4238,
+        "end_seconds": null
+      }
+    ],
+    "votes": [],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "Scout Troop 1 trail service work day",
+        "when": "December 12, 2026"
+      },
+      {
+        "what": "Trails Committee regular meeting",
+        "when": "December 17, 2026"
+      },
+      {
+        "what": "Tricentennial First Day Trail Walk",
+        "when": "January 1, 2027"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-04T19:56:15Z",
+  "usage": {
+    "total_tokens": 187411,
+    "total_input_tokens": 184370,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 183388
+      },
+      {
+        "modality": "text",
+        "tokens": 982
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1554,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1487,
+    "initial_input_tokens": 184370
+  }
+}
