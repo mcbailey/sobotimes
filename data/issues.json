@@ -1658,18 +1658,18 @@
       "category": "Library, arts & community",
       "first_seen": "2026-11-16",
       "last_seen": "2026-12-03",
-      "status": "On December 3, 2026, the Southborough Cultural Arts Council finalized its FY27 funding allocations, unanimously approving $8,800 across 13 community arts projects and denying 17 other applications due to limited funds. Denied applicants have a 15-day window to request reconsideration once notices are sent through the Massachusetts Cultural Council system. Following that reconsideration period, the council will issue formal approval letters with reimbursement requirements and work on drafting local guidelines.",
+      "status": "The Southborough Cultural Arts Council has approved 13 grant awards totaling $8,800 for FY27 and voted to deny 17 other proposals due to limited funding. Rejection notices are being issued through the Massachusetts Cultural Council system, opening a 15-day window for applicants to request reconsideration. Approved applicants will receive formal notification and reimbursement guidelines, while the council prepares to draft updated local guidelines.",
       "status_as_of": "2026-12-03",
       "positions": [
         {
           "body": "Southborough Cultural Arts Council",
           "stance": "support",
-          "detail": "Voted unanimously on December 3, 2026, to award $8,800 to 13 projects and deny 17 others based on available funds and community impact."
+          "detail": "Voted unanimously on Dec 3 to approve 13 project grants and deny 17 others after dedicating its entire $8,809.43 allocation directly to awards."
         }
       ],
-      "next": "",
+      "next": "Southborough Cultural Arts Council meeting on January 19, 2027",
       "significance": 2,
-      "status_fingerprint": "b1b57b87abf8cb09",
+      "status_fingerprint": "5fe0df4d81329433",
       "status_model": "gemini-3.8-flash"
     },
     "fy27-operating-budget": {

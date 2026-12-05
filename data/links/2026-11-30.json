@@ -1,6 +1,6 @@
 {
   "week": "2026-11-30",
-  "fingerprint": "501923f6522621ce",
+  "fingerprint": "068de8d5e3c88735",
   "topics": {
     "986TdfraUqY#0": {
       "issue": null,
@@ -179,7 +179,7 @@
   "upcoming": {
     "986TdfraUqY#u0": {
       "date": "2027-01-19",
-      "issue": null
+      "issue": "fy27-cultural-council-grants"
     },
     "Ga1M-0Ym1Dc#u0": {
       "date": "2026-12-15",
@@ -239,5 +239,5 @@
     }
   },
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-04T20:03:39Z"
+  "generated_at": "2026-12-05T19:36:56Z"
 }
