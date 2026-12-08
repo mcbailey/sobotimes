@@ -1809,23 +1809,23 @@
       "category": "Budget & taxes",
       "first_seen": "2026-10-19",
       "last_seen": "2026-11-30",
-      "status": "The FY28 capital budget is under review as the Capital Improvement and Planning Committee works to reduce approximately $2.14 million in departmental requests to meet an informal Select Board target of $1.2 million and avoid a Proposition 2 1/2 operating override. The committee supports urgent safety needs like the $250,000 Woodward School staircase replacement, but is recommending cuts, phasing, or separate ballot exclusions for lower-priority projects and DPW vehicles. The committee is also seeking Select Board guidance on whether to lower the borrowing threshold from $300,000 to $200,000 to shift more projects into Town Meeting borrowing articles. Final committee recommendations will be presented to the Select Board on December 15.",
+      "status": "Town departmental capital requests for FY28 total approximately $2.14 million against an informal Select Board target of $1.2 million aimed at avoiding a Proposition 2 1/2 operating override. The Capital Improvement and Planning Committee is trimming and phasing requests, endorsing immediate safety work on the Woodward School stairs while recommending reductions to school sink replacements and public works vehicle purchases. Key unresolved questions include whether to lower the town bonding threshold from $300,000 to $200,000 to finance more projects through borrowing or to place certain equipment on the ballot as capital exclusions. The committee is scheduled to present its final recommendations to the Select Board on December 15, 2026.",
       "status_as_of": "2026-11-30",
       "positions": [
         {
           "body": "Capital Improvement and Planning Committee",
           "stance": "mixed",
-          "detail": "Supports funding high-priority safety projects like the Woodward stairs while recommending reductions, phasing, or separate ballot exclusions for other capital requests to meet the $1.2 million levy target."
+          "detail": "Supports urgent needs like the Woodward School stairs but recommends reducing, phasing, or finding alternative funding for school sinks and DPW trucks to meet budget targets."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Put forward $710,000 in FY28 capital requests for Woodward School stair replacement, Finn School perimeter fencing, and multi-school sink replacements."
+          "detail": "Submitted $710,000 in FY28 capital requests covering Woodward School stair replacement, Finn School perimeter fencing, and sink replacements."
         }
       ],
-      "next": "Capital Improvement and Planning Committee meeting to finalize FY28 recommendations on December 7, 2026.",
+      "next": "Select Board review of FY28 capital budget recommendations on December 15, 2026.",
       "significance": 5,
-      "status_fingerprint": "5bc1f624ab1e2270",
+      "status_fingerprint": "0f54c4e4779b39e0",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-operating-budget": {

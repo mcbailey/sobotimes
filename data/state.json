@@ -5100,11 +5100,19 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-08": {
+      "video_minutes": 0,
+      "calls": 1,
+      "input_tokens": 3142,
+      "output_tokens": 325,
+      "thought_tokens": 2274,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-08T00:48:06Z",
-    "discovered": 33,
+    "at": "2026-12-08T22:38:56Z",
+    "discovered": 31,
     "summarized": 0,
     "refreshed": 0,
     "errors": 0
