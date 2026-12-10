@@ -1,0 +1,105 @@
+{
+  "video": {
+    "id": "lsYGg9In2Zc",
+    "title": "Capital Improvement & Planning Committee 12/7/26",
+    "published_at": "2026-12-09T15:07:37Z",
+    "duration_s": 2226
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Capital Improvement & Planning Committee",
+    "meeting_date": "2026-12-07",
+    "headline": "CIPIC categorized $1.66 million in FY28 capital requests into priority tiers ahead of a joint meeting with town boards.",
+    "summary": "The Capital Improvement and Planning Committee prepared its capital recommendation presentation for an upcoming joint meeting with the Select Board and Advisory Committee. Members established priority tiers for FY28 requests, separating $1.662 million in general fund appropriations from $455,000 in water fund items and $150,000 in standalone maintenance warrant articles. The committee voted unanimously to finalize the presentation structure and deferred a vote on the town's draft capital policy to a future meeting.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The committee handled routine administrative business, including approving previous meeting minutes with minor edits. The meeting concluded with a routine vote to adjourn.",
+        "key_details": [
+          "Approved meeting minutes from November 16, 2026."
+        ],
+        "outcome": "Minutes approved.",
+        "why_it_matters": null,
+        "start_seconds": 17,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 capital plan presentation and prioritization",
+        "category": "Budget & taxes",
+        "importance": "high",
+        "summary": "The committee reviewed and sorted FY28 department capital requests into high-priority must-haves, items subject to phasing or further discussion, and borderline requests. Total general fund appropriations stand at $1.662 million, alongside $455,000 in water fund appropriations and $150,000 in separate capital maintenance articles. The committee voted to approve the presentation slides with added details distinguishing leased items and priority tiers for the upcoming joint meeting with the Select Board and Advisory Committee.",
+        "key_details": [
+          "Identified $1.662 million in general fund capital requests and $455,000 in water fund requests.",
+          "Separated annual maintenance requests into distinct articles: $125,000 for facilities and $25,000 for recreation fields.",
+          "School projects discussed include $360,000 total for bird bath sinks ($120,000 at Finn and $240,000 at Trottier), $100,000 for Finn fencing, and $250,000 for Woodward front stairs.",
+          "DPW requests reviewed include replacement of Truck 42 and Truck 49 ($275,000), a brine tank, and a Gator utility vehicle.",
+          "Emergency items and vehicles include an $80,000 fire prevention car, a $14,000 light tower, a facilities pickup truck ($70,000), a police cruiser, and a replacement SCBA fill station."
+        ],
+        "outcome": "Approved the presentation slides with agreed edits by a 3-0 vote.",
+        "why_it_matters": "The capital plan determines town borrowing, equipment replacement, and building repairs that affect municipal taxes and public services.",
+        "start_seconds": 114,
+        "end_seconds": null
+      },
+      {
+        "title": "Draft capital policy review",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "The committee briefly addressed the ongoing review of the town draft capital policy. Members postponed formal discussion and voting until after the upcoming presentation to the Select Board and Advisory Committee.",
+        "key_details": [
+          "Members agreed to review the policy text individually before taking a vote.",
+          "A member suggested holding an in-person meeting at Town Hall for the capital policy discussion."
+        ],
+        "outcome": "Discussion and vote postponed to a future meeting.",
+        "why_it_matters": null,
+        "start_seconds": 2084,
+        "end_seconds": null
+      }
+    ],
+    "votes": [
+      {
+        "motion": "To approve the capital plan presentation slides with the edits discussed.",
+        "result": "passed",
+        "tally": "3-0",
+        "start_seconds": 2005
+      }
+    ],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "Joint meeting with the Select Board and Advisory Committee on the capital budget",
+        "when": "next week"
+      },
+      {
+        "what": "CIPIC discussion and vote on the draft capital policy",
+        "when": "next meeting"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-10T01:47:26Z",
+  "usage": {
+    "total_tokens": 88285,
+    "total_input_tokens": 85985,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 982
+      },
+      {
+        "modality": "video",
+        "tokens": 85003
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1092,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1208,
+    "initial_input_tokens": 85985
+  }
+}

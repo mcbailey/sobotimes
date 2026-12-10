@@ -1,0 +1,147 @@
+{
+  "video": {
+    "id": "QUUHxGZBF7M",
+    "title": "Youth Commission 12/8/26",
+    "published_at": "2026-12-09T15:27:37Z",
+    "duration_s": 3839
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Youth Commission",
+    "meeting_date": "2026-12-08",
+    "headline": "The Youth Commission reviewed FY28 budget adjustments to preserve direct mental health referrals and reported supporting 218 residents through Holiday Giving.",
+    "summary": "Southborough Youth and Family Services reported completing its move to Flagg School and supporting 218 residents through its Holiday Giving program with aid from a $10,000 Trust Fund Committee donation. Director Sarah Lucas outlined FY28 budget negotiations with the Select Board, which resulted in a $13,000 contract for the INTERFACE mental health referral service to maintain direct resident access without internal gatekeeping. The commission also discussed preliminary concepts for fire department crisis co-response and identified support groups for adults with disabilities and their parents as an unaddressed community need.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The commission called the meeting to order, approved previous meeting minutes, and set its next meeting date.",
+        "key_details": [
+          "Approved minutes from the November 10, 2026 meeting.",
+          "Scheduled the next meeting for January 12, 2027, with the format (virtual or hybrid) to be decided."
+        ],
+        "outcome": "Minutes approved.",
+        "why_it_matters": null,
+        "start_seconds": 0,
+        "end_seconds": null
+      },
+      {
+        "title": "SYFS department operations and public safety collaboration",
+        "category": "Health & human services",
+        "importance": "medium",
+        "summary": "Director Sarah Lucas provided operational updates on settling into Flagg School and initial conversations regarding mental health support for emergency calls. Lucas also reported on staffing and community education initiatives.",
+        "key_details": [
+          "Flagg School offices were equipped with audiovisual hardware to support future hybrid public meetings.",
+          "Welcomed new business administrator Lisa Novello and began interviews for 2027-2028 interns.",
+          "Surplus office furniture from the South Union building was donated to a Colonial Gardens senior and to a regional furniture bank.",
+          "Fire Chief Puntini approached SYFS about exploring on-scene mental health clinician support for emergency calls, based on a model used in Foxborough.",
+          "Emily presented a digital wellness and scam-prevention lunch-and-learn for approximately 22 attendees at the Senior Center in partnership with police and IT staff."
+        ],
+        "outcome": "Lucas will consult with Foxborough staff to research the logistics and training requirements for fire department mental health co-response.",
+        "why_it_matters": null,
+        "start_seconds": 102,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 operating budget and INTERFACE referral contract",
+        "category": "Budget & taxes",
+        "importance": "high",
+        "summary": "Lucas reported on budget meetings with the Select Board regarding the FY28 operating budget and the town contract for the INTERFACE mental health referral service. The agreed adjustment allows the service to remain available directly to all residents without requiring internal town staff screening.",
+        "key_details": [
+          "The Select Board requested reducing the INTERFACE contract line from the proposed $15,000 in Budget A to $13,000.",
+          "INTERFACE confirmed it can provide service under the $13,000 contract.",
+          "The approved plan avoids the alternative Budget B proposal, which would have required SYFS staff to act as gatekeepers screening resident requests before granting access."
+        ],
+        "outcome": "SYFS agreed to a $13,000 INTERFACE contract for FY28.",
+        "why_it_matters": "Residents will continue to have direct, confidential access to mental health referral navigators without having to disclose their personal circumstances to town staff.",
+        "start_seconds": 465,
+        "end_seconds": null
+      },
+      {
+        "title": "Community outreach and programming for adults with disabilities",
+        "category": "Health & human services",
+        "importance": "medium",
+        "summary": "Commission members discussed outreach efforts and highlighted a significant town gap in social and support services for adults with developmental disabilities and their caregiving parents. The board discussed possible peer gatherings, hobby groups, and caregiver support forums.",
+        "key_details": [
+          "December outreach focuses on mindfulness and presence during the busy holiday season.",
+          "Members noted that families of adult children with autism and other disabilities face isolation and sudden loss of state support systems after age 18.",
+          "Proposed ideas included caregiver meetups for resource sharing and social activities such as gaming, Dungeons & Dragons, or maker clubs.",
+          "The commission considered using the new Flagg School conference space or public library spaces for future gatherings."
+        ],
+        "outcome": "Commissioners agreed to place support for adults with disabilities and their families on a future meeting agenda.",
+        "why_it_matters": null,
+        "start_seconds": 1658,
+        "end_seconds": null
+      },
+      {
+        "title": "Town-wide salary and government structure studies",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "Lucas provided brief updates on two ongoing town-wide studies impacting municipal administration and personnel. Both studies are advancing toward formal public presentations.",
+        "key_details": [
+          "The Personnel Board received employee feedback and appeals regarding the consultant's draft salary classification study before Thanksgiving.",
+          "Two public listening sessions on the town government structure study were held in late November.",
+          "The government structure consultant is expected to formally present recommendations to the town on December 14 or 15, 2026."
+        ],
+        "outcome": "Information only; recommendations from both studies will go before town boards.",
+        "why_it_matters": null,
+        "start_seconds": 2679,
+        "end_seconds": null
+      },
+      {
+        "title": "Holiday Giving program and rising community assistance demands",
+        "category": "Health & human services",
+        "importance": "medium",
+        "summary": "Lucas reported on final numbers for the 2026 Holiday Giving program and discussed rising financial stress among residents. Staff noted potential impacts from upcoming federal and state healthcare benefit changes.",
+        "key_details": [
+          "A total of 218 residents participated in the Holiday Giving program, spanning seniors, children, and families.",
+          "Adults received $100 gift cards and children received $150 cards for groceries, gas, and retail needs, with volunteer shoppers completing purchases in three days.",
+          "The Southborough Trust Fund Committee provided a $10,000 contribution to support the program due to heightened need.",
+          "Staff noted concern over expected changes to public benefits, work requirements, and healthcare eligibility taking effect in January."
+        ],
+        "outcome": "Gift cards are being distributed through the food pantry and individual SYFS appointments.",
+        "why_it_matters": null,
+        "start_seconds": 2955,
+        "end_seconds": null
+      }
+    ],
+    "votes": [],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "Finalize 2027 town financial assistance application updates and translation into five languages",
+        "when": "December 23, 2026"
+      },
+      {
+        "what": "Youth Commission next meeting",
+        "when": "January 12, 2027"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-10T01:46:54Z",
+  "usage": {
+    "total_tokens": 151724,
+    "total_input_tokens": 147631,
+    "input_tokens_by_modality": [
+      {
+        "modality": "video",
+        "tokens": 146650
+      },
+      {
+        "modality": "text",
+        "tokens": 981
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1725,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 2368,
+    "initial_input_tokens": 147631
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "headline": "Town committees advanced FY28 budget preparations, with CIPIC prioritizing $1.66 million in capital requests and SYFS securing direct mental health referral services.",
+  "synopsis": "Town committees focused heavily on FY28 budget planning this week. The Capital Improvement and Planning Committee voted to approve its presentation classifying $1.662 million in general fund requests into priority tiers ahead of a joint meeting with town boards. Southborough Youth and Family Services reached an agreement to fund a $13,000 contract for the INTERFACE referral service, preserving direct mental health access for residents without town staff gatekeeping. SYFS also reported assisting 218 residents through its Holiday Giving program and initiated preliminary discussions with the Fire Department regarding on-scene mental health crisis co-response.",
+  "highlights": [
+    {
+      "title": "Prioritizing FY28 capital requests",
+      "why": "CIPIC voted to finalize its presentation organizing $1.662 million in general fund capital requests and $455,000 in water fund items into priority tiers for upcoming joint reviews.",
+      "body": "Capital Improvement & Planning Committee",
+      "importance": "high",
+      "video_id": "lsYGg9In2Zc",
+      "start_seconds": 114
+    },
+    {
+      "title": "Preserving direct mental health referral access",
+      "why": "SYFS agreed to a $13,000 contract for the INTERFACE referral service, ensuring residents can continue accessing mental health provider matches without requiring staff screening.",
+      "body": "Youth Commission",
+      "importance": "high",
+      "video_id": "QUUHxGZBF7M",
+      "start_seconds": 465
+    },
+    {
+      "title": "Holiday Giving program aids 218 residents",
+      "why": "The department distributed grocery and retail gift cards to 218 residents facing financial strain, supported by a $10,000 contribution from the Southborough Trust Fund Committee.",
+      "body": "Youth Commission",
+      "importance": "medium",
+      "video_id": "QUUHxGZBF7M",
+      "start_seconds": 2955
+    },
+    {
+      "title": "Exploring public safety mental health co-response",
+      "why": "SYFS began researching logistics from Foxborough after the Fire Chief proposed exploring on-scene mental health clinician support during emergency calls.",
+      "body": "Youth Commission",
+      "importance": "medium",
+      "video_id": "QUUHxGZBF7M",
+      "start_seconds": 102
+    },
+    {
+      "title": "Addressing service gaps for adults with disabilities",
+      "why": "Commissioners discussed plans to develop caregiver support forums and social gatherings to support adults with developmental disabilities after they age out of state school services.",
+      "body": "Youth Commission",
+      "importance": "medium",
+      "video_id": "QUUHxGZBF7M",
+      "start_seconds": 1658
+    }
+  ],
+  "looking_ahead": [
+    {
+      "what": "Joint meeting with the Select Board and Advisory Committee on the capital budget",
+      "when": "next week",
+      "body": "Capital Improvement & Planning Committee"
+    },
+    {
+      "what": "Finalize 2027 town financial assistance application updates and translation into five languages",
+      "when": "December 23, 2026",
+      "body": "Youth Commission"
+    },
+    {
+      "what": "Discussion and vote on the draft town capital policy",
+      "when": "next meeting",
+      "body": "Capital Improvement & Planning Committee"
+    },
+    {
+      "what": "Youth Commission next meeting",
+      "when": "January 12, 2027",
+      "body": "Youth Commission"
+    }
+  ],
+  "week": "2026-12-07",
+  "fingerprint": "3e1ff9307ca9575e",
+  "video_ids": [
+    "QUUHxGZBF7M",
+    "lsYGg9In2Zc"
+  ],
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-10T01:47:55Z"
+}

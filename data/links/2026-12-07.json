@@ -1,0 +1,67 @@
+{
+  "week": "2026-12-07",
+  "fingerprint": "2ad88438632d48b7",
+  "topics": {
+    "QUUHxGZBF7M#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "QUUHxGZBF7M#1": {
+      "issue": "youth-services-flagg-school-relocation",
+      "category": "Health & human services"
+    },
+    "QUUHxGZBF7M#2": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "QUUHxGZBF7M#3": {
+      "issue": null,
+      "category": "Health & human services"
+    },
+    "QUUHxGZBF7M#4": {
+      "issue": "town-governance-study",
+      "category": "Governance & committees"
+    },
+    "QUUHxGZBF7M#5": {
+      "issue": null,
+      "category": "Health & human services"
+    },
+    "lsYGg9In2Zc#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "lsYGg9In2Zc#1": {
+      "issue": "fy28-capital-budget",
+      "category": "Budget & taxes"
+    },
+    "lsYGg9In2Zc#2": {
+      "issue": "municipal-financial-policies",
+      "category": "Budget & taxes"
+    }
+  },
+  "votes": {
+    "lsYGg9In2Zc#v0": {
+      "issue": "fy28-capital-budget"
+    }
+  },
+  "upcoming": {
+    "QUUHxGZBF7M#u0": {
+      "date": "2026-12-23",
+      "issue": null
+    },
+    "QUUHxGZBF7M#u1": {
+      "date": "2027-01-12",
+      "issue": null
+    },
+    "lsYGg9In2Zc#u0": {
+      "date": null,
+      "issue": "fy28-capital-budget"
+    },
+    "lsYGg9In2Zc#u1": {
+      "date": null,
+      "issue": "municipal-financial-policies"
+    }
+  },
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-10T01:48:07Z"
+}

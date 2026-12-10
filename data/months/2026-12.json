@@ -1,79 +1,81 @@
 {
-  "headline": "Southborough began FY28 budget reviews, evaluated cleanup options for the contaminated Atwood site, and awarded $8,800 in annual cultural grants.",
-  "synopsis": "Southborough officials focused on early planning for the FY28 operating budget as municipal department heads presented spending scenarios to the Select Board amid potential fiscal constraints. The board also evaluated remediation strategies for lead-contaminated soil at the former Atwood water tank property while abutters urged open space preservation. Review of a proposed 6.2-acre conservation land conveyance tied to the 120 Turnpike Road development was continued to mid-December to address developer easements and town liability. Meanwhile, the Southborough Cultural Arts Council awarded $8,800 across 13 community programs and rejected 17 applications due to limited funds. Additionally, the Trails Committee advanced preparations for a $100,000 state grant application for the Stony Brook pedestrian bridge and finalized Phase 1 signage on the Peninsula Trail.",
+  "headline": "Town boards advanced FY28 operating and capital budget reviews while examining cleanup costs for the lead-contaminated Atwood parcel.",
+  "synopsis": "Southborough town boards and departments intensified preparations for fiscal year 2028 operating and capital budgets, weighing cost reductions and potential override scenarios. The Capital Improvement and Planning Committee prioritized $1.662 million in general fund capital requests, while the Select Board examined departmental budgets and warned of potential service impacts. Officials also reviewed remediation options and neighbor concerns regarding lead-contaminated soil at the former Atwood water tank site ahead of Town Meeting. Meanwhile, the Trails Committee advanced its MassTrails grant push for the Stony Brook pedestrian bridge, and the Cultural Arts Council awarded $8,800 across 13 local initiatives. Additionally, the Select Board deferred action on accepting open space land at 120 Turnpike Road pending legal and drainage reviews.",
   "top_items": [
     {
-      "title": "Select Board begins FY28 municipal department budget reviews",
-      "why": "The Select Board reviewed preliminary FY28 budget scenarios for several town departments facing spending constraints. Library officials warned that bottom-line spending freezes could jeopardize state accreditation.",
-      "body": "The Select Board initiated FY28 budget reviews with presentations from the Library, Youth and Family Services, Recreation, and the Council on Aging. Departments presented baseline and level-funded options, detailing potential service impacts such as reduced administrative hours and modified vendor contracts. Library Trustees and Director Ryan Donovan cautioned that flat operational funding could threaten compliance with Massachusetts Board of Library Commissioners standards. The Select Board will continue evaluating departmental requests through December before finalizing recommended figures in January.",
+      "title": "FY28 Capital Budget Prioritization",
+      "why": "The Capital Improvement and Planning Committee sorted $1.662 million in general fund requests into priority tiers to meet fiscal targets.",
+      "body": "The Capital Improvement and Planning Committee reviewed and categorized FY28 capital requests, distinguishing essential items from those that could be phased or funded separately. General fund appropriations totaled $1.662 million alongside $455,000 in water fund requests. The committee voted 3-0 to approve an updated presentation for upcoming joint budget discussions with the Select Board and Advisory Committee.",
+      "importance": "high",
+      "video_id": "lsYGg9In2Zc",
+      "start_seconds": 114,
+      "issue": "fy28-capital-budget"
+    },
+    {
+      "title": "Select Board FY28 Library Budget Review",
+      "why": "Library officials presented level-service and flat-funding budget options, cautioning that severe cuts could risk state library accreditation.",
+      "body": "The Select Board reviewed FY28 budget scenarios presented by the Library Trustees and Library Director Ryan Donovan. Officials outlined Scenario A, reflecting actual operating expenses with contractual salary adjustments, and Scenario B, maintaining flat FY27 spending. Trustees warned that deeper spending cuts could jeopardize compliance with Massachusetts Board of Library Commissioners standards.",
       "importance": "high",
       "video_id": "RGynYhVqyEE",
       "start_seconds": 1575,
       "issue": "fy28-operating-budget"
     },
     {
-      "title": "Remediation options reviewed for contaminated Atwood water tank site",
-      "why": "Consultant cleanup proposals were presented to address lead-contaminated soil at the town-owned Atwood parcel. Abutting residents spoke against potential housing development, advocating instead to keep the parcel as open space.",
-      "body": "Select Board member Andrew Dennington and Public Works Director Bill Cundiff reviewed consultant remediation plans for lead-contaminated soil at the former Atwood water tank site. Options under consideration include full soil excavation estimated at $823,000 versus a lower-cost capping and containment remedy. Neighboring residents expressed strong concerns about traffic and potential future housing construction, urging the town to implement interim soil coverings and preserve the land as open space. The Select Board will continue assessing costs and options ahead of the 2027 Annual Town Meeting.",
+      "title": "Atwood Water Tank Soil Remediation Options",
+      "why": "Town officials reviewed cleanup methods for lead-contaminated soil at the Atwood property while abutters urged preserving the site as open space.",
+      "body": "Select Board member Andrew Dennington and DPW Director Bill Cundiff reviewed consultant proposals to address lead contamination at the former Atwood water tank property. Neighborhood residents voiced strong objections to any future housing development on the parcel, citing traffic and open space concerns. The board will continue evaluating remediation approaches and cost estimates ahead of the 2027 Annual Town Meeting.",
       "importance": "high",
       "video_id": "RGynYhVqyEE",
       "start_seconds": 7051,
       "issue": "atwood-property-remediation"
     },
     {
-      "title": "Board reviews open space conveyance for 120 Turnpike Road",
-      "why": "The Select Board examined the proposed donation of 6.2 acres of conservation land required under a Chapter 40B development approval. Action was continued to December 15 to address town liability, swale maintenance easements, and environmental records.",
-      "body": "George Connors of Ferris Development Group presented details on the proposed conveyance of 6.2 acres of open space to the town, a requirement of the Chapter 40B residential approval at 120 Turnpike Road. Select Board members raised concerns regarding municipal liability, historical environmental testing, and ongoing developer maintenance easements for drainage swales that support the project's septic system. The board continued the hearing to December 15 to review finalized easement documents and environmental documentation before taking a vote.",
+      "title": "120 Turnpike Road Conservation Land Conveyance",
+      "why": "The Select Board examined legal liability, drainage easements, and environmental records before accepting a 6.2-acre open space donation.",
+      "body": "Ferris Development Group presented details on conveying 6.2 acres of open space to the town under conditions of the 120 Turnpike Road Chapter 40B project. Select Board members discussed ongoing municipal liability, drainage swale maintenance easements benefiting the developer's septic system, and environmental testing history. The board continued the matter to December 15 for a formal vote.",
       "importance": "high",
       "video_id": "RGynYhVqyEE",
       "start_seconds": 1042,
       "issue": "120-turnpike-road-open-space"
     },
     {
-      "title": "Trails Committee prepares MassTrails grant application",
-      "why": "The committee is compiling required letters of support for a state MassTrails grant of up to $100,000. Funding would help build the Stony Brook pedestrian bridge as part of Peninsula Trail Phase 2.",
-      "body": "The Trails Committee advanced work on an application for up to $100,000 in state MassTrails grant funding to build a 65-foot pedestrian bridge over Stony Brook. Members organized outreach to regional school districts, the Select Board, and state legislators to secure required letters of support before the February 1, 2027 deadline. The shovel-ready project has already secured Community Preservation Act funding to satisfy the state's 20 percent local matching requirement.",
-      "importance": "high",
-      "video_id": "XhMoNcaxPzc",
-      "start_seconds": 4238,
-      "issue": "2027-masstrails-grant"
+      "title": "Youth and Family Services FY28 INTERFACE Contract",
+      "why": "Southborough Youth and Family Services secured a $13,000 contract adjustment to maintain direct resident access to mental health referrals.",
+      "body": "Youth and Family Services Director Sarah Lucas updated the Youth Commission on FY28 budget discussions with the Select Board. The department agreed to a $13,000 contract for the INTERFACE mental health referral service, ensuring residents can continue accessing referrals directly without going through town staff. Lucas also discussed reducing the department's administrative position to 35 hours per week to trim operating expenses.",
+      "importance": "medium",
+      "video_id": "QUUHxGZBF7M",
+      "start_seconds": 465,
+      "issue": "fy28-operating-budget"
     },
     {
-      "title": "Cultural Arts Council awards $8,800 across 13 local grants",
-      "why": "The council allocated $8,800 to fund 13 cultural and arts programs for FY27 while denying 17 other applications due to available funding caps. Approved projects include concerts, theater performances, and school art initiatives.",
-      "body": "The Southborough Cultural Arts Council met to evaluate 30 grant requests totaling more than its available allocation of approximately $8,809. Following individual reviews and deliberations on program scope, venue, and admissions fees, the council voted unanimously to fund 13 applications and deny the remaining 17. Awardees include the Southborough Historical Society, Southborough Public Schools, Southborough Library, and multiple musical ensembles. Denied applicants have a 15-day window through the Massachusetts Cultural Council portal to request reconsideration.",
-      "importance": "high",
+      "title": "FY27 Cultural Arts Grants Awards",
+      "why": "The Southborough Cultural Arts Council awarded $8,800 in grants to 13 cultural, musical, and educational programs while denying 17 others.",
+      "body": "The Southborough Cultural Arts Council reviewed applications for local cultural funding and voted to allocate an $8,800 pool across 13 approved initiatives. Grant recipients included the Southborough Historical Society, Southborough Gardeners, Southborough Public Schools, and several local music and theater groups. The council voted unanimously to deny the remaining 17 applications due to limited funds.",
+      "importance": "medium",
       "video_id": "986TdfraUqY",
       "start_seconds": 220,
       "issue": "fy27-cultural-council-grants"
     },
     {
-      "title": "Peninsula Trail signage finalized as Phase 1 wraps up",
-      "why": "Choate Fund trustees approved reallocating approximately $230 in surplus grant money to purchase directional trail signs. Remaining educational and wayfinding markers will be installed by the end of December.",
-      "body": "The Trails Committee reported that physical construction for Peninsula Trail Phase 1 is complete, including contractor pad expansions and trail bench installations. A surplus of approximately $230 from the Choate Fund grant was approved by trustees to be reallocated toward additional reassurance and directional trail signs. The committee also finalized designs for a large wildlife education sign and coordinated temporary signage to guide hikers around the future Stony Brook crossing ahead of a December 31 installation target.",
+      "title": "MassTrails Grant Application for Stony Brook Bridge",
+      "why": "The Trails Committee advanced preparations to apply for up to $100,000 in state grant funding for the Stony Brook pedestrian bridge.",
+      "body": "The Trails Committee finalized outreach plans to gather mandatory letters of support for its upcoming MassTrails grant submission. The committee is seeking up to $100,000 to construct the Stony Brook pedestrian bridge for Phase 2 of the Peninsula Trail, drafting endorsement requests for local state legislators, the Select Board, and regional school districts before the February 2027 deadline.",
       "importance": "medium",
       "video_id": "XhMoNcaxPzc",
-      "start_seconds": 235,
-      "issue": "peninsula-trail-phase-1"
-    },
-    {
-      "title": "Town reviews stagnant balances to offset FY28 budget",
-      "why": "Finance staff presented an inventory of departmental special revenue accounts and unspent balances. The funds could potentially be repurposed to alleviate FY28 general fund budget deficits.",
-      "body": "Municipal finance staff briefed the Select Board on unspent balances across various departmental special revenue and gift accounts. The review aims to identify stagnant funds that can be applied to offset upcoming departmental expenses in FY28 or eventually closed out into Free Cash. Staff plan to present final reallocation recommendations to the board on December 15.",
-      "importance": "medium",
-      "video_id": "RGynYhVqyEE",
-      "start_seconds": 4878,
-      "issue": "fy28-operating-budget"
+      "start_seconds": 4238,
+      "issue": "2027-masstrails-grant"
     }
   ],
   "month": "2026-12",
-  "fingerprint": "e00aef3a6982e892",
+  "fingerprint": "af70c4f49a33b305",
   "video_ids": [
     "986TdfraUqY",
     "MOA__Mw8Dtg",
+    "QUUHxGZBF7M",
     "RGynYhVqyEE",
-    "XhMoNcaxPzc"
+    "XhMoNcaxPzc",
+    "lsYGg9In2Zc"
   ],
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-05T19:38:05Z"
+  "generated_at": "2026-12-10T01:51:06Z"
 }

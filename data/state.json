@@ -4658,6 +4658,42 @@
       "processed_at": "2026-12-04T19:57:39Z",
       "prompt_version": "2026-10-16",
       "last_error": null
+    },
+    "QUUHxGZBF7M": {
+      "id": "QUUHxGZBF7M",
+      "title": "Youth Commission 12/8/26",
+      "description": "",
+      "published_at": "2026-12-09T15:27:37Z",
+      "duration_s": 3839,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-10T01:46:00Z",
+      "meeting_date": "2026-12-08",
+      "week": "2026-12-07",
+      "processed_at": "2026-12-10T01:46:54Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
+    },
+    "lsYGg9In2Zc": {
+      "id": "lsYGg9In2Zc",
+      "title": "Capital Improvement & Planning Committee 12/7/26",
+      "description": "",
+      "published_at": "2026-12-09T15:07:37Z",
+      "duration_s": 2226,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-10T01:46:00Z",
+      "meeting_date": "2026-12-07",
+      "week": "2026-12-07",
+      "processed_at": "2026-12-10T01:47:26Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
     }
   },
   "usage": {
@@ -5108,12 +5144,20 @@
       "output_tokens": 325,
       "thought_tokens": 2274,
       "tool_use_tokens": 0
+    },
+    "2026-12-09": {
+      "video_minutes": 101,
+      "calls": 10,
+      "input_tokens": 316780,
+      "output_tokens": 8065,
+      "thought_tokens": 16126,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-08T22:38:56Z",
-    "discovered": 31,
-    "summarized": 0,
+    "at": "2026-12-10T01:45:59Z",
+    "discovered": 33,
+    "summarized": 2,
     "refreshed": 0,
     "errors": 0
   }
