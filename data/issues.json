@@ -1756,18 +1756,18 @@
       "description": "Operating budget planning, class size staffing, and reserve funding for the Southborough K-8 public schools for fiscal year 2027.",
       "category": "Schools",
       "first_seen": "2026-05-11",
-      "last_seen": "2026-11-09",
-      "status": "The FY27 school operating budget is currently in active execution, with the district maintaining an available balance of $332,720 (1.27% of the budget) as of October 31, 2026. The budget absorbed two additional elementary teachers hired over the summer to maintain class sizes, with internal transfers covering localized deficits in transportation, utilities, and curriculum salaries. Additionally, the School Committee has requested that the Select Board place an unbudgeted $105,485 in state Chapter 70 aid into the town's empty Special Education Stabilization Fund.",
-      "status_as_of": "2026-11-09",
+      "last_seen": "2026-12-09",
+      "status": "The FY27 school operating budget is in active execution with discretionary spending frozen to preserve funds and prepay FY28 expenses, leaving a remaining balance of $321,000 (1.23%) as of November 30. To manage line-item overages, the School Committee has approved function code reallocations and plans to shift specific custodial, administrative, and utility costs into the extended day revolving fund. The committee has also requested that the Select Board allocate an unbudgeted $105,485 in state Chapter 70 aid into the town's depleted Special Education Stabilization Fund.",
+      "status_as_of": "2026-12-09",
       "positions": [
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Endorsed the 3.99% operating budget in May and voted unanimously on Nov 9 to accept the October expenditure report, approve overexpended function codes, and accept $747,857 in state and federal grants."
+          "detail": "Voted 5-0 on Dec. 9 to approve the monthly expenditure report while freezing discretionary spending and requesting the town deposit $105,485 in surplus state aid into the Special Education Stabilization Fund."
         }
       ],
       "next": "",
-      "status_fingerprint": "6c12f25e2dd95141",
+      "status_fingerprint": "8cc9e249e8b8bdd6",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -1808,24 +1808,24 @@
       "description": "Planning, departmental request review, and debt financing prioritization for the fiscal year 2028 capital improvement plan.",
       "category": "Budget & taxes",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-07",
-      "status": "The Capital Improvement and Planning Committee has finalized its prioritized FY28 capital plan recommendations ahead of a presentation to town leadership. General fund capital requests stand at $1.662 million alongside $455,000 in water fund requests, still exceeding an informal $1.2 million tax levy target meant to avoid an operating override. To close the gap, the committee recommends phasing school sink and fencing projects and potentially placing a second public works truck on a separate ballot capital exclusion question. The committee is scheduled to present its recommendations to the Select Board on December 15, 2026.",
-      "status_as_of": "2026-12-07",
+      "last_seen": "2026-12-09",
+      "status": "Town capital planning for FY28 is under review as officials work to align departmental requests with an informal $1.2 million tax levy target to avoid a Proposition 2 1/2 override. The Capital Improvement and Planning Committee approved prioritized recommendations covering $1.662 million in general fund requests, supporting immediate safety projects like the Woodward School stairs while advising phasing, cuts, or separate ballot exclusions for vehicles and school fixtures. The School Committee has approved a revised $705,000 capital plan that lowers fence costs to repairs and offers multi-year phasing alternatives for sink replacements. Both committees are scheduled to present their plans at a joint meeting with the Select Board and Advisory Committee on December 15, 2026.",
+      "status_as_of": "2026-12-09",
       "positions": [
         {
-          "body": "Capital Improvement and Planning Committee",
-          "stance": "support",
-          "detail": "Voted 3-0 on Dec 7 to approve prioritized presentation slides that tier requests and recommend project phasing to control tax levy impacts."
+          "body": "Capital Improvement & Planning Committee",
+          "stance": "mixed",
+          "detail": "Voted 3-0 on Dec 7 to approve prioritized recommendations, supporting urgent items like the Woodward stairs while advising cuts, multi-year phasing, or ballot exclusions for trucks and school sinks to stay near levy targets."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Proposed $710,000 in FY28 capital warrant articles to fund Woodward School stairs, Finn School fencing, and district-wide sink replacements."
+          "detail": "Voted 5-0 on Dec 9 to approve a preferred $705,000 capital plan while offering alternative two-, three-, and four-year phasing options for birdbath sink replacements."
         }
       ],
-      "next": "Presentation of capital recommendations to the Select Board on December 15, 2026.",
-      "significance": 5,
-      "status_fingerprint": "542d34a4168b911d",
+      "next": "Joint presentation to the Select Board and Advisory Committee on December 15, 2026.",
+      "significance": 4,
+      "status_fingerprint": "28d98b5388a711e4",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-operating-budget": {
@@ -1921,19 +1921,19 @@
       "description": "Operating budget planning, cost reduction scenarios, and class staffing for Southborough K-8 public schools for fiscal year 2028.",
       "category": "Schools",
       "first_seen": "2026-11-09",
-      "last_seen": "2026-11-17",
-      "status": "The FY28 K-8 public school operating budget is under review as district administrators evaluate cost-reduction scenarios to balance educational priorities against town guidance. An initial needs-based budget of $27.5 million reflects a 5.36 percent increase over FY27, driven primarily by salaries and out-of-district special education tuition. Meeting the town's suggested 3.0 percent target requires roughly $611,000 in cuts, while administrators warned that a level-funded budget would eliminate approximately 15 full-time staff positions. The superintendent is scheduled to present a refined recommended budget to the School Committee on December 9, 2026.",
-      "status_as_of": "2026-11-17",
+      "last_seen": "2026-12-09",
+      "status": "The Southborough School Committee voted 5-0 on December 9, 2026, to recommend an FY28 operating budget of $26,893,215, representing a 2.98% ($778,497) increase over FY27. The budget includes $2.62 million in cuts and offsets from initial requests, such as a net reduction of 1.3 FTE support staff positions, special education circuit breaker funding, and shifting utility expenses to revolving accounts. District officials noted that level-funding the budget at a 0% increase would have required roughly 10 staff layoffs and substantial program reductions.",
+      "status_as_of": "2026-12-09",
       "positions": [
         {
           "body": "Southborough School Committee",
-          "stance": "undecided",
-          "detail": "Reviewing preliminary scenarios—including a 3.0 percent increase target and a 5.36 percent needs-based budget—while prioritizing student-facing programs ahead of a vote expected in February 2027."
+          "stance": "support",
+          "detail": "Voted 5-0 on Dec 9 to approve the recommended $26.89 million FY28 operating budget, keeping the spending increase under 3% through $2.62 million in reductions and offsets."
         }
       ],
-      "next": "Superintendent's presentation of the recommended FY28 budget to the School Committee on December 9, 2026.",
+      "next": "",
       "significance": 5,
-      "status_fingerprint": "0330f34e7ed302d5",
+      "status_fingerprint": "a3cfc4acdf7be85e",
       "status_model": "gemini-3.8-flash"
     },
     "glow-sobo-holiday-lighting": {
@@ -2633,27 +2633,32 @@
       "category": "Schools",
       "first_seen": "2026-08-17",
       "last_seen": "2026-11-12",
-      "status": "The Elementary School Building Committee has advanced Option 3—a comprehensive addition and renovation estimated at $39.8 million that adds a full-sized gymnasium and modernizes classrooms—after concluding that an earlier $15 million budget cap was unfeasible. The School Committee is currently weighing whether to finance the project locally or submit a Statement of Interest to the MSBA in January 2027, balancing potential state aid against construction inflation and a four- to five-year delay. Architects are finalizing schematic designs along with civil, site, and septic cost estimates ahead of joint presentations with municipal boards. The project is targeted for an informational presentation and potential funding vote at the March 2027 Annual Town Meeting.",
+      "status": "The project is in schematic design as the Elementary School Building Committee advances Option 3, an estimated $39.8 million addition and renovation that includes a courtyard-infill gymnasium and modernized educational spaces. Consultants concluded that a previously suggested $15 million budget cap cannot meet fundamental building code and mechanical needs, while basic code compliance alone would cost $32.9 million. Town leaders and the School Committee are currently weighing whether to seek state MSBA funding in early 2027 or self-fund the project, balancing potential state aid against construction inflation and multi-year delays. Joint meetings among municipal boards are planned to build town-wide consensus on financing before presenting a proposal to Town Meeting.",
       "status_as_of": "2026-11-12",
       "positions": [
         {
           "body": "Elementary School Building Committee",
           "stance": "support",
-          "detail": "Voted 4-0 on October 21, 2026, to advance Option 3 to schematic design after concluding that a $15 million baseline renovation fails to address code requirements or educational space needs."
+          "detail": "Voted 4-0 on Oct 21 to advance the Option 3 addition and renovation to schematic design after finding a $15 million baseline cap inadequate for building needs."
         },
         {
           "body": "Southborough School Committee",
           "stance": "undecided",
-          "detail": "Is weighing whether to submit an MSBA application in January 2027 or pursue local funding, citing concerns that construction cost inflation could outstrip state reimbursements."
+          "detail": "Is evaluating schematic plans for Option 3 while debating whether to apply for MSBA state funding in January 2027 or proceed with local funding to avoid delays."
+        },
+        {
+          "body": "Capital Improvement and Planning Committee",
+          "stance": "neutral",
+          "detail": "Is tracking design options and long-range debt capacity in preparation for joint financial deliberations with other town boards."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Residents have cautioned that an MSBA delay could create a net financial loss due to annual inflation, while also urging officials to account for central office relocation costs and townwide maintenance needs."
+          "detail": "Residents have noted that construction inflation could negate MSBA funding during a five-year delay, urged comprehensive planning for long-term district capital needs, and questioned the costs of relocating district offices."
         }
       ],
-      "next": "Joint presentation to municipal boards in December 2026",
-      "status_fingerprint": "a3f04df13820b390",
+      "next": "Elementary School Building Committee meeting on December 17, 2026.",
+      "status_fingerprint": "16f864bd03697b2d",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -3502,23 +3507,23 @@
       "description": "Contract administration, financial performance, and annual renewals for district food services with Whitsons Culinary Group.",
       "category": "Schools",
       "first_seen": "2026-05-11",
-      "last_seen": "2026-11-16",
-      "status": "The food service contract with Whitsons Culinary Group is under first-quarter evaluation across all district schools following fall adjustments to kitchen staffing, menus, and portions. Both the Southborough School Committee and the Northborough-Southborough Regional School Committee are monitoring vendor performance after renewing agreements last spring. District administration will present formal evaluation findings in December 2026, setting up renewal decisions for the 2027–2028 school year in early 2027.",
-      "status_as_of": "2026-11-16",
+      "last_seen": "2026-12-09",
+      "status": "District administration and school committees are reviewing Whitsons Culinary Group's performance ahead of contract renewal votes scheduled for January 2027. A December evaluation showed the vendor met or exceeded expectations in 10 of 11 operational and financial criteria, though student participation remains slightly below targets. Committee members are sampling school lunches and reviewing menu adjustments before deciding whether to extend the contract for another year.",
+      "status_as_of": "2026-12-09",
       "positions": [
         {
           "body": "Southborough School Committee",
           "stance": "undecided",
-          "detail": "Reviewing first-quarter evaluation criteria and awaiting an administration report and recommendation in December."
+          "detail": "Reviewed an evaluation on Dec 9 rating operations and finances favorably despite lagging participation, and will sample lunches before voting in January."
         },
         {
           "body": "Northborough-Southborough Regional School Committee",
           "stance": "undecided",
-          "detail": "Evaluating vendor performance following recent management changes, with a formal evaluation due in December ahead of a planned January 2027 decision."
+          "detail": "Discussed management updates and evaluation criteria on Nov 16 ahead of a formal evaluation report and contract renewal vote in January 2027."
         }
       ],
-      "next": "December 2026 (presentation of district administration's vendor evaluation report and recommendations)",
-      "status_fingerprint": "71423f112b4ffb6b",
+      "next": "Contract renewal votes in January 2027.",
+      "status_fingerprint": "458cf064f23d1b92",
       "status_model": "gemini-3.8-flash",
       "significance": 3
     },
@@ -3913,22 +3918,22 @@
       "category": "Governance & committees",
       "first_seen": "2026-10-05",
       "last_seen": "2026-12-08",
-      "status": "A consultant-led study of Southborough's government structure is nearing completion following preliminary findings presented in late November. Consultant Bill Keegan's forthcoming recommendations propose consolidating volunteer committees, grouping administrative functions to relieve the Town Administrator, and shifting the Select Board away from daily operations toward strategic policy. Residents and officials have raised concerns regarding the survey process, staff workloads, and potential loss of specialized committee autonomy, including strong community opposition to merging the Senior Center. The draft report and a five-year implementation roadmap are scheduled to be presented to the Select Board on December 15, 2026.",
-      "status_as_of": "2026-12-08",
+      "status": "The municipal governance structure study is nearing completion of its initial phase following consultant preliminary findings that propose consolidating volunteer committees, realigning administrative operations, and refocusing the Select Board on long-range policy. While municipal officials and participants support addressing administrative bottlenecks and high committee vacancy rates, concerns remain about potential department mergers, survey outreach, and preserving specialized committee expertise. The consultant is scheduled to present the draft report and a five-year implementation roadmap to the Select Board on December 15, 2026.",
+      "status_as_of": "2026-11-30",
       "positions": [
         {
           "body": "Select Board",
-          "stance": "undecided",
-          "detail": "Voted 4-1 on Aug 11 to fund the $24,650 study and is awaiting the consultant's formal report before taking action."
+          "stance": "support",
+          "detail": "Voted 4-1 in August 2026 to commission the $24,650 study to review town administration and committee structures."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Residents voiced opposition to merging the Senior Center and raised concerns about consolidating specialized committees, though some supported refocusing the Select Board away from routine administration."
+          "detail": "Speakers supported streamlining town operations and reducing administrative burdens on the Select Board, but cautioned against merging statutory committees or consolidating departments without detailed role reviews."
         }
       ],
-      "next": "Presentation of the draft governance report and recommendations to the Select Board on December 15, 2026.",
-      "status_fingerprint": "52ad9e9e1948fa5d",
+      "next": "Presentation of the draft governance report and five-year roadmap to the Select Board on December 15, 2026",
+      "status_fingerprint": "1c90420db0cc4704",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -4245,38 +4250,38 @@
       "description": "Proposed funding and MSBA grant reimbursement to replace the roof at Trottier Middle School.",
       "category": "Schools",
       "first_seen": "2026-03-23",
-      "last_seen": "2026-05-12",
-      "status": "Town Meeting approved borrowing up to $8,833,964 in April 2026 to replace the leaking Trottier Middle School roof in partnership with the Massachusetts School Building Authority, which is slated to cover approximately 41 percent of eligible costs. The borrowing authorization was contingent on voter approval of a Proposition 2 1/2 debt exclusion at the May 2026 town election, though the outcome of that vote is not documented in the record. All reviewing town boards and committees unanimously endorsed the project.",
-      "status_as_of": "2026-05-12",
+      "last_seen": "2026-12-09",
+      "status": "The Trottier Middle School roof replacement is finalizing construction documents following Town Meeting approval in April 2026 to borrow up to $8,833,964. The project is being conducted under the Massachusetts School Building Authority Accelerated Repair Program, which will reimburse up to 41.32 percent of eligible costs. The project is scheduled to be put out for construction bids in January 2027.",
+      "status_as_of": "2026-12-09",
       "positions": [
+        {
+          "body": "Southborough School Committee",
+          "stance": "support",
+          "detail": "Advancing the project after submitting finalized construction documents to the MSBA in December 2026."
+        },
         {
           "body": "Town Meeting",
           "stance": "support",
-          "detail": "Approved Article 15 by a two-thirds majority on April 11, 2026, authorizing $8,833,964 in borrowing contingent on a debt exclusion ballot vote."
+          "detail": "Approved Article 15 by a two-thirds majority on April 11, 2026, authorizing $8,833,964 in borrowing."
         },
         {
           "body": "Select Board",
           "stance": "support",
-          "detail": "Voted 5-0 on March 17, 2026, to recommend Article 15, citing an estimated net town cost of $5.39 million after state reimbursement."
-        },
-        {
-          "body": "Southborough School Committee",
-          "stance": "support",
-          "detail": "Supported the project and voted 4-0 on March 24, 2026, to approve a voter informational flyer on the roof replacement."
+          "detail": "Voted 5-0 on March 17, 2026, to recommend the borrowing article at Town Meeting."
         },
         {
           "body": "Capital Improvement and Planning Committee",
           "stance": "support",
-          "detail": "Voted 3-0 on March 18, 2026, to support Article 15 borrowing to address persistent leaking from the school's 1998 roof."
+          "detail": "Voted 3-0 on March 18, 2026, to recommend Article 15."
         },
         {
           "body": "Advisory Committee",
           "stance": "support",
-          "detail": "Voted 5-0 on March 16, 2026, to recommend approval of Article 15."
+          "detail": "Voted 5-0 on March 16, 2026, to support Article 15."
         }
       ],
-      "next": "",
-      "status_fingerprint": "cc6767a40f37d9dd",
+      "next": "Project bidding in January 2027",
+      "status_fingerprint": "e0554e32a280d726",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -4349,18 +4354,18 @@
       "category": "Buildings & facilities",
       "first_seen": "2026-03-09",
       "last_seen": "2026-12-08",
-      "status": "The Department of Youth and Family Services has completed its relocation to Flagg School and settled into its new offices. The move was supported by up to $5,000 from the Youth Commission's revolving donation account to purchase fire-retardant furniture and desks meeting municipal standards. The new offices have been outfitted with audiovisual hardware for hybrid meetings, and surplus furniture from the South Union building has been distributed to a local resident and a regional furniture bank.",
-      "status_as_of": "2026-12-08",
+      "status": "The Department of Youth and Family Services has completed its office relocation. In March 2026, the Southborough Youth Commission unanimously approved spending up to $5,000 from its donation fund to acquire fire-retardant furniture and desks suited for the space. Updates in October 2026 confirmed that the department's move has taken place.",
+      "status_as_of": "2026-10-30",
       "positions": [
         {
-          "body": "Youth Commission",
+          "body": "Southborough Youth Commission",
           "stance": "support",
-          "detail": "Voted unanimously on March 10, 2026, to authorize spending up to $5,000 from its donation fund for code-compliant office furniture to facilitate the move."
+          "detail": "Voted unanimously on March 10, 2026, to allocate up to $5,000 from its revolving donation fund for compliant furnishings."
         }
       ],
       "next": "",
       "significance": 2,
-      "status_fingerprint": "3414e848900a5d3a",
+      "status_fingerprint": "a64e344657e0b060",
       "status_model": "gemini-3.8-flash"
     },
     "zoning-act-conformance-amendments": {

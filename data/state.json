@@ -4694,6 +4694,24 @@
       "processed_at": "2026-12-10T01:47:26Z",
       "prompt_version": "2026-10-16",
       "last_error": null
+    },
+    "UvDBMCHH7pU": {
+      "id": "UvDBMCHH7pU",
+      "title": "Southborough K-8 School Committee December 9, 2026",
+      "description": "",
+      "published_at": "2026-12-10T21:18:04Z",
+      "duration_s": 5945,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs4MKkThBjpiU4LnmlP37Bg",
+      "attempts": 0,
+      "discovered_at": "2026-12-11T04:47:06Z",
+      "meeting_date": "2026-12-09",
+      "week": "2026-12-07",
+      "processed_at": "2026-12-11T04:48:32Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
     }
   },
   "usage": {
@@ -5152,12 +5170,20 @@
       "output_tokens": 8065,
       "thought_tokens": 16126,
       "tool_use_tokens": 0
+    },
+    "2026-12-10": {
+      "video_minutes": 99,
+      "calls": 12,
+      "input_tokens": 334250,
+      "output_tokens": 10428,
+      "thought_tokens": 34458,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-10T01:45:59Z",
-    "discovered": 33,
-    "summarized": 2,
+    "at": "2026-12-11T04:47:04Z",
+    "discovered": 34,
+    "summarized": 1,
     "refreshed": 0,
     "errors": 0
   }
