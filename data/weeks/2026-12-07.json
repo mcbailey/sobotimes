@@ -1,42 +1,50 @@
 {
-  "headline": "The Southborough School Committee approved a $26.89 million FY28 operating budget and $705,000 capital plan, while town committees advanced FY28 capital and service budgets.",
-  "synopsis": "The Southborough School Committee adopted a recommended FY28 operating budget of $26.89 million, representing a 2.98% increase, alongside a $705,000 capital request that trims Finn School fencing work and offers options to phase sink replacements. In related planning, the Capital Improvement and Planning Committee prioritized $1.66 million in general fund capital requests ahead of a joint board presentation. School administrators also reported that the Neary School roof project finished at $2.8 million, roughly $1.7 million below its Town Meeting borrowing authorization. Meanwhile, Southborough Youth and Family Services finalized a $13,000 contract for its INTERFACE mental health referral program to retain direct resident access and reported aiding 218 residents through its Holiday Giving program.",
+  "headline": "The Southborough School Committee approved a 2.98% operating budget increase for FY28 as town boards advanced upcoming capital and operational plans.",
+  "synopsis": "The Southborough School Committee voted to recommend a $26.89 million FY28 operating budget with a 2.98% increase, while adopting a $705,000 preferred capital plan. Meanwhile, the Capital Improvement and Planning Committee prioritized $1.66 million in general fund capital requests across municipal and school departments ahead of a joint board meeting. The Conservation Commission accepted a 6.2-acre land donation at 120 Turnpike Road and requested an alternatives analysis for a proposed septic field near wetlands at 250 Turnpike Road. Additionally, the Youth Commission agreed to a $13,000 contract for the INTERFACE mental health referral service to maintain direct resident access in FY28.",
   "highlights": [
     {
       "title": "FY28 School Operating Budget Approved",
-      "why": "The School Committee approved a $26,893,215 operating budget for FY28, reflecting a 2.98% increase after identifying $2.62 million in initial spending reductions and offsets.",
+      "why": "The committee approved a $26.89 million operating budget representing a 2.98% increase over FY27 after identifying $2.62 million in spending reductions and revenue offsets.",
       "body": "Southborough School Committee",
       "importance": "high",
       "video_id": "UvDBMCHH7pU",
       "start_seconds": 4883
     },
     {
-      "title": "FY28 School Capital Request Endorsed",
-      "why": "The School Committee voted to submit a $705,000 capital plan that scales back Finn School fence work, adds Neary asbestos abatement, and presents multi-year options for replacing birdbath sinks.",
+      "title": "FY28 School Capital Plan Endorsement",
+      "why": "Members voted to recommend a $705,000 capital plan that repairs rather than replaces Finn School fencing, adds Neary asbestos abatement, and offers phased options for sink replacements.",
       "body": "Southborough School Committee",
       "importance": "high",
       "video_id": "UvDBMCHH7pU",
       "start_seconds": 3828
     },
     {
-      "title": "FY28 Town Capital Request Prioritization",
-      "why": "The committee established priority tiers for $1.662 million in general fund capital requests and $455,000 in water fund items in preparation for joint meetings with the Select Board and Advisory Committee.",
+      "title": "Town FY28 Capital Request Prioritization",
+      "why": "The committee categorized $1.662 million in general fund requests and $455,000 in water fund items into priority tiers ahead of a joint meeting with town boards.",
       "body": "Capital Improvement & Planning Committee",
       "importance": "high",
       "video_id": "lsYGg9In2Zc",
       "start_seconds": 114
     },
     {
-      "title": "Neary School Roof Finished Under Borrowing Limit",
-      "why": "Administrators reported the Neary roof project reached 100% completion at $2.8 million, requiring approximately $1.7 million less borrowing than authorized by Town Meeting.",
-      "body": "Southborough School Committee",
+      "title": "250 Turnpike Road Septic and 40B Alternatives Review",
+      "why": "The commission required an engineering alternatives analysis for a proposed replacement septic leaching field located 51 feet from a vernal pool before continuing hearings for 32 townhomes.",
+      "body": "Conservation Commission",
       "importance": "high",
-      "video_id": "UvDBMCHH7pU",
-      "start_seconds": 2164
+      "video_id": "qmAVj_VPL-I",
+      "start_seconds": 56
     },
     {
-      "title": "INTERFACE Mental Health Referral Contract Adjusted",
-      "why": "The Youth Commission agreed to a $13,000 FY28 contract for the INTERFACE service, ensuring residents can continue accessing mental health referrals directly without town staff screening.",
+      "title": "120 Turnpike Road Open Space Donation Accepted",
+      "why": "The commission voted to accept a deed of gift for a 6.2-acre parcel of open space, contingent on Town Counsel review of an environmental site assessment.",
+      "body": "Conservation Commission",
+      "importance": "high",
+      "video_id": "qmAVj_VPL-I",
+      "start_seconds": 2958
+    },
+    {
+      "title": "FY28 INTERFACE Mental Health Referral Contract",
+      "why": "The department agreed to a $13,000 contract for the INTERFACE referral service to preserve direct access for Southborough residents without requiring town staff screening.",
       "body": "Youth Commission",
       "importance": "high",
       "video_id": "QUUHxGZBF7M",
@@ -45,11 +53,6 @@
   ],
   "looking_ahead": [
     {
-      "what": "Government structure study consultant formal presentation of recommendations",
-      "when": "December 14 or 15, 2026",
-      "body": null
-    },
-    {
       "what": "Joint meeting with Select Board regarding capital presentations",
       "when": "December 15, 2026",
       "body": "Southborough School Committee"
@@ -57,7 +60,7 @@
     {
       "what": "Rescheduled Elementary Building Committee meeting",
       "when": "December 17, 2026",
-      "body": null
+      "body": "Southborough School Committee"
     },
     {
       "what": "Finalize 2027 town financial assistance application updates and translation into five languages",
@@ -65,23 +68,19 @@
       "body": "Youth Commission"
     },
     {
-      "what": "Youth Commission regular meeting",
-      "when": "January 12, 2027",
-      "body": "Youth Commission"
-    },
-    {
-      "what": "School Committee regular meeting",
-      "when": "January 13, 2027",
-      "body": "Southborough School Committee"
+      "what": "Continued public hearings for 250 Turnpike Road, 0 Marlboro Road, 0 Southville Road, and 21 Coslin Drive",
+      "when": "January 7, 2027",
+      "body": "Conservation Commission"
     }
   ],
   "week": "2026-12-07",
-  "fingerprint": "54cb312005e246e9",
+  "fingerprint": "fe66637bfb65ae8c",
   "video_ids": [
     "QUUHxGZBF7M",
     "UvDBMCHH7pU",
-    "lsYGg9In2Zc"
+    "lsYGg9In2Zc",
+    "qmAVj_VPL-I"
   ],
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-11T04:49:02Z"
+  "generated_at": "2026-12-12T04:33:15Z"
 }

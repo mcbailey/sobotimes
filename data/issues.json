@@ -33,28 +33,28 @@
       "description": "Proposed construction of two apartment buildings and associated infrastructure at 0 Southville Road.",
       "category": "Housing",
       "first_seen": "2026-04-27",
-      "last_seen": "2026-11-19",
-      "status": "A proposal to build 60 apartment units across two buildings at 0 Southville Road under the MBTA Communities Overlay District is currently under regulatory review. The Planning Board opened its site plan review in November 2026 but continued the hearing without testimony to allow the developer to address questions with public safety officials. The Conservation Commission has also repeatedly continued its review of the project's Notice of Intent and stormwater management permit. Formal hearings resume before the Conservation Commission on December 10, 2026, and the Planning Board on December 14, 2026.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-10",
+      "status": "The proposed 60-unit apartment development under the MBTA Communities Overlay District remains under active review by both the Planning Board and the Conservation Commission. Neither board has heard substantive testimony yet, as hearings have been repeatedly continued at the applicant's request to allow for coordination with town public safety officials. The Planning Board is scheduled to take up the site plan application on December 14, 2026, followed by the Conservation Commission's review in January.",
+      "status_as_of": "2026-12-10",
       "positions": [
         {
           "body": "Planning Board",
           "stance": "undecided",
-          "detail": "Opened the site plan review on Nov 16, 2026, and continued the hearing without testimony to Dec 14 so the applicant can coordinate with public safety officials."
+          "detail": "Opened the public hearing on November 16, 2026, and voted unanimously to continue it without testimony to allow the developer to address public safety questions."
         },
         {
           "body": "Conservation Commission",
           "stance": "undecided",
-          "detail": "Continued the Notice of Intent and stormwater management permit hearing on Nov 19, 2026, to Dec 10 without substantive deliberation."
+          "detail": "Voted unanimously on December 10, 2026, to continue the Notice of Intent and stormwater permit hearing without substantive testimony at the applicant's request."
         },
         {
-          "body": "Affordable Housing Trust",
-          "stance": "undecided",
-          "detail": "Met with the developer in March 2026 to discuss the project and asked for cost estimates on subsidizing additional affordable units beyond the required 10 percent."
+          "body": "Board of Trustees of the Affordable Housing Trust",
+          "stance": "neutral",
+          "detail": "Discussed the project in March 2026 and asked the developer to provide cost estimates for potentially subsidizing affordable units beyond the required 10 percent."
         }
       ],
-      "next": "Conservation Commission public hearing on December 10, 2026.",
-      "status_fingerprint": "4731f95152011bba",
+      "next": "Planning Board public hearing on December 14, 2026.",
+      "status_fingerprint": "cd2fba7578aa9242",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -184,29 +184,29 @@
       "description": "Conveyance of 6.2 acres of open space land adjacent to Breakneck Hill Farm to the town from the 120 Turnpike Road residential development.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-02",
-      "status": "The proposed conveyance of 6.2 acres of open space to the town, required as a condition of the 120 Turnpike Road Chapter 40B residential development, is currently under review. Both the Conservation Commission and the Select Board must accept the deed donation, but both boards have raised concerns regarding town liability, environmental records, and developer-maintained drainage swale easements. The Conservation Commission is scheduled to resume discussions on December 10, followed by a formal Select Board vote on December 15.",
-      "status_as_of": "2026-12-02",
+      "last_seen": "2026-12-10",
+      "status": "The conveyance of 6.2 acres of open space adjacent to Breakneck Hill Farm is awaiting final action by the Select Board after receiving conditional approval from the Conservation Commission on December 10. Acceptance of the deed of gift remains contingent on Town Counsel's review and approval of the Phase I environmental assessment. The Select Board is scheduled to formally consider and vote on accepting the parcel on December 15.",
+      "status_as_of": "2026-12-10",
       "positions": [
         {
           "body": "Conservation Commission",
           "stance": "support",
-          "detail": "Informally supports accepting the 6.2-acre parcel connecting to Breakneck Hill Farm, but deferred a formal vote to December 10 pending Town Counsel review of liability and indemnification terms."
+          "detail": "Voted unanimously on Dec 10 to accept the deed of gift under MGL Chapter 40, Section 8C, contingent on Town Counsel's approval of the Phase I environmental report."
         },
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Continued discussions to December 15 to allow Town Counsel and the board to review municipal liability, environmental testing, and drainage swale easements."
+          "detail": "Reviewed drainage swale easements and environmental assessments on Dec 2 and deferred its formal vote to Dec 15."
         },
         {
           "body": "Stewardship Committee",
-          "stance": "undecided",
-          "detail": "Noted past concerns regarding safety hazards and taking on land with drainage swales, though it has not yet formally reviewed the final deed."
+          "stance": "mixed",
+          "detail": "A member reported that while the committee had not formally reviewed the final deed, members had previously raised concerns about acquiring land with drainage swales and potential safety hazards."
         }
       ],
-      "next": "Conservation Commission review on December 10, 2026",
+      "next": "Select Board formal consideration and vote on December 15, 2026.",
       "significance": 3,
-      "status_fingerprint": "685bcbbacbd4407f",
+      "status_fingerprint": "d823e886191332e8",
       "status_model": "gemini-3.8-flash"
     },
     "14-newton-street": {
@@ -357,32 +357,32 @@
       "category": "Zoning & development",
       "first_seen": "2026-09-28",
       "last_seen": "2026-11-19",
-      "status": "The proposal for a 167,000-square-foot Costco warehouse and 30-position fuel station at 21 Coslin Drive remains under concurrent review by the Planning Board and Conservation Commission. The Zoning Board of Appeals granted necessary variances for retaining walls and light pole heights in July 2026, but the Planning Board is still evaluating regional traffic impacts, truck routing restrictions, and requested landscaping and stormwater waivers. Meanwhile, the Conservation Commission is awaiting state comments and environmental peer review on stormwater and buffer-zone impacts. Public hearings continue before the Conservation Commission on December 10, 2026, and the Planning Board on December 14, 2026.",
-      "status_as_of": "2026-11-19",
+      "status": "Costco's proposed 167,000-square-foot retail warehouse and 30-position gas station is under active site plan, special permit, and stormwater review before the Planning Board and Conservation Commission. The project already secured variances from the Zoning Board of Appeals in July for retaining wall and light pole heights, but it faces substantial scrutiny over regional Route 9 traffic impacts, truck cut-through routes, and site landscaping waivers. The Planning Board holds its next public hearing on December 14, 2026, facing a statutory decision deadline of December 18, 2026, while the Conservation Commission hearing is continued into January 2027.",
+      "status_as_of": "2026-12-10",
       "positions": [
+        {
+          "body": "Zoning Board of Appeals",
+          "stance": "support",
+          "detail": "Voted 4-0 on July 15, 2026, to grant variances allowing retaining walls up to 31 feet and parking lot light poles up to 36.6 feet."
+        },
         {
           "body": "Planning Board",
           "stance": "undecided",
-          "detail": "Actively reviewing site plan and special permit applications with scrutiny on traffic impacts, cut-through routes, and design waivers ahead of a December 18, 2026 decision deadline."
+          "detail": "Continues evaluating major site plan and special permit applications with concerns centered on traffic congestion, truck routing, and site design waivers ahead of a December 18, 2026 decision deadline."
         },
         {
           "body": "Conservation Commission",
           "stance": "undecided",
-          "detail": "Reviewing Notice of Intent and stormwater permit applications pending peer review findings and state Department of Environmental Protection feedback."
-        },
-        {
-          "body": "Zoning Board of Appeals",
-          "stance": "support",
-          "detail": "Voted 4-0 on July 15, 2026 to grant variances for 31-foot retaining walls and 36.6-foot parking lot light poles."
+          "detail": "Reviewing the Notice of Intent and stormwater permit pending consultant peer review and state comments, with hearings continued into January."
         },
         {
           "body": "Public comment",
-          "stance": "mixed",
-          "detail": "Residents voiced sharp concerns over traffic gridlock, intersection safety, and heavy truck cut-throughs on residential roads, though one resident commended native plant choices while criticizing rock mulch."
+          "stance": "oppose",
+          "detail": "Residents voiced sharp concerns over cut-through truck traffic on residential roads, Route 9 intersection delays, and the ecological impact of proposed rock mulch in parking islands."
         }
       ],
-      "next": "Conservation Commission continued public hearing on December 10, 2026.",
-      "status_fingerprint": "020c90303d5f5081",
+      "next": "Planning Board continued public hearing on December 14, 2026",
+      "status_fingerprint": "389bcd900bc444ef",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -502,38 +502,38 @@
       "description": "Comprehensive permit application under Chapter 40B for residential development at 250 Turnpike Road.",
       "category": "Housing",
       "first_seen": "2026-04-27",
-      "last_seen": "2026-10-08",
-      "status": "The Zoning Board of Appeals approved a Chapter 40B comprehensive permit in May 2026 for 32 rental townhomes, conditioning vertical construction on subsequent wastewater approvals. The project remains under review before the Conservation Commission on a Notice of Intent while peer reviews are completed. In September 2026, the Board of Health granted a setback variance for a septic pump chamber, but broader wastewater and leaching plans still require conservation and state approvals.",
-      "status_as_of": "2026-11-19",
+      "last_seen": "2026-12-10",
+      "status": "The Zoning Board of Appeals approved a Chapter 40B comprehensive permit in May 2026 for 32 rental townhomes, but permit conditions prohibit vertical construction until all wastewater approvals are obtained. The project is currently stalled before the Conservation Commission, which raised serious environmental concerns in December 2026 over a proposed septic leaching field within 51 feet of a vernal pool and inside the 20-foot no-disturb buffer zone. Although the Board of Health granted a setback variance for a pump chamber in September 2026, the commission required the applicant to provide a rigorous engineering alternatives analysis before any wetland permits can move forward.",
+      "status_as_of": "2026-12-10",
       "positions": [
         {
           "body": "Zoning Board of Appeals",
           "stance": "support",
-          "detail": "Voted unanimously on May 6, 2026, to approve the comprehensive permit conditions and waivers for the 32-unit development."
+          "detail": "Voted unanimously on May 6, 2026, to approve the comprehensive permit with conditions requiring wastewater compliance and perpetual affordability safeguards."
         },
         {
           "body": "Conservation Commission",
           "stance": "undecided",
-          "detail": "Has repeatedly continued the Notice of Intent hearing while awaiting completed peer review reports from Lucas Environmental."
+          "detail": "Expressed serious concern on Dec 10, 2026, over placing a leaching field near a vernal pool and ordered an engineering alternatives analysis."
         },
         {
           "body": "Board of Health",
           "stance": "support",
-          "detail": "Voted 2-1 on Sep 15, 2026, to approve a 6-foot foundation setback variance for a septic pump chamber with a vapor barrier condition."
+          "detail": "Voted 2-1 on Sep 15, 2026, to grant a 6-foot foundation setback variance for the project's pump chamber, conditioned on installing an impermeable vapor barrier."
         },
         {
           "body": "Planning Board",
-          "stance": "oppose",
-          "detail": "Criticized the proposal in March 2026 for site plan noncompliance, boundary revisions, and signage waivers, asking the ZBA to require site plan modification approval."
+          "stance": "mixed",
+          "detail": "Urged the ZBA in March 2026 to require site plan modification review due to boundary and setback issues, but recommended extending temporary storage occupancy on the site in June."
         },
         {
           "body": "Public comment",
           "stance": "oppose",
-          "detail": "Abutters urged reducing the development from 32 to 28 units and raised concerns about tree loss, stormwater runoff, and septic impacts on the Sudbury Reservoir watershed."
+          "detail": "Abutters voiced concerns over septic and stormwater impacts on a vernal pool and the Sudbury Reservoir watershed, urging reduced unit counts and visual screening."
         }
       ],
-      "next": "Conservation Commission continued public hearing on December 10, 2026.",
-      "status_fingerprint": "36624f66c60f910a",
+      "next": "Conservation Commission continued public hearings on January 7, 2027.",
+      "status_fingerprint": "8c78fd528fa8a288",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -653,19 +653,24 @@
       "description": "Site plan compliance, as-built review, and occupancy permitting for the Valvoline facility at 361 Turnpike Road.",
       "category": "Zoning & development",
       "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "The Planning Board voted 4-0 on November 2, 2026, to approve a 90-day temporary certificate of occupancy for the newly constructed Valvoline facility at 361 Turnpike Road. The approval is subject to several outstanding punch-list conditions, including submitting compliant photometric lighting plans, addressing landscaping details, and recording a final as-built plan showing a fire hydrant easement. The applicant must complete these remaining requirements within the 90-day temporary occupancy period.",
-      "status_as_of": "2026-11-02",
+      "last_seen": "2026-12-10",
+      "status": "The Valvoline facility at 361 Turnpike Road is operating under a 90-day temporary certificate of occupancy approved by the Planning Board, subject to punch-list items including easement depiction and photometric plans. Remediation planting and hydroseeding for an unauthorized wetland buffer-zone encroachment were completed, but the Conservation Commission found the plantings do not fully compensate for a felled 36-inch oak tree. The commission has directed staff to seek additional, larger plantings ahead of a follow-up site visit.",
+      "status_as_of": "2026-12-10",
       "positions": [
         {
           "body": "Planning Board",
           "stance": "support",
-          "detail": "Voted 4-0 on November 2, 2026, to grant a 90-day temporary certificate of occupancy subject to punch-list conditions on lighting, landscaping, and final plan recordings."
+          "detail": "Voted 4-0 on Nov 2 to approve a 90-day temporary certificate of occupancy subject to punch-list conditions and final as-built updates."
+        },
+        {
+          "body": "Conservation Commission",
+          "stance": "mixed",
+          "detail": "Acknowledged completed remediation for unauthorized buffer-zone grading on Dec 10 but requested larger woody plantings to replace a mature oak tree."
         }
       ],
-      "next": "",
+      "next": "Site re-inspection by the Conservation Commission in spring 2027.",
       "significance": 2,
-      "status_fingerprint": "83c51d81c0e70e4d",
+      "status_fingerprint": "a38dad663da75a8f",
       "status_model": "gemini-3.8-flash"
     },
     "39-meeting-house-lane-affordable-unit": {
@@ -1575,19 +1580,19 @@
       "category": "Zoning & development",
       "first_seen": "2026-08-24",
       "last_seen": "2026-11-19",
-      "status": "The Fay School athletic fields redevelopment remains under review by the Conservation Commission following the presentation of revised plans addressing stormwater and riverfront mitigation comments. The proposal includes converting grass fields to artificial turf, relocating a baseball field, and swapping portions of an existing conservation deed restriction to add roughly 17,000 square feet while removing 13,600 square feet. The commission is waiting for its environmental consultant to evaluate the proposed deed restriction adjustment. The public hearing is scheduled to resume on December 10, 2026.",
-      "status_as_of": "2026-11-19",
+      "status": "The Fay School and New England Football Club athletic fields redevelopment is under review before the Conservation Commission, which continued the public hearing on December 10, 2026. The project would convert grass soccer fields to artificial turf, relocate a baseball field, and adjust conservation deed restriction boundaries to swap 13,600 square feet for 17,000 square feet. The commission is awaiting an evaluation of the proposed deed restriction swap and stormwater revisions from its environmental consultant before acting.",
+      "status_as_of": "2026-12-10",
       "positions": [
         {
           "body": "Conservation Commission",
           "stance": "undecided",
-          "detail": "Continued the hearing on November 19 to await an evaluation from its environmental consultant on a proposed conservation deed restriction swap."
+          "detail": "Voted 4-0-1 on Dec 10, 2026 to continue the hearing while its environmental consultant evaluates revised plans and the proposed deed restriction swap."
         }
       ],
-      "next": "Conservation Commission continued public hearing on December 10, 2026",
-      "status_fingerprint": "cceb7fbd726361e5",
+      "next": "Conservation Commission continued public hearing on January 7, 2027.",
+      "status_fingerprint": "6bb946f5bc733919",
       "status_model": "gemini-3.8-flash",
-      "significance": 3
+      "significance": 2
     },
     "fayville-memorial-park-improvements": {
       "id": "fayville-memorial-park-improvements",
@@ -1809,23 +1814,23 @@
       "category": "Budget & taxes",
       "first_seen": "2026-10-19",
       "last_seen": "2026-12-09",
-      "status": "Town capital planning for FY28 is under review as officials work to align departmental requests with an informal $1.2 million tax levy target to avoid a Proposition 2 1/2 override. The Capital Improvement and Planning Committee approved prioritized recommendations covering $1.662 million in general fund requests, supporting immediate safety projects like the Woodward School stairs while advising phasing, cuts, or separate ballot exclusions for vehicles and school fixtures. The School Committee has approved a revised $705,000 capital plan that lowers fence costs to repairs and offers multi-year phasing alternatives for sink replacements. Both committees are scheduled to present their plans at a joint meeting with the Select Board and Advisory Committee on December 15, 2026.",
+      "status": "The FY28 capital plan is under review as committees work to trim department requests toward an informal $1.2 million tax levy target to avoid a Proposition 2 1/2 operating override. General fund requests stand at approximately $1.662 million, with the Capital Improvement and Planning Committee recommending phasing school sink replacements and funding only one of two requested public works trucks. The School Committee has offered multi-year phasing alternatives while paring its preferred request to $705,000. Capital recommendations will be presented to town leadership on December 15, 2026.",
       "status_as_of": "2026-12-09",
       "positions": [
         {
-          "body": "Capital Improvement & Planning Committee",
+          "body": "Capital Improvement and Planning Committee",
           "stance": "mixed",
-          "detail": "Voted 3-0 on Dec 7 to approve prioritized recommendations, supporting urgent items like the Woodward stairs while advising cuts, multi-year phasing, or ballot exclusions for trucks and school sinks to stay near levy targets."
+          "detail": "Approved a prioritized FY28 capital presentation on Dec 7 sorting $1.662 million in general fund requests into tiers, seeking project cuts and phasing to stay near the Select Board's $1.2 million target."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Voted 5-0 on Dec 9 to approve a preferred $705,000 capital plan while offering alternative two-, three-, and four-year phasing options for birdbath sink replacements."
+          "detail": "Voted 5-0 on Dec 9 to approve a $705,000 preferred capital request that cuts fencing costs and includes multi-year phasing options for birdbath sinks."
         }
       ],
-      "next": "Joint presentation to the Select Board and Advisory Committee on December 15, 2026.",
+      "next": "Joint meeting of the Select Board, Advisory Committee, and Capital Improvement and Planning Committee on December 15, 2026.",
       "significance": 4,
-      "status_fingerprint": "28d98b5388a711e4",
+      "status_fingerprint": "36589b4d64a2a511",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-operating-budget": {
@@ -3918,22 +3923,22 @@
       "category": "Governance & committees",
       "first_seen": "2026-10-05",
       "last_seen": "2026-12-08",
-      "status": "The municipal governance structure study is nearing completion of its initial phase following consultant preliminary findings that propose consolidating volunteer committees, realigning administrative operations, and refocusing the Select Board on long-range policy. While municipal officials and participants support addressing administrative bottlenecks and high committee vacancy rates, concerns remain about potential department mergers, survey outreach, and preserving specialized committee expertise. The consultant is scheduled to present the draft report and a five-year implementation roadmap to the Select Board on December 15, 2026.",
-      "status_as_of": "2026-11-30",
+      "status": "A consultant-led study of Southborough's municipal government structure is nearing completion following preliminary findings presented in late November. The upcoming draft report and five-year implementation roadmap propose consolidating volunteer committees, reorganizing administrative reporting lines, and redirecting the Select Board away from routine operations toward strategic policy. Key concerns raised during listening sessions focus on whether merging specialized committees risks losing local expertise and how department workloads will be managed. The consultant is scheduled to present the draft report and recommendations to the Select Board on December 15, 2026.",
+      "status_as_of": "2026-12-08",
       "positions": [
         {
           "body": "Select Board",
           "stance": "support",
-          "detail": "Voted 4-1 in August 2026 to commission the $24,650 study to review town administration and committee structures."
+          "detail": "Voted 4-1 on Aug 11 to fund the $24,650 study and is reviewing preliminary findings to address administrative bottlenecks and committee vacancies."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Speakers supported streamlining town operations and reducing administrative burdens on the Select Board, but cautioned against merging statutory committees or consolidating departments without detailed role reviews."
+          "detail": "Commenters supported shifting the Select Board away from day-to-day administrative matters, but raised concerns regarding survey distribution and the consolidation of specialized committees."
         }
       ],
-      "next": "Presentation of the draft governance report and five-year roadmap to the Select Board on December 15, 2026",
-      "status_fingerprint": "1c90420db0cc4704",
+      "next": "Presentation of the draft governance report and five-year roadmap to the Select Board on December 15, 2026.",
+      "status_fingerprint": "52ad9e9e1948fa5d",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -4354,18 +4359,18 @@
       "category": "Buildings & facilities",
       "first_seen": "2026-03-09",
       "last_seen": "2026-12-08",
-      "status": "The Department of Youth and Family Services has completed its office relocation. In March 2026, the Southborough Youth Commission unanimously approved spending up to $5,000 from its donation fund to acquire fire-retardant furniture and desks suited for the space. Updates in October 2026 confirmed that the department's move has taken place.",
-      "status_as_of": "2026-10-30",
+      "status": "The Department of Youth and Family Services has completed its relocation to the Flagg School and settled into the new space. The Youth Commission previously approved spending up to $5,000 from its donation account to purchase furniture meeting municipal fire-retardancy standards. The new offices have since been equipped with audiovisual hardware to support future hybrid public meetings, and surplus furniture from the former South Union building offices has been donated.",
+      "status_as_of": "2026-12-08",
       "positions": [
         {
-          "body": "Southborough Youth Commission",
+          "body": "Youth Commission",
           "stance": "support",
-          "detail": "Voted unanimously on March 10, 2026, to allocate up to $5,000 from its revolving donation fund for compliant furnishings."
+          "detail": "Voted unanimously in March 2026 to allocate up to $5,000 from its donation account for compliant office furniture, and reported in December 2026 that staff have settled into the new space."
         }
       ],
       "next": "",
       "significance": 2,
-      "status_fingerprint": "a64e344657e0b060",
+      "status_fingerprint": "3414e848900a5d3a",
       "status_model": "gemini-3.8-flash"
     },
     "zoning-act-conformance-amendments": {

@@ -4700,7 +4700,7 @@
       "title": "Southborough K-8 School Committee December 9, 2026",
       "description": "",
       "published_at": "2026-12-10T21:18:04Z",
-      "duration_s": 5945,
+      "duration_s": 5931,
       "live": "none",
       "status": "done",
       "reason": "no include patterns configured",
@@ -4710,6 +4710,24 @@
       "meeting_date": "2026-12-09",
       "week": "2026-12-07",
       "processed_at": "2026-12-11T04:48:32Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
+    },
+    "qmAVj_VPL-I": {
+      "id": "qmAVj_VPL-I",
+      "title": "Conservation Commission 12/10/26",
+      "description": "",
+      "published_at": "2026-12-11T14:49:29Z",
+      "duration_s": 3925,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-12T04:31:56Z",
+      "meeting_date": "2026-12-10",
+      "week": "2026-12-07",
+      "processed_at": "2026-12-12T04:32:48Z",
       "prompt_version": "2026-10-16",
       "last_error": null
     }
@@ -5178,11 +5196,19 @@
       "output_tokens": 10428,
       "thought_tokens": 34458,
       "tool_use_tokens": 0
+    },
+    "2026-12-11": {
+      "video_minutes": 65,
+      "calls": 13,
+      "input_tokens": 258049,
+      "output_tokens": 11994,
+      "thought_tokens": 18370,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-11T04:47:04Z",
-    "discovered": 34,
+    "at": "2026-12-12T04:31:56Z",
+    "discovered": 31,
     "summarized": 1,
     "refreshed": 0,
     "errors": 0

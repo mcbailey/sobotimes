@@ -1,13 +1,13 @@
 {
   "week": "2026-12-07",
-  "fingerprint": "d21fe2424df146be",
+  "fingerprint": "f90a65165049f775",
   "topics": {
     "QUUHxGZBF7M#0": {
       "issue": null,
       "category": "Governance & committees"
     },
     "QUUHxGZBF7M#1": {
-      "issue": null,
+      "issue": "youth-services-flagg-school-relocation",
       "category": "Health & human services"
     },
     "QUUHxGZBF7M#2": {
@@ -19,7 +19,7 @@
       "category": "Health & human services"
     },
     "QUUHxGZBF7M#4": {
-      "issue": null,
+      "issue": "town-governance-study",
       "category": "Governance & committees"
     },
     "QUUHxGZBF7M#5": {
@@ -44,23 +44,23 @@
     },
     "UvDBMCHH7pU#4": {
       "issue": "trottier-school-roof-replacement",
-      "category": "Buildings & facilities"
+      "category": "Schools"
     },
     "UvDBMCHH7pU#5": {
       "issue": "fy27-school-operating-budget",
-      "category": "Budget & taxes"
+      "category": "Schools"
     },
     "UvDBMCHH7pU#6": {
       "issue": null,
-      "category": "Governance & committees"
+      "category": "Schools"
     },
     "UvDBMCHH7pU#7": {
       "issue": "fy28-capital-budget",
-      "category": "Budget & taxes"
+      "category": "Schools"
     },
     "UvDBMCHH7pU#8": {
       "issue": "fy28-school-operating-budget",
-      "category": "Budget & taxes"
+      "category": "Schools"
     },
     "lsYGg9In2Zc#0": {
       "issue": null,
@@ -73,6 +73,34 @@
     "lsYGg9In2Zc#2": {
       "issue": "municipal-financial-policies",
       "category": "Budget & taxes"
+    },
+    "qmAVj_VPL-I#0": {
+      "issue": "250-turnpike-road",
+      "category": "Housing"
+    },
+    "qmAVj_VPL-I#1": {
+      "issue": "0-southville-road",
+      "category": "Zoning & development"
+    },
+    "qmAVj_VPL-I#2": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "qmAVj_VPL-I#3": {
+      "issue": null,
+      "category": "Environment & conservation"
+    },
+    "qmAVj_VPL-I#4": {
+      "issue": "361-turnpike-road",
+      "category": "Environment & conservation"
+    },
+    "qmAVj_VPL-I#5": {
+      "issue": "120-turnpike-road-open-space",
+      "category": "Parks, trails & recreation"
+    },
+    "qmAVj_VPL-I#6": {
+      "issue": null,
+      "category": "Environment & conservation"
     }
   },
   "votes": {
@@ -93,6 +121,30 @@
     },
     "lsYGg9In2Zc#v0": {
       "issue": "fy28-capital-budget"
+    },
+    "qmAVj_VPL-I#v0": {
+      "issue": "250-turnpike-road"
+    },
+    "qmAVj_VPL-I#v1": {
+      "issue": "fay-school-athletic-fields"
+    },
+    "qmAVj_VPL-I#v2": {
+      "issue": "0-southville-road"
+    },
+    "qmAVj_VPL-I#v3": {
+      "issue": "21-coslin-drive-costco"
+    },
+    "qmAVj_VPL-I#v4": {
+      "issue": null
+    },
+    "qmAVj_VPL-I#v5": {
+      "issue": null
+    },
+    "qmAVj_VPL-I#v6": {
+      "issue": null
+    },
+    "qmAVj_VPL-I#v7": {
+      "issue": "120-turnpike-road-open-space"
     }
   },
   "upcoming": {
@@ -125,14 +177,22 @@
       "issue": null
     },
     "lsYGg9In2Zc#u0": {
-      "date": null,
+      "date": "2026-12-15",
       "issue": "fy28-capital-budget"
     },
     "lsYGg9In2Zc#u1": {
       "date": null,
       "issue": "municipal-financial-policies"
+    },
+    "qmAVj_VPL-I#u0": {
+      "date": "2027-01-07",
+      "issue": "250-turnpike-road"
+    },
+    "qmAVj_VPL-I#u1": {
+      "date": "2027-01-01",
+      "issue": null
     }
   },
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-11T04:51:19Z"
+  "generated_at": "2026-12-12T04:37:58Z"
 }
