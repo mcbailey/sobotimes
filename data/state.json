@@ -5204,12 +5204,20 @@
       "output_tokens": 11994,
       "thought_tokens": 18370,
       "tool_use_tokens": 0
+    },
+    "2026-12-12": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-12T04:31:56Z",
+    "at": "2026-12-13T03:19:29Z",
     "discovered": 31,
-    "summarized": 1,
+    "summarized": 0,
     "refreshed": 0,
     "errors": 0
   }
