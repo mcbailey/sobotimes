@@ -357,32 +357,32 @@
       "category": "Zoning & development",
       "first_seen": "2026-09-28",
       "last_seen": "2026-11-19",
-      "status": "Costco's proposed 167,000-square-foot retail warehouse and 30-position gas station is under active site plan, special permit, and stormwater review before the Planning Board and Conservation Commission. The project already secured variances from the Zoning Board of Appeals in July for retaining wall and light pole heights, but it faces substantial scrutiny over regional Route 9 traffic impacts, truck cut-through routes, and site landscaping waivers. The Planning Board holds its next public hearing on December 14, 2026, facing a statutory decision deadline of December 18, 2026, while the Conservation Commission hearing is continued into January 2027.",
+      "status": "Costco's proposal for a 167,000-square-foot retail warehouse and 30-position gas station at 21 Coslin Drive remains under active municipal review. While the Zoning Board of Appeals granted height variances for retaining walls and light poles in July 2026, site plan and special permit approvals remain pending before the Planning Board, and stormwater and wetland permits are under review by the Conservation Commission. Key unresolved issues include off-site traffic congestion along Route 9, neighborhood cut-through truck traffic, and requests for site and landscaping waivers. The Planning Board's decision deadline is December 18, 2026, while the Conservation Commission will continue its hearing in January 2027.",
       "status_as_of": "2026-12-10",
       "positions": [
         {
-          "body": "Zoning Board of Appeals",
-          "stance": "support",
-          "detail": "Voted 4-0 on July 15, 2026, to grant variances allowing retaining walls up to 31 feet and parking lot light poles up to 36.6 feet."
-        },
-        {
           "body": "Planning Board",
           "stance": "undecided",
-          "detail": "Continues evaluating major site plan and special permit applications with concerns centered on traffic congestion, truck routing, and site design waivers ahead of a December 18, 2026 decision deadline."
+          "detail": "Reviewing major site plan and special permit applications with an extended decision deadline of December 18, 2026, focusing on traffic modeling, off-site mitigation, and site design waivers."
         },
         {
           "body": "Conservation Commission",
           "stance": "undecided",
-          "detail": "Reviewing the Notice of Intent and stormwater permit pending consultant peer review and state comments, with hearings continued into January."
+          "detail": "Reviewing the Notice of Intent and stormwater management permit for buffer zone work and wetland detention basins, with the public hearing continued to January 7, 2027."
+        },
+        {
+          "body": "Zoning Board of Appeals",
+          "stance": "support",
+          "detail": "Voted 4-0 on July 15, 2026, to approve variances allowing retaining walls up to 31 feet and parking lot light poles up to 36.6 feet."
         },
         {
           "body": "Public comment",
-          "stance": "oppose",
-          "detail": "Residents voiced sharp concerns over cut-through truck traffic on residential roads, Route 9 intersection delays, and the ecological impact of proposed rock mulch in parking islands."
+          "stance": "mixed",
+          "detail": "Residents voiced sharp concerns over Route 9 traffic backups, cut-through truck traffic on residential roads, and safety, while one speaker commended the native planting plan but criticized the use of rock mulch."
         }
       ],
-      "next": "Planning Board continued public hearing on December 14, 2026",
-      "status_fingerprint": "389bcd900bc444ef",
+      "next": "Planning Board decision deadline on December 18, 2026",
+      "status_fingerprint": "edbc48b9ead58e4c",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -1901,23 +1901,23 @@
       "category": "Schools",
       "first_seen": "2026-10-05",
       "last_seen": "2026-11-16",
-      "status": "The Northborough-Southborough Regional School District is developing its FY28 operating budget and capital plan, presenting a preliminary operating budget of $32,361,950 that represents a 3.01% increase over FY27. Because both member towns anticipate operational override votes, administrators are also modeling a 0% level-funded scenario that would require cutting five positions and nearly $900,000 in expenses. Key budget pressures include contractual salaries, an 8% increase in health insurance, and a 43.7% spike in special education transportation, though proposed health insurance deductible restructuring could save roughly $600,000 across the region. The district is also refining its multi-year capital requests before presenting a recommended budget and capital plan in December.",
+      "status": "The Northborough-Southborough Regional School District is reviewing a preliminary FY28 operating budget of $32.36 million, a 3.01 percent increase driven by contractual salaries, out-of-district transportation, and health insurance. With both member towns facing potential municipal operating overrides, administrators are also preparing an alternate level-funded budget that would require $896,654 in cuts and five staff reductions. Concurrently, the district is pursuing employee health insurance plan restructuring to save approximately $600,000 and refining a six-year capital improvement plan. The superintendent is scheduled to present the recommended budget on December 16, 2026, leading toward Annual Town Meeting votes in spring 2027.",
       "status_as_of": "2026-11-16",
       "positions": [
         {
           "body": "Northborough-Southborough Regional School Committee",
           "stance": "support",
-          "detail": "Voted unanimously on Nov 16 to approve the FY28 budget priorities and is reviewing preliminary 3% increase and 0% level-funded scenarios."
+          "detail": "Voted unanimously on Nov 16 to approve the FY28 budget priorities, advancing the preliminary 3.01 percent budget increase while reviewing a level-funded contingency scenario."
         },
         {
           "body": "Public comment",
           "stance": "neutral",
-          "detail": "A resident suggested scheduling earlier joint discussions during the budget cycle so municipal financial committees and the school district share common terminology and assumptions."
+          "detail": "A resident suggested holding earlier joint discussions between municipal finance committees and the school district to align budget terminology and shared assumptions."
         }
       ],
-      "next": "Joint budget meeting with Northborough municipal boards on December 14, 2026, followed by the Regional School Committee recommended budget presentation on December 16, 2026.",
+      "next": "Regional School Committee FY28 recommended budget presentation and capital improvement plan vote on December 16, 2026.",
       "significance": 5,
-      "status_fingerprint": "20f4cf4ae214e913",
+      "status_fingerprint": "056d5d17d7861a77",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-school-operating-budget": {
@@ -4380,28 +4380,28 @@
       "category": "Zoning & development",
       "first_seen": "2026-09-14",
       "last_seen": "2026-11-18",
-      "status": "Proposed zoning bylaw amendments aligning local regulations with state Chapter 40A updates are under review ahead of the 2027 Annual Town Meeting. The Zoning Board of Appeals is sponsoring the changes, while the Planning Board is reviewing the draft to ensure it does not exceed state mandates. The primary concern is whether proposed language for preexisting nonconforming structures inadvertently expands expansion rights for commercial properties rather than solely residential uses. The Planning Board will open a formal public hearing on the articles on December 14, 2026.",
+      "status": "Proposed zoning bylaw amendments bringing local rules into compliance with recent state Chapter 40A updates are being prepared for the 2027 Annual Town Meeting. While the Zoning Board of Appeals brought forward draft changes governing nonconforming structures, abandonment timelines, and variance standards, the Planning Board has urged caution to avoid inadvertently broadening commercial development rights beyond state requirements. The boards agreed to collaborate on refined language to protect existing dimensional setbacks and resolve questions around commercial expansion before articles are finalized.",
       "status_as_of": "2026-11-18",
       "positions": [
         {
           "body": "Zoning Board of Appeals",
           "stance": "support",
-          "detail": "Drafted and advanced the proposed warrant articles to align town bylaws with state statutory changes on nonconforming lots, abandonment timelines, and variance standards."
+          "detail": "Drafted and advanced warrant amendments to align town bylaws with state statutory changes taking effect under Chapter 40A."
         },
         {
           "body": "Planning Board",
-          "stance": "undecided",
-          "detail": "Reviewing the language alongside the ZBA, cautioning against drafting changes that could unintentionally grant commercial properties expanded expansion rights."
+          "stance": "mixed",
+          "detail": "Supports statutory compliance but cautioned that removing residential-specific wording could unintentionally grant expanded by-right development rights to commercial structures."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "A resident asked that amendments for nonconforming structures be narrowed strictly to residential uses to prevent commercial structures from expanding by right."
+          "detail": "A resident questioned whether nonconforming structure provisions could be restricted solely to residential properties to avoid by-right commercial expansions."
         }
       ],
-      "next": "Planning Board public hearing on December 14, 2026.",
+      "next": "",
       "significance": 5,
-      "status_fingerprint": "36a85c33086c0b05",
+      "status_fingerprint": "516b152418ec2196",
       "status_model": "gemini-3.8-flash"
     }
   }

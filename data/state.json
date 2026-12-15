@@ -4730,17 +4730,23 @@
       "processed_at": "2026-12-12T04:32:48Z",
       "prompt_version": "2026-10-16",
       "last_error": null
+    },
+    "9Vw5jRvtjpY": {
+      "id": "9Vw5jRvtjpY",
+      "title": "Regional School Committee Meeting / December 16, 2026",
+      "description": "Meeting Agendas\n\nCombined School Committee:\nhttps://www.northboroughma.gov/sites/g/files/vyhlif12221/f/agendas/final_rsc_agenda_2026_12_16_1.pdf",
+      "published_at": "2026-12-14T15:21:48Z",
+      "duration_s": null,
+      "live": "upcoming",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCWOnY_sfze_J5tIE6lkVy7w",
+      "attempts": 0,
+      "discovered_at": "2026-12-15T08:57:20Z",
+      "week": "2026-12-14"
     }
   },
   "usage": {
-    "2026-10-14": {
-      "video_minutes": 1993,
-      "calls": 30,
-      "input_tokens": 4598372,
-      "output_tokens": 54742,
-      "thought_tokens": 58932,
-      "tool_use_tokens": 0
-    },
     "2026-10-15": {
       "video_minutes": 8484,
       "calls": 329,
@@ -5212,11 +5218,19 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-15": {
+      "video_minutes": 0,
+      "calls": 3,
+      "input_tokens": 13463,
+      "output_tokens": 1114,
+      "thought_tokens": 5602,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-14T02:40:10Z",
-    "discovered": 31,
+    "at": "2026-12-15T08:57:17Z",
+    "discovered": 32,
     "summarized": 0,
     "refreshed": 0,
     "errors": 0
