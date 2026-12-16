@@ -4744,6 +4744,71 @@
       "attempts": 0,
       "discovered_at": "2026-12-15T08:57:20Z",
       "week": "2026-12-14"
+    },
+    "1FcL2FTZbw8": {
+      "id": "1FcL2FTZbw8",
+      "title": "Select Board Meeting 12/15/26",
+      "description": "",
+      "published_at": "2026-12-16T03:55:03Z",
+      "duration_s": 15297,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-16T05:14:35Z",
+      "meeting_date": "2026-12-15",
+      "week": "2026-12-14"
+    },
+    "_vY78FPwkLk": {
+      "id": "_vY78FPwkLk",
+      "title": "View Test",
+      "description": "",
+      "published_at": "2026-12-15T20:52:25Z",
+      "duration_s": 237,
+      "live": "none",
+      "status": "not_meeting",
+      "reason": "Gemini reported this is not a public meeting",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-16T05:14:35Z",
+      "week": "2026-12-14"
+    },
+    "RIKw7I9HwOc": {
+      "id": "RIKw7I9HwOc",
+      "title": "Historical Commission 12/14/26",
+      "description": "",
+      "published_at": "2026-12-15T14:02:18Z",
+      "duration_s": 9172,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-16T05:14:35Z",
+      "meeting_date": "2026-12-14",
+      "week": "2026-12-14",
+      "processed_at": "2026-12-16T05:16:12Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
+    },
+    "c-n3rBM75do": {
+      "id": "c-n3rBM75do",
+      "title": "Planning Board 12/14/26",
+      "description": "",
+      "published_at": "2026-12-15T13:47:03Z",
+      "duration_s": 14020,
+      "live": "none",
+      "status": "done",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-16T05:14:35Z",
+      "meeting_date": "2026-12-14",
+      "week": "2026-12-14",
+      "processed_at": "2026-12-16T05:18:29Z",
+      "prompt_version": "2026-10-16",
+      "last_error": null
     }
   },
   "usage": {
@@ -5220,18 +5285,18 @@
       "tool_use_tokens": 0
     },
     "2026-12-15": {
-      "video_minutes": 0,
-      "calls": 3,
-      "input_tokens": 13463,
-      "output_tokens": 1114,
-      "thought_tokens": 5602,
+      "video_minutes": 391,
+      "calls": 21,
+      "input_tokens": 1007768,
+      "output_tokens": 17300,
+      "thought_tokens": 52459,
       "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-15T08:57:17Z",
-    "discovered": 32,
-    "summarized": 0,
+    "at": "2026-12-16T05:14:34Z",
+    "discovered": 33,
+    "summarized": 3,
     "refreshed": 0,
     "errors": 0
   }

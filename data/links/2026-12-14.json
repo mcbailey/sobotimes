@@ -1,0 +1,149 @@
+{
+  "week": "2026-12-14",
+  "fingerprint": "2f048c6d0aac79ec",
+  "topics": {
+    "RIKw7I9HwOc#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "RIKw7I9HwOc#1": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "RIKw7I9HwOc#2": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "RIKw7I9HwOc#3": {
+      "issue": "rural-cemetery-water-tower",
+      "category": "Parks, trails & recreation"
+    },
+    "RIKw7I9HwOc#4": {
+      "issue": "cpa-project-signage-program",
+      "category": "Parks, trails & recreation"
+    },
+    "RIKw7I9HwOc#5": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "RIKw7I9HwOc#6": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "RIKw7I9HwOc#7": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "RIKw7I9HwOc#8": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "c-n3rBM75do#0": {
+      "issue": "21-coslin-drive-costco",
+      "category": "Zoning & development"
+    },
+    "c-n3rBM75do#1": {
+      "issue": "0-southville-road",
+      "category": "Housing"
+    },
+    "c-n3rBM75do#2": {
+      "issue": "zoning-act-conformance-amendments",
+      "category": "Zoning & development"
+    },
+    "c-n3rBM75do#3": {
+      "issue": "55-plus-housing-bylaw",
+      "category": "Zoning & development"
+    },
+    "c-n3rBM75do#4": {
+      "issue": "industrial-park-zoning-correction",
+      "category": "Zoning & development"
+    },
+    "c-n3rBM75do#5": {
+      "issue": "250-turnpike-road",
+      "category": "Zoning & development"
+    },
+    "c-n3rBM75do#6": {
+      "issue": null,
+      "category": "Staffing & operations"
+    }
+  },
+  "votes": {
+    "RIKw7I9HwOc#v0": {
+      "issue": null
+    },
+    "RIKw7I9HwOc#v1": {
+      "issue": null
+    },
+    "RIKw7I9HwOc#v2": {
+      "issue": null
+    },
+    "RIKw7I9HwOc#v3": {
+      "issue": null
+    },
+    "c-n3rBM75do#v0": {
+      "issue": "21-coslin-drive-costco"
+    },
+    "c-n3rBM75do#v1": {
+      "issue": "0-southville-road"
+    },
+    "c-n3rBM75do#v2": {
+      "issue": "0-southville-road"
+    },
+    "c-n3rBM75do#v3": {
+      "issue": "zoning-act-conformance-amendments"
+    },
+    "c-n3rBM75do#v4": {
+      "issue": "55-plus-housing-bylaw"
+    },
+    "c-n3rBM75do#v5": {
+      "issue": "industrial-park-zoning-correction"
+    },
+    "c-n3rBM75do#v6": {
+      "issue": "250-turnpike-road"
+    }
+  },
+  "upcoming": {
+    "RIKw7I9HwOc#u0": {
+      "date": "2027-01-01",
+      "issue": "tricentennial-first-day"
+    },
+    "RIKw7I9HwOc#u1": {
+      "date": "2027-01-27",
+      "issue": null
+    },
+    "c-n3rBM75do#u0": {
+      "date": "2027-01-04",
+      "issue": "21-coslin-drive-costco"
+    },
+    "c-n3rBM75do#u1": {
+      "date": "2027-01-04",
+      "issue": "0-southville-road"
+    },
+    "c-n3rBM75do#u2": {
+      "date": "2027-01-04",
+      "issue": "zoning-act-conformance-amendments"
+    },
+    "c-n3rBM75do#u3": {
+      "date": "2027-01-04",
+      "issue": "industrial-park-zoning-correction"
+    },
+    "c-n3rBM75do#u4": {
+      "date": "2027-01-25",
+      "issue": "55-plus-housing-bylaw"
+    },
+    "c-n3rBM75do#u5": {
+      "date": "2027-01-26",
+      "issue": null
+    },
+    "c-n3rBM75do#u6": {
+      "date": "2027-02-23",
+      "issue": null
+    },
+    "c-n3rBM75do#u7": {
+      "date": "2027-03-20",
+      "issue": null
+    }
+  },
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-16T05:21:16Z"
+}

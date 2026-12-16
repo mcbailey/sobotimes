@@ -1,0 +1,86 @@
+{
+  "headline": "The Planning Board evaluated traffic impacts for a proposed Route 9 Costco and debated 55-plus housing zoning, while the Historical Commission advanced Tricentennial projects.",
+  "synopsis": "The Southborough Planning Board reviewed a detailed traffic and site access study for a proposed Costco warehouse and 30-position fueling station at 21 Coslin Drive, continuing the hearing following resident concerns about local street congestion. The board also opened public hearings on proposed 2027 Town Meeting zoning amendments, including adjustments conforming to state Chapter 40A rules and an overhaul of the 55-plus housing bylaw that would eliminate unit caps. Meanwhile, the Historical Commission approved historic signs for two homes and received updates on the Town Common fence and Rural Cemetery water tower. The commission also coordinated book sales and a student-led scavenger hunt ahead of the town's Tricentennial celebrations.",
+  "highlights": [
+    {
+      "title": "Costco traffic review for Route 9",
+      "why": "Traffic engineers presented site access and mitigation plans for the proposed warehouse and 30-position gas station, prompting resident and board pushback over spillover traffic onto nearby residential connector roads.",
+      "body": "Planning Board",
+      "importance": "high",
+      "video_id": "c-n3rBM75do",
+      "start_seconds": 73
+    },
+    {
+      "title": "55-plus housing zoning amendments",
+      "why": "The board debated proposed Town Meeting changes that would remove the 7 percent townwide development cap, allow up to 8 units per acre, and set a 12.5 percent affordable housing requirement.",
+      "body": "Planning Board",
+      "importance": "high",
+      "video_id": "c-n3rBM75do",
+      "start_seconds": 6928
+    },
+    {
+      "title": "State Chapter 40A zoning conformity",
+      "why": "The board reviewed amendments aligning town bylaws with state statutory updates, including extending nonconforming use abandonment periods to four years and allowing residential use variances.",
+      "body": "Planning Board",
+      "importance": "high",
+      "video_id": "c-n3rBM75do",
+      "start_seconds": 5080
+    },
+    {
+      "title": "0 Southville Road MBTA Communities hearing",
+      "why": "The applicant requested a continuance to address department and peer review comments, and the board extended the major site plan approval deadline to January 29, 2027.",
+      "body": "Planning Board",
+      "importance": "medium",
+      "video_id": "c-n3rBM75do",
+      "start_seconds": 4980
+    },
+    {
+      "title": "Common fence and cemetery preservation updates",
+      "why": "Members learned that the Town Common fence restoration is nearly finished and that the Rural Cemetery stone water tower will move forward solely as a restoration project.",
+      "body": "Historical Commission",
+      "importance": "medium",
+      "video_id": "RIKw7I9HwOc",
+      "start_seconds": 4585
+    }
+  ],
+  "looking_ahead": [
+    {
+      "what": "Tricentennial First Day event, featuring lecture and book signing by author Nick Noble at Cordaville Hall",
+      "when": "January 1, 2027",
+      "body": "Historical Commission"
+    },
+    {
+      "what": "Planning Board public hearing continuation on 21 Coslin Drive (Costco)",
+      "when": "January 4, 2027 at 6:30 PM",
+      "body": "Planning Board"
+    },
+    {
+      "what": "Planning Board public hearing continuation on 0 Southville Road major site plan",
+      "when": "January 4, 2027 at 6:45 PM",
+      "body": "Planning Board"
+    },
+    {
+      "what": "Planning Board public hearing continuation on Chapter 40A zoning amendments",
+      "when": "January 4, 2027 at 6:50 PM",
+      "body": "Planning Board"
+    },
+    {
+      "what": "Planning Board public hearing continuation on 55-plus housing bylaw amendment",
+      "when": "January 25, 2027 at 6:30 PM",
+      "body": "Planning Board"
+    },
+    {
+      "what": "Historical Commission regular meeting",
+      "when": "January 27, 2027",
+      "body": "Historical Commission"
+    }
+  ],
+  "week": "2026-12-14",
+  "fingerprint": "7bcee6b8c6b6681b",
+  "video_ids": [
+    "RIKw7I9HwOc",
+    "c-n3rBM75do"
+  ],
+  "model": "gemini-3.8-flash",
+  "generated_at": "2026-12-16T05:18:57Z"
+}
