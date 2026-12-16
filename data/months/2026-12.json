@@ -1,74 +1,75 @@
 {
-  "headline": "Southborough boards advanced FY28 operating and capital budgets while scrutinizing major developments including the proposed Route 9 Costco and 250 Turnpike Road.",
-  "synopsis": "In December, Southborough town and school officials focused heavily on fiscal year 2028 planning amid potential operating override pressures. The Southborough School Committee recommended a $26.89 million budget with a 2.98 percent increase, incorporating over $2.6 million in cuts and offsets to avoid deeper staffing reductions. Meanwhile, the Planning Board examined traffic impacts for the proposed Costco on Route 9 and debated zoning amendments to lift the cap on 55-plus housing developments. The Conservation Commission challenged plans for a septic field near wetlands for a 32-unit 40B project at 250 Turnpike Road, while conditionally accepting a 6.2-acre open space donation. Additionally, town leaders reviewed remediation paths for lead-contaminated soil at the former Atwood water tank site as abutters pushed for open space.",
+  "headline": "Southborough boards balanced preliminary FY28 budgets under tight tax limits while weighing major governance reforms, development traffic, and tree regulations.",
+  "synopsis": "In December 2026, Southborough officials focused on balancing the fiscal year 2028 operating and capital budgets amid rising debt service obligations. The Southborough School Committee voted 5-0 to recommend a $26.89 million budget that includes reduced support staffing and spending offsets. In municipal budget modeling, the Select Board reviewed projections indicating an estimated 3.81% property tax increase and heavy reliance on establishing a Stormwater Enterprise Fund to avoid deficits. The Select Board also voted 4-1 to rescind Southborough's 2024 Public Shade Tree Policy, reverting tree removal procedures strictly to state law. In land use and development, the Planning Board reviewed traffic concerns for the proposed Route 9 Costco and debated 55-plus housing zoning reforms, while consultants delivered a five-month governance study recommending widespread administrative restructuring.",
   "top_items": [
     {
-      "title": "School Committee recommends $26.89M FY28 operating budget",
-      "why": "The Southborough School Committee voted 5-0 to recommend a $26,893,215 operating budget for FY28, reflecting a 2.98 percent increase over FY27. Reaching this figure required $2.62 million in reductions and offsets, including eliminating 1.3 FTE support staff positions.",
-      "body": "Finance Director Rebecca Pellegrino presented the budget, which incorporates $200,000 in special education circuit breaker funds and transfers utility costs into revolving accounts to curb expenditure growth. School officials warned that a level-funded budget with no spending increase would necessitate roughly 10 staff layoffs and deep reductions to academic programs across district schools.",
+      "title": "Preliminary FY28 municipal budget projects 3.81% tax increase",
+      "why": "Finance officials presented a balanced model within the levy limit, but rising debt service and lower free cash drive tax increases. Maintaining balance depends heavily on Town Meeting approval of a Stormwater Enterprise Fund.",
+      "body": "Town administration and finance staff presented an FY28 operating budget model that stays approximately $166,000 within the state levy limit by holding municipal department growth to 1.1% and school growth to 2.2%. Despite low department increases, the average residential tax bill is projected to rise 3.81% due to debt service from prior capital projects and reduced available free cash reserves. Town officials cautioned that this balance relies on shifting $600,000 of expenses into a proposed Stormwater Enterprise Fund; if rejected at Town Meeting, the town faces an estimated $500,000 deficit requiring service cuts or a Proposition 2 1/2 override.",
+      "importance": "high",
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 12885,
+      "issue": "fy28-operating-budget"
+    },
+    {
+      "title": "School Committee approves $26.89 million FY28 budget recommendation",
+      "why": "The School Committee voted 5-0 to recommend an FY28 operating budget representing a 2.98% increase over FY27. Reaching the number required $2.62 million in spending reductions and offsets.",
+      "body": "The Southborough School Committee voted 5-0 to approve a recommended FY28 operational budget of $26,893,215, an increase of $778,497 over FY27. Meeting the target required absorbing $2.62 million in cuts and offsets from initial department requests, including reducing a net 1.3 FTE support staff positions, using $200,000 in circuit breaker funds, and shifting utilities to revolving accounts. Officials emphasized that level-funding the budget would require approximately 10 staff layoffs and deep program cuts.",
       "importance": "high",
       "video_id": "UvDBMCHH7pU",
       "start_seconds": 4883,
       "issue": "fy28-school-operating-budget"
     },
     {
-      "title": "Planning Board reviews traffic impacts for proposed Costco",
-      "why": "The Planning Board held a detailed hearing on traffic impact models for a proposed 167,000-square-foot Costco warehouse and 30-pump fueling station at 21 Coslin Drive. Board members and residents raised serious concerns regarding intersection congestion and regional cut-through traffic.",
-      "body": "Traffic consultants presented queue simulations and comparisons to regional retail facilities, while MassDOT continues its review under the state environmental impact process. Residents and board members highlighted potential neighborhood cut-through traffic on Crystal Pond Road, Flagg Road, Parkerville Road, and Southville Road near local schools. The hearing was continued to January 4, 2027.",
+      "title": "Select Board rescinds town Public Shade Tree Policy",
+      "why": "The Select Board voted 4-1 to repeal its 2024 local tree policy, reverting tree oversight strictly to state law under Chapter 87. Department heads had argued the local rules caused delays in removing hazardous trees.",
+      "body": "Following a public hearing, the Select Board voted 4-1 to rescind the town's 2024 Public Shade Tree Policy. DPW officials and the Tree Warden had requested the repeal, arguing the local policy created unnecessary administrative delays for removing hazardous trees, whereas Planning Board members argued for amending rather than repealing the policy. Under the repeal, tree removals revert to state law under Massachusetts General Laws Chapter 87, while removals along designated scenic roads—covering about 63 percent of Southborough roads—still require Planning Board approval.",
+      "importance": "high",
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 2172,
+      "issue": "shade-tree-policy-and-scenic-roads"
+    },
+    {
+      "title": "Governance study recommends centralized administration and committee consolidation",
+      "why": "A consultant report recommends creating a Chief Administrative Officer position and consolidating 35 standing committees into 24 to 26 commissions. It also proposes transitioning several elected regulatory boards to appointed positions over five years.",
+      "body": "Consultants from Capital Strategic Solutions presented the final findings of a comprehensive five-month study of Southborough's municipal government structure. The report recommends shifting to a centralized Chief Administrative Officer model, streamlining 35 standing boards down to 24 to 26 policy commissions, and phasing several elected boards into appointed positions over a five-year period. The Select Board received the report without taking action and scheduled substantive deliberations and public feedback sessions for early 2027.",
+      "importance": "high",
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 4275,
+      "issue": "town-governance-study"
+    },
+    {
+      "title": "Planning Board reviews traffic impacts for proposed Route 9 Costco",
+      "why": "Costco traffic consultants presented mitigation plans for the proposed warehouse and 30-bay gas station at 21 Coslin Drive. Board members and residents expressed deep concern over vehicle queues and neighborhood spillover.",
+      "body": "Representatives for Costco presented their traffic impact assessment and mitigation proposals for a 167,000-square-foot warehouse and 30-position gas station at 21 Coslin Drive. Board members and residents voiced serious concerns about traffic congestion on Route 9, vehicle queues at the fuel facility, and cut-through traffic spilling into residential corridors like Crystal Pond Road, Flagg Road, Parkerville Road, and Southville Road. MassDOT's review under the Massachusetts Environmental Policy Act remains underway, and the hearing was continued to January 4, 2027.",
       "importance": "high",
       "video_id": "c-n3rBM75do",
       "start_seconds": 73,
       "issue": "21-coslin-drive-costco"
     },
     {
-      "title": "Planning Board debates lifting cap on 55-plus housing",
-      "why": "The Planning Board opened a hearing on a proposed 2027 Annual Town Meeting zoning amendment to eliminate the townwide 7 percent cap on 55-plus housing developments. The proposal also raises allowable density to 8 units per acre and mandates 12.5 percent affordable housing.",
-      "body": "Presented by the Affordable Housing Trust, the measure aims to increase diverse housing options for older residents on parcels of at least two acres. However, Planning Board members and abutters voiced strong concerns regarding potential spikes in neighborhood density, traffic impacts, and whether removing development limits will produce genuinely affordable housing. The hearing was continued to January 25, 2027.",
-      "importance": "high",
+      "title": "Planning Board examines zoning changes for 55-plus housing",
+      "why": "The Affordable Housing Trust presented an amendment to eliminate the townwide 7 percent cap on 55-plus housing and require 12.5 percent affordability. Board members and abutters raised questions about density and traffic.",
+      "body": "The Planning Board opened a hearing on a proposed zoning bylaw amendment for the 2027 Annual Town Meeting to modify regulations for 55-plus elderly multifamily housing. The amendment, sponsored by the Affordable Housing Trust, would remove the 7 percent townwide development cap, establish a 2-acre minimum parcel size, allow up to 8 units per acre, and require 12.5 percent of units to be affordable. Planning Board members and residents voiced concerns regarding traffic impacts, potential density spikes, and whether the revisions would generate meaningful affordable housing.",
+      "importance": "medium",
       "video_id": "c-n3rBM75do",
       "start_seconds": 6928,
       "issue": "55-plus-housing-bylaw"
     },
     {
-      "title": "Conservation Commission questions septic location for 250 Turnpike Road",
-      "why": "The Conservation Commission expressed serious concern over a proposed septic leaching field sited within 51 feet of a vernal pool and inside the 20-foot no-disturb wetland buffer for a 32-unit 40B project at 250 Turnpike Road. Commissioners required the applicant to provide an alternatives analysis.",
-      "body": "The developer proposed abandoning an existing sewage line slung under a deteriorating footbridge to construct a new leaching field near the property boundary and wetland buffer. Commissioners instructed the applicant to evaluate alternatives, such as directional drilling beneath the wetland back to the existing field, before the commission will consider permitting the work. The public hearings were continued to January 7, 2027.",
-      "importance": "high",
+      "title": "Conservation Commission challenges septic location for 250 Turnpike Road 40B",
+      "why": "Commissioners expressed concern over a proposed leaching field located 51 feet from a vernal pool and within the 20-foot wetland buffer. The applicant was directed to evaluate alternative engineering options.",
+      "body": "At a continued hearing for a replacement septic system and 32-unit Chapter 40B townhome development at 250 Turnpike Road, the Conservation Commission raised serious environmental concerns regarding a proposed leaching field. The proposed field sits within 51 feet of an active vernal pool and inside the town's 20-foot no-disturb buffer zone. Commissioners instructed the applicant to provide a detailed engineering alternatives analysis—including horizontal directional drilling under wetlands to reach an existing field—before continuing the hearing to January 7, 2027.",
+      "importance": "medium",
       "video_id": "qmAVj_VPL-I",
       "start_seconds": 56,
       "issue": "250-turnpike-road"
-    },
-    {
-      "title": "Select Board examines remediation for contaminated Atwood parcel",
-      "why": "The Select Board reviewed remediation options for lead-contaminated soil at the former Atwood water tank property, weighing an estimated $823,000 full soil excavation against lower-cost capping. Abutting residents strongly urged the town to preserve the parcel as open space rather than housing.",
-      "body": "DPW Director Bill Cundiff and board members reviewed environmental consultant reports ahead of the 2027 Annual Town Meeting. Neighboring residents voiced concerns over neighborhood disruption, traffic, and future housing construction, advocating instead for previously funded interim coverings and long-term conservation use.",
-      "importance": "high",
-      "video_id": "RGynYhVqyEE",
-      "start_seconds": 7051,
-      "issue": "atwood-property-remediation"
-    },
-    {
-      "title": "School Committee approves $705,000 FY28 capital plan",
-      "why": "The Southborough School Committee voted 5-0 to approve a $705,000 preferred FY28 capital plan, scaling down earlier fence replacement costs and presenting phased alternatives to town boards. Officials also reported that the Neary School roof project finished $1.6 million under budget.",
-      "body": "The revised plan downsized the Finn School perimeter fence from a $100,000 replacement to a $35,000 repair and added a $30,000 asbestos abatement project for the Neary music room. To assist capital planning committees, the School Committee also endorsed alternative models that spread Trottier and Finn birdbath sink replacements over two, three, or four years.",
-      "importance": "medium",
-      "video_id": "UvDBMCHH7pU",
-      "start_seconds": 3828,
-      "issue": "fy28-capital-budget"
-    },
-    {
-      "title": "Conservation Commission conditionally accepts 6.2-acre land donation",
-      "why": "The Conservation Commission voted unanimously to accept a deed of gift for a 6.2-acre open space parcel at 120 Turnpike Road adjacent to Breakneck Hill Farm, satisfying a Chapter 40B development permit condition.",
-      "body": "Acceptance of the land in fee simple remains subject to Town Counsel's review of a Phase I environmental site assessment. The deed reserves temporary construction access easements for the developer, which will automatically expire if the associated residential project fails to move forward.",
-      "importance": "medium",
-      "video_id": "qmAVj_VPL-I",
-      "start_seconds": 2958,
-      "issue": "120-turnpike-road-open-space"
     }
   ],
   "month": "2026-12",
-  "fingerprint": "8c7b58a8c2a7f776",
+  "fingerprint": "65ea4bfa67eb9707",
   "video_ids": [
+    "1FcL2FTZbw8",
     "986TdfraUqY",
     "MOA__Mw8Dtg",
     "QUUHxGZBF7M",
@@ -81,5 +82,5 @@
     "qmAVj_VPL-I"
   ],
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-16T05:26:12Z"
+  "generated_at": "2026-12-16T20:35:34Z"
 }

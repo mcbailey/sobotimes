@@ -1,86 +1,77 @@
 {
-  "headline": "The Planning Board evaluated traffic impacts for a proposed Route 9 Costco and debated 55-plus housing zoning, while the Historical Commission advanced Tricentennial projects.",
-  "synopsis": "The Southborough Planning Board reviewed a detailed traffic and site access study for a proposed Costco warehouse and 30-position fueling station at 21 Coslin Drive, continuing the hearing following resident concerns about local street congestion. The board also opened public hearings on proposed 2027 Town Meeting zoning amendments, including adjustments conforming to state Chapter 40A rules and an overhaul of the 55-plus housing bylaw that would eliminate unit caps. Meanwhile, the Historical Commission approved historic signs for two homes and received updates on the Town Common fence and Rural Cemetery water tower. The commission also coordinated book sales and a student-led scavenger hunt ahead of the town's Tricentennial celebrations.",
+  "headline": "Southborough addressed major planning and financial challenges, reviewing Route 9 Costco traffic, repealing the shade tree policy, and projecting FY28 budget pressures.",
+  "synopsis": "The Planning Board held an extensive hearing on traffic mitigation and neighborhood cut-through concerns for the proposed Route 9 Costco warehouse and fueling station, while also considering zoning revisions to lift unit caps on 55-plus housing developments. The Select Board voted 4-1 to rescind the 2024 Public Shade Tree Policy after town staff argued it caused unnecessary administrative delays. Select Board members also reviewed early FY28 operating and capital forecasts, which project a 3.81% residential tax rate increase driven by debt service and depend on Town Meeting approval of a Stormwater Enterprise Fund. Additionally, consultants presented a comprehensive governance study proposing to streamline municipal government and convert several elected boards into appointed positions.",
   "highlights": [
     {
-      "title": "Costco traffic review for Route 9",
-      "why": "Traffic engineers presented site access and mitigation plans for the proposed warehouse and 30-position gas station, prompting resident and board pushback over spillover traffic onto nearby residential connector roads.",
+      "title": "Costco traffic impact and site access review",
+      "why": "Costco presented access and mitigation plans for its proposed warehouse and 30-position gas station at 21 Coslin Drive, drawing sharp concerns from residents and board members regarding gridlock on surrounding neighborhood roads.",
       "body": "Planning Board",
       "importance": "high",
       "video_id": "c-n3rBM75do",
       "start_seconds": 73
     },
     {
-      "title": "55-plus housing zoning amendments",
-      "why": "The board debated proposed Town Meeting changes that would remove the 7 percent townwide development cap, allow up to 8 units per acre, and set a 12.5 percent affordable housing requirement.",
+      "title": "Public Shade Tree Policy rescinded",
+      "why": "The Select Board voted 4-1 to repeal the town's 2024 shade tree regulations after public works and tree officials stated the policy added administrative burdens beyond state law that delayed hazardous tree work.",
+      "body": "Select Board",
+      "importance": "high",
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 2172
+    },
+    {
+      "title": "FY28 operating budget update and tax forecast",
+      "why": "A preliminary budget update projected a 3.81% residential tax rate increase driven by debt service payments, with officials warning of an approximate $500,000 deficit if voters reject a proposed Stormwater Enterprise Fund.",
+      "body": "Select Board",
+      "importance": "high",
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 12885
+    },
+    {
+      "title": "55-plus housing bylaw zoning revisions",
+      "why": "The Planning Board opened a hearing on Town Meeting zoning amendments that would remove the 7% townwide cap on 55-plus housing, raise allowable density to 8 units per acre, and mandate 12.5% affordable units.",
       "body": "Planning Board",
       "importance": "high",
       "video_id": "c-n3rBM75do",
       "start_seconds": 6928
     },
     {
-      "title": "State Chapter 40A zoning conformity",
-      "why": "The board reviewed amendments aligning town bylaws with state statutory updates, including extending nonconforming use abandonment periods to four years and allowing residential use variances.",
-      "body": "Planning Board",
+      "title": "Municipal governance study proposals",
+      "why": "A consultant study recommended centralizing administration under a Chief Administrative Officer, consolidating 35 standing committees into 24 to 26 commissions, and shifting elected boards to appointed roles.",
+      "body": "Select Board",
       "importance": "high",
-      "video_id": "c-n3rBM75do",
-      "start_seconds": 5080
-    },
-    {
-      "title": "0 Southville Road MBTA Communities hearing",
-      "why": "The applicant requested a continuance to address department and peer review comments, and the board extended the major site plan approval deadline to January 29, 2027.",
-      "body": "Planning Board",
-      "importance": "medium",
-      "video_id": "c-n3rBM75do",
-      "start_seconds": 4980
-    },
-    {
-      "title": "Common fence and cemetery preservation updates",
-      "why": "Members learned that the Town Common fence restoration is nearly finished and that the Rural Cemetery stone water tower will move forward solely as a restoration project.",
-      "body": "Historical Commission",
-      "importance": "medium",
-      "video_id": "RIKw7I9HwOc",
-      "start_seconds": 4585
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 4275
     }
   ],
   "looking_ahead": [
     {
-      "what": "Tricentennial First Day event, featuring lecture and book signing by author Nick Noble at Cordaville Hall",
-      "when": "January 1, 2027",
-      "body": "Historical Commission"
+      "what": "First Day 2027 Tricentennial kickoff celebration and drone show at Woodward School",
+      "when": "2027-01-01",
+      "body": "Select Board"
     },
     {
-      "what": "Planning Board public hearing continuation on 21 Coslin Drive (Costco)",
-      "when": "January 4, 2027 at 6:30 PM",
+      "what": "Planning Board continued hearings on Costco, 0 Southville Road, and Chapter 40A zoning revisions",
+      "when": "2027-01-04",
       "body": "Planning Board"
     },
     {
-      "what": "Planning Board public hearing continuation on 0 Southville Road major site plan",
-      "when": "January 4, 2027 at 6:45 PM",
-      "body": "Planning Board"
+      "what": "Select Board vote on formal FY28 operating budget recommendations",
+      "when": "2027-01-05",
+      "body": "Select Board"
     },
     {
-      "what": "Planning Board public hearing continuation on Chapter 40A zoning amendments",
-      "when": "January 4, 2027 at 6:50 PM",
+      "what": "Planning Board continued hearing on the 55-plus housing zoning bylaw",
+      "when": "2027-01-25",
       "body": "Planning Board"
-    },
-    {
-      "what": "Planning Board public hearing continuation on 55-plus housing bylaw amendment",
-      "when": "January 25, 2027 at 6:30 PM",
-      "body": "Planning Board"
-    },
-    {
-      "what": "Historical Commission regular meeting",
-      "when": "January 27, 2027",
-      "body": "Historical Commission"
     }
   ],
   "week": "2026-12-14",
-  "fingerprint": "7bcee6b8c6b6681b",
+  "fingerprint": "07b93f6ad5014e93",
   "video_ids": [
+    "1FcL2FTZbw8",
     "RIKw7I9HwOc",
     "c-n3rBM75do"
   ],
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-16T05:18:57Z"
+  "generated_at": "2026-12-16T20:28:40Z"
 }

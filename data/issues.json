@@ -184,29 +184,29 @@
       "description": "Conveyance of 6.2 acres of open space land adjacent to Breakneck Hill Farm to the town from the 120 Turnpike Road residential development.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-10",
-      "status": "The conveyance of 6.2 acres of open space adjacent to Breakneck Hill Farm is awaiting final action by the Select Board after receiving conditional approval from the Conservation Commission on December 10. Acceptance of the deed of gift remains contingent on Town Counsel's review and approval of the Phase I environmental assessment. The Select Board is scheduled to formally consider and vote on accepting the parcel on December 15.",
-      "status_as_of": "2026-12-10",
+      "last_seen": "2026-12-15",
+      "status": "The conveyance of 6.2 acres of open space to the town is fully approved. Both the Conservation Commission and the Select Board voted unanimously in December 2026 to accept the deed of gift after Town Counsel confirmed clean environmental reviews. The parcel will be placed under the custody and management of the Conservation Commission.",
+      "status_as_of": "2026-12-15",
       "positions": [
+        {
+          "body": "Select Board",
+          "stance": "support",
+          "detail": "Voted unanimously on Dec 15 to accept the land donation and authorize the chair to execute the deed."
+        },
         {
           "body": "Conservation Commission",
           "stance": "support",
-          "detail": "Voted unanimously on Dec 10 to accept the deed of gift under MGL Chapter 40, Section 8C, contingent on Town Counsel's approval of the Phase I environmental report."
-        },
-        {
-          "body": "Select Board",
-          "stance": "undecided",
-          "detail": "Reviewed drainage swale easements and environmental assessments on Dec 2 and deferred its formal vote to Dec 15."
+          "detail": "Voted unanimously on Dec 10 to accept the deed of gift under M.G.L. Chapter 40, Section 8C, contingent on Town Counsel environmental approval."
         },
         {
           "body": "Stewardship Committee",
           "stance": "mixed",
-          "detail": "A member reported that while the committee had not formally reviewed the final deed, members had previously raised concerns about acquiring land with drainage swales and potential safety hazards."
+          "detail": "A member reported prior concerns among members about safety hazards and maintaining private drainage swales before the final deed revisions."
         }
       ],
-      "next": "Select Board formal consideration and vote on December 15, 2026.",
+      "next": "",
       "significance": 3,
-      "status_fingerprint": "d823e886191332e8",
+      "status_fingerprint": "bcc660ffa1b39034",
       "status_model": "gemini-3.8-flash"
     },
     "14-newton-street": {
@@ -1823,24 +1823,29 @@
       "description": "Planning, departmental request review, and debt financing prioritization for the fiscal year 2028 capital improvement plan.",
       "category": "Budget & taxes",
       "first_seen": "2026-10-19",
-      "last_seen": "2026-12-09",
-      "status": "Southborough's FY28 capital budget remains under review as committees work to reduce departmental requests and avoid a Proposition 2 1/2 operating override. Total general fund capital requests stand at $1.662 million against an informal Select Board target of about $1.2 million, alongside $455,000 in water fund requests. The Capital Improvement and Planning Committee has prioritized essential safety repairs while recommending that large vehicle purchases and school facility upgrades be phased or placed on the ballot as capital exclusion questions. Final warrant articles and bonding recommendations await determination by town officials ahead of Annual Town Meeting.",
-      "status_as_of": "2026-12-09",
+      "last_seen": "2026-12-15",
+      "status": "The FY28 capital plan is under review after the Capital Improvement and Planning Committee presented roughly $1.66 million in general fund capital requests to the Select Board on December 15. The plan reflects trimmed departmental requests, including a deferred DPW dump truck and phased school sink replacements, designed to stay within target spending and prevent an operating override amid steep debt service increases. Key open issues include funding emergency asbestos remediation at Neary School and addressing pushback over shifting field maintenance costs to a revolving fund. The Select Board will next integrate final capital figures into its townwide FY28 budget recommendations.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
-          "body": "Capital Improvement and Planning Committee",
-          "stance": "mixed",
-          "detail": "Voted 3-0 on Dec 7 to approve a prioritized capital plan that fully backs critical repairs like the Woodward School stairs while recommending cuts, phasing, or ballot exclusion questions for DPW trucks and school sinks to meet the $1.2 million levy target."
+          "body": "Capital Improvement & Planning Committee",
+          "stance": "support",
+          "detail": "Voted 3-0 on Dec 7 to approve presentation slides outlining $1.66 million in prioritized general fund capital requests."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Voted 5-0 on Dec 9 to endorse a preferred $705,000 non-renovation capital plan while offering alternative multi-year phasing options for birdbath sink replacements."
+          "detail": "Voted 5-0 on Dec 9 to approve a trimmed $705,000 capital request alongside multi-year phasing models for school sink replacements."
+        },
+        {
+          "body": "Public comment",
+          "stance": "mixed",
+          "detail": "Officials in public comment raised concerns about unvetted asbestos remediation costs at Neary School and contested moving field maintenance out of the capital budget without recreation consultation."
         }
       ],
       "next": "",
       "significance": 4,
-      "status_fingerprint": "95cd812c3ea96367",
+      "status_fingerprint": "1ca2a448ce61055a",
       "status_model": "gemini-3.8-flash"
     },
     "fy28-operating-budget": {
@@ -1849,39 +1854,39 @@
       "description": "Operating budget planning, multi-year deficit forecasting, and consideration of a Proposition 2 1/2 operational override for fiscal year 2028.",
       "category": "Budget & taxes",
       "first_seen": "2026-07-06",
-      "last_seen": "2026-12-08",
-      "status": "The FY28 operating budget is under review as town officials evaluate whether to pursue a Proposition 2 1/2 operational override at the May 2027 town election. The Select Board is currently examining departmental requests alongside special revenue balances and grant offsets to mitigate projected deficits. Most municipal departments have submitted dual budget scenarios outlining the service and staffing cuts that would be required if an override fails. The Select Board is scheduled to vote on its recommended budget in early January before handing it off to the Advisory Committee.",
-      "status_as_of": "2026-12-08",
+      "last_seen": "2026-12-15",
+      "status": "The preliminary FY28 operating budget model balances within the levy limit with approximately $166,000 in excess capacity, holding municipal operating growth to 1.1% and school growth to 2.2%, though residential tax rates are projected to increase 3.81% due to debt service and lower free cash. Maintaining this balance relies heavily on shifting $600,000 in costs into a proposed Stormwater Enterprise Fund; if Town Meeting rejects that fund, the town faces an estimated $500,000 deficit that would require service cuts or a Proposition 2 1/2 override vote. The Select Board is scheduled to vote on its final FY28 budget recommendations on January 5, 2027, before submitting the plan to the Advisory Committee.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Reviewing department submissions, fee revenues, and unspent fund reallocations before finalizing budget recommendations."
+          "detail": "Reviewing a balanced model that avoids an immediate override by using enterprise funding and stabilization reserves, with a formal vote set for January 5, 2027."
         },
         {
           "body": "Advisory Committee",
-          "stance": "undecided",
-          "detail": "Advocated for productivity plans and hiring controls while weighing the viability of single-year versus multi-year override options."
-        },
-        {
-          "body": "Board of Health",
-          "stance": "support",
-          "detail": "Voted 3-0 on Oct 20 to approve its budget requests and an impact memo warning that level-funding would force reduced hours and clinic cutbacks."
-        },
-        {
-          "body": "Library Board of Trustees",
-          "stance": "support",
-          "detail": "Voted 6-0 on Oct 5 to approve its FY28 request while cautioning that non-override budget reductions would jeopardize state compliance standards."
-        },
-        {
-          "body": "Personnel Board",
-          "stance": "support",
-          "detail": "Voted unanimously on Oct 30 to approve its departmental budgets after endorsing a 5% total salary adjustment for FY28 in September."
+          "stance": "mixed",
+          "detail": "Urged caution regarding multi-year operational overrides and advocated for tighter fiscal measures, including vacancy reviews and a potential hiring freeze."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Voted 5-0 on Oct 14 to approve FY28 budget priorities to steer district administrative planning."
+          "detail": "Voted 5-0 on Oct 14 to approve FY28 budget priorities supporting a 2.2% preliminary budget increase."
+        },
+        {
+          "body": "Board of Health",
+          "stance": "mixed",
+          "detail": "Voted 3-0 on Oct 20 to approve its budget requests alongside a memo warning of office closures and delayed septic reviews if forced into contingency cuts."
+        },
+        {
+          "body": "Library Board of Trustees",
+          "stance": "support",
+          "detail": "Voted 6-0 on Oct 5 to approve its FY28 budget request while warning that contingency cuts would eliminate programming and threaten state certification standards."
+        },
+        {
+          "body": "Personnel Board",
+          "stance": "support",
+          "detail": "Approved its department requests and recommended a town-wide 5% total salary adjustment consisting of a 3% COLA and a 2% step increase."
         },
         {
           "body": "Recreation Commission",
@@ -1891,16 +1896,16 @@
         {
           "body": "Youth Commission",
           "stance": "support",
-          "detail": "Agreed on Dec 8 to a $13,000 INTERFACE mental health referral contract to ensure direct resident access without internal gatekeeping."
+          "detail": "Agreed on Dec 8 to reduce its INTERFACE mental health contract request to $13,000 to maintain direct resident access without internal staff screening."
         },
         {
           "body": "Conservation Commission",
-          "stance": "undecided",
-          "detail": "Deferred action on dual budget scenarios after commissioners pushed back against staff-hour cuts required under town budget guidance."
+          "stance": "oppose",
+          "detail": "Postponed a vote on its budget after strongly objecting to town guidance requiring small departments to prepare contingency cuts that would reduce staff hours."
         }
       ],
       "next": "Select Board vote on FY28 operating budget recommendations on January 5, 2027",
-      "status_fingerprint": "a85fa787ff3ad038",
+      "status_fingerprint": "e5a75792eb9c13a3",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -3595,24 +3600,34 @@
       "description": "Proposed revisions or rescission of the town's Public Shade Tree Policy and reduction of scenic road designations to expedite hazardous tree removal.",
       "category": "Environment & conservation",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-11-17",
-      "status": "The Select Board is preparing to hold a public hearing on whether to rescind or modify the town's Public Shade Tree Policy and reduce the number of designated scenic roads. The Department of Public Works requested the changes to speed up the removal of hazardous trees threatening power lines, noting that existing rules and arborist review requirements apply to roughly 63 percent of town roads. A date for the public hearing has not yet been set.",
-      "status_as_of": "2026-11-17",
+      "last_seen": "2026-12-15",
+      "status": "The Select Board voted 4-1 on December 15, 2026, to rescind the town's 2024 Public Shade Tree Policy in its entirety, returning oversight strictly to state law under Massachusetts General Laws Chapter 87. Department of Public Works officials and the Tree Warden sought the repeal to resolve administrative delays in removing hazardous trees, while Planning Board members had urged revisions instead of an outright repeal. Public shade trees on designated scenic roads, which comprise about 63 percent of Southborough roadways, still require Planning Board approval under state statute.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Select Board",
-          "stance": "undecided",
-          "detail": "Agreed on Nov 17 to schedule a public hearing to consider modifying or rescinding the policy, citing recent power outages caused by fallen trees."
+          "stance": "support",
+          "detail": "Voted 4-1 on Dec 15 to rescind the local tree policy, agreeing that state law provides sufficient standards without duplicative administrative burdens."
         },
         {
-          "body": "Department of Public Works",
+          "body": "Planning Board",
+          "stance": "oppose",
+          "detail": "Urged the Select Board to streamline and collaboratively amend the policy rather than repealing it, citing years of effort to establish local tree protections."
+        },
+        {
+          "body": "Department of Public Works and Tree Warden",
           "stance": "support",
-          "detail": "Requested rescinding or amending the shade tree policy and reducing scenic road designations to expedite hazardous tree removals."
+          "detail": "Requested the repeal of the local policy, arguing its extra paperwork and arborist report requirements hindered utility aid and delayed hazardous tree removals."
+        },
+        {
+          "body": "Public comment",
+          "stance": "mixed",
+          "detail": "Residents were split, with some supporting repeal to allow swift removal of hazardous trees threatening infrastructure and others opposing it to preserve community tree protections."
         }
       ],
       "next": "",
-      "significance": 4,
-      "status_fingerprint": "edb2b4abffa8f331",
+      "significance": 5,
+      "status_fingerprint": "b4d16ea96202ca77",
       "status_model": "gemini-3.8-flash"
     },
     "southborough-golf-club-audubon-plan": {
@@ -3958,23 +3973,23 @@
       "description": "A consultant-led study evaluating Southborough's municipal government structure, town manager authority, and committee organization.",
       "category": "Governance & committees",
       "first_seen": "2026-10-05",
-      "last_seen": "2026-12-08",
-      "status": "A consultant-led study evaluating Southborough's municipal government and committee structure has concluded public listening sessions and prepared draft recommendations for a five-year implementation roadmap. Preliminary findings propose consolidating committees to address high vacancy rates, grouping administrative functions, and redirecting the Select Board away from day-to-day operations toward strategic policy. Residents and town staff have raised concerns regarding survey outreach, staff workloads, preserving specialized committee expertise, and protecting Senior Center autonomy. The town is now weighing the consultant's recommendations for initial administrative adjustments.",
-      "status_as_of": "2026-12-08",
+      "last_seen": "2026-12-15",
+      "status": "The Select Board received the consultant's final governance study on December 15, 2026, which recommends establishing a centralized Chief Administrative Officer, consolidating 35 standing committees down to 24 to 26 policy commissions, and transitioning several elected regulatory boards to appointed positions over five years. The board has not yet taken a position on the proposals, while community feedback has raised questions about committee consolidation and stakeholder survey distribution. Substantive board deliberations and public comment sessions are slated to begin in early 2027.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Select Board",
-          "stance": "support",
-          "detail": "Voted 4-1 on Aug 11 to commission the $24,650 governance study and received preliminary findings proposing administrative and committee restructuring."
+          "stance": "undecided",
+          "detail": "Received the final study report on Dec 15, 2026, with substantive deliberations deferred to early 2027."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "Speakers supported shifting the Select Board away from routine operations toward long-range strategy, but voiced concerns regarding survey outreach, staff overload, committee consolidation, and preserving the Senior Center."
+          "detail": "Residents and former officials favored reducing administrative silos, but raised concerns about consolidating specialized committees, survey reach, and potential staff overreach."
         }
       ],
       "next": "",
-      "status_fingerprint": "0453c97057c2ac46",
+      "status_fingerprint": "220f06409b9c4f5a",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -4083,23 +4098,23 @@
       "description": "Planning for Southborough's January 1, 2027 Tricentennial kickoff celebration featuring family activities, a drone show, and a bonfire.",
       "category": "Library, arts & community",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-03",
-      "status": "Planning is underway for Southborough's Tricentennial kickoff celebration on January 1, 2027, with town committees finalizing logistics across multiple events. The schedule features a midday guided history walk departing from the Senior Center, outdoor barrel fires run by Boy Scouts, and an evening 15-minute aerial drone light show. Organizers have executed vendor contracts and secured police details ahead of New Year's Day.",
-      "status_as_of": "2026-12-03",
+      "last_seen": "2026-12-15",
+      "status": "Preparations are underway for Southborough's Tricentennial kickoff on January 1, 2027, featuring family activities, a historical trail walk, Boy Scout barrel fires, and an evening drone light show. Organizers have coordinated site logistics, student artwork integration, and public safety details with town emergency services. All anniversary events across 2027 are being funded through private donations and corporate sponsorships via Friends of Southborough 300. The full day of kickoff activities is scheduled to take place on January 1, 2027.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Approved event arrangements on Nov 18, including a contract for a 200-drone aerial light show, Scout barrel fires, and a four-officer police detail."
+          "detail": "Authorized contracts, police details, and activity logistics for the New Year's Day kickoff and drone show."
         },
         {
           "body": "Trails Committee",
           "stance": "support",
-          "detail": "Finalized plans on Dec 3 to host a two-mile guided historical walk on Jan 1 capped at 30 registered participants."
+          "detail": "Organizing a two-mile guided historical walk departing from the Senior Center on January 1, capped at approximately 30 participants."
         }
       ],
-      "next": "First Day celebration on January 1, 2027.",
-      "status_fingerprint": "cea327fd18a7eff1",
+      "next": "First Day 2027 kickoff celebration on January 1, 2027.",
+      "status_fingerprint": "e2e32210bd9eda15",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },

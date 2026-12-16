@@ -1,7 +1,43 @@
 {
   "week": "2026-12-14",
-  "fingerprint": "2f048c6d0aac79ec",
+  "fingerprint": "29138b51827bfc3a",
   "topics": {
+    "1FcL2FTZbw8#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "1FcL2FTZbw8#1": {
+      "issue": "tricentennial-first-day",
+      "category": "Library, arts & community"
+    },
+    "1FcL2FTZbw8#2": {
+      "issue": "shade-tree-policy-and-scenic-roads",
+      "category": "Environment & conservation"
+    },
+    "1FcL2FTZbw8#3": {
+      "issue": "town-governance-study",
+      "category": "Governance & committees"
+    },
+    "1FcL2FTZbw8#4": {
+      "issue": "fy28-capital-budget",
+      "category": "Budget & taxes"
+    },
+    "1FcL2FTZbw8#5": {
+      "issue": "120-turnpike-road-open-space",
+      "category": "Parks, trails & recreation"
+    },
+    "1FcL2FTZbw8#6": {
+      "issue": null,
+      "category": "Staffing & operations"
+    },
+    "1FcL2FTZbw8#7": {
+      "issue": null,
+      "category": "Staffing & operations"
+    },
+    "1FcL2FTZbw8#8": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
     "RIKw7I9HwOc#0": {
       "issue": null,
       "category": "Governance & committees"
@@ -32,7 +68,7 @@
     },
     "RIKw7I9HwOc#7": {
       "issue": null,
-      "category": "Governance & committees"
+      "category": "Town Meeting & elections"
     },
     "RIKw7I9HwOc#8": {
       "issue": null,
@@ -68,6 +104,24 @@
     }
   },
   "votes": {
+    "1FcL2FTZbw8#v0": {
+      "issue": null
+    },
+    "1FcL2FTZbw8#v1": {
+      "issue": "shade-tree-policy-and-scenic-roads"
+    },
+    "1FcL2FTZbw8#v2": {
+      "issue": "120-turnpike-road-open-space"
+    },
+    "1FcL2FTZbw8#v3": {
+      "issue": null
+    },
+    "1FcL2FTZbw8#v4": {
+      "issue": null
+    },
+    "1FcL2FTZbw8#v5": {
+      "issue": null
+    },
     "RIKw7I9HwOc#v0": {
       "issue": null
     },
@@ -103,6 +157,22 @@
     }
   },
   "upcoming": {
+    "1FcL2FTZbw8#u0": {
+      "date": "2027-01-01",
+      "issue": "tricentennial-first-day"
+    },
+    "1FcL2FTZbw8#u1": {
+      "date": "2027-01-05",
+      "issue": "fy28-operating-budget"
+    },
+    "1FcL2FTZbw8#u2": {
+      "date": null,
+      "issue": "town-governance-study"
+    },
+    "1FcL2FTZbw8#u3": {
+      "date": "2027-05-11",
+      "issue": null
+    },
     "RIKw7I9HwOc#u0": {
       "date": "2027-01-01",
       "issue": "tricentennial-first-day"
@@ -145,5 +215,5 @@
     }
   },
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-16T05:21:16Z"
+  "generated_at": "2026-12-16T20:32:00Z"
 }
