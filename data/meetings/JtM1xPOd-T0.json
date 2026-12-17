@@ -1,0 +1,125 @@
+{
+  "video": {
+    "id": "JtM1xPOd-T0",
+    "title": "Municipal Technology Committee 12/15/26",
+    "published_at": "2026-12-17T13:22:52Z",
+    "duration_s": 3257
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Municipal Technology Committee",
+    "meeting_date": "2026-12-15",
+    "headline": "Survey results show 85% satisfaction with Southborough as a place to live, but only 28% satisfaction with tax value.",
+    "summary": "The Municipal Technology Committee reviewed initial results from the 2026 Southborough Resident Satisfaction Survey, which garnered 877 responses representing an 11% response rate. Residents reported high overall quality of life but voiced dissatisfaction with tax value, town leadership, and road maintenance, while strongly opposing commercial drone deliveries. The committee also discussed technology budget pressures, including rising computer replacement costs and potential cuts to town-provided email accounts.",
+    "topics": [
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The committee deferred review of the November meeting minutes to January because drafts were not distributed in time. Planned updates on DPW technology reviews and the police department's Blue Voice platform were postponed due to absent representatives.",
+        "key_details": [
+          "November minutes deferred to the next regular meeting.",
+          "DPW and Police Blue Voice presentations postponed."
+        ],
+        "outcome": "Items postponed to January.",
+        "why_it_matters": null,
+        "start_seconds": 44,
+        "end_seconds": null
+      },
+      {
+        "title": "IT Department budget and hardware cost pressures",
+        "category": "Town administration",
+        "importance": "medium",
+        "summary": "The committee discussed upcoming municipal budget constraints and options for trimming the technology budget. The IT director reported being asked to identify roughly $20,000 in reductions to help avoid a tax override.",
+        "key_details": [
+          "Laptops that cost $900 eighteen months ago now cost $1,500 to $1,700 for the same specifications due to memory hardware costs and tariffs.",
+          "Potential budget reductions include cutting $10,000 from computer replacement and eliminating town-provided email accounts for volunteer board and committee members.",
+          "Switching vendor contracts from monthly billing to annual billing has helped yield minor cost savings.",
+          "A project kickoff meeting with CivicPlus regarding town website upgrades is set for January 7."
+        ],
+        "outcome": "The committee plans to support the IT budget and may participate in upcoming Select Board budget review sessions.",
+        "why_it_matters": null,
+        "start_seconds": 146,
+        "end_seconds": null
+      },
+      {
+        "title": "Town phone system transition update",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "Staff provided an update on the completed migration to the town's new phone system. Committee members reported that call routing and voicemail setup transitioned smoothly across municipal departments.",
+        "key_details": [
+          "Vendor Integrated IT completed the line cutover and on-site staff training.",
+          "Existing settings such as voicemail-to-email notifications were successfully imported.",
+          "Voicemail PINs now require a six-digit standard.",
+          "Department heads are adjusting department-specific auto-attendants and audio messaging."
+        ],
+        "outcome": "Transition complete; minor staff troubleshooting ongoing.",
+        "why_it_matters": null,
+        "start_seconds": 538,
+        "end_seconds": null
+      },
+      {
+        "title": "2026 Resident Satisfaction Survey results preview",
+        "category": "Town administration",
+        "importance": "high",
+        "summary": "The committee received a detailed presentation on the findings of the biennial municipal survey, which drew 877 respondents across October and November. The data highlighted strong overall satisfaction with town living alongside growing frustration with local tax value, town leadership, and road conditions.",
+        "key_details": [
+          "85% of respondents rated Southborough positively as a place to live, but only 28% were satisfied with the value received for town taxes and fees, down from 44% in 2021.",
+          "Fire/EMS (88%), the Library (79%), and Police (78%) received the highest department satisfaction ratings, while Technology (38%) and Town Leadership (30%) scored lowest.",
+          "Statistical modeling indicated that public satisfaction with DPW and Town Leadership accounts for 64% of respondents' overall view of town services.",
+          "72% of respondents supported building affordable housing in town, prioritizing downsizing options, single-family homes, and rentals; opponents cited school capacity and traffic impacts.",
+          "81% opposed commercial drone delivery, 82% opposed Amazon's proposed facility in Westborough, and 67% urged the Select Board to advocate against it."
+        ],
+        "outcome": "A final detailed report will be prepared ahead of a joint presentation to the Select Board in January.",
+        "why_it_matters": "The survey provides town officials with direct voter feedback on major municipal priorities, tax sentiment, affordable housing initiatives, and commercial drone operations.",
+        "start_seconds": 1180,
+        "end_seconds": null
+      }
+    ],
+    "votes": [],
+    "public_comment": [],
+    "upcoming": [
+      {
+        "what": "CivicPlus website review kickoff meeting",
+        "when": "January 7"
+      },
+      {
+        "what": "Municipal Technology Committee regular meeting",
+        "when": "January 12"
+      },
+      {
+        "what": "Presentation of 2026 Resident Satisfaction Survey to the Select Board",
+        "when": "January"
+      },
+      {
+        "what": "Municipal Technology Committee regular meeting (tentative)",
+        "when": "February 9"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-17T17:24:59Z",
+  "usage": {
+    "total_tokens": 127698,
+    "total_input_tokens": 125374,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 982
+      },
+      {
+        "modality": "video",
+        "tokens": 124392
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1316,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1008,
+    "initial_input_tokens": 125374
+  }
+}

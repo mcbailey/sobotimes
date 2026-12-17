@@ -1,77 +1,89 @@
 {
-  "headline": "Southborough addressed major planning and financial challenges, reviewing Route 9 Costco traffic, repealing the shade tree policy, and projecting FY28 budget pressures.",
-  "synopsis": "The Planning Board held an extensive hearing on traffic mitigation and neighborhood cut-through concerns for the proposed Route 9 Costco warehouse and fueling station, while also considering zoning revisions to lift unit caps on 55-plus housing developments. The Select Board voted 4-1 to rescind the 2024 Public Shade Tree Policy after town staff argued it caused unnecessary administrative delays. Select Board members also reviewed early FY28 operating and capital forecasts, which project a 3.81% residential tax rate increase driven by debt service and depend on Town Meeting approval of a Stormwater Enterprise Fund. Additionally, consultants presented a comprehensive governance study proposing to streamline municipal government and convert several elected boards into appointed positions.",
+  "headline": "Southborough boards addressed traffic concerns over a proposed Costco, rescinded the local tree policy, and reviewed major municipal governance reforms.",
+  "synopsis": "The Planning Board evaluated traffic and site access plans for a proposed Costco warehouse and fueling station on Route 9, drawing strong public pushback over local road congestion. The Select Board voted 4-1 to repeal the town Public Shade Tree Policy and reviewed consultant recommendations proposing to consolidate committees and shift several elected boards to appointed seats. Operating budget projections for FY28 showed an anticipated 3.81 percent residential tax impact driven by rising debt service, while town departments weighed spending cuts. Meanwhile, municipal survey findings revealed high overall satisfaction with Southborough living alongside sharp dissatisfaction with tax value.",
   "highlights": [
     {
       "title": "Costco traffic impact and site access review",
-      "why": "Costco presented access and mitigation plans for its proposed warehouse and 30-position gas station at 21 Coslin Drive, drawing sharp concerns from residents and board members regarding gridlock on surrounding neighborhood roads.",
+      "why": "Costco presented access and queue designs for its proposed Route 9 warehouse and 30-position gas station, prompting resident and board pushback regarding cut-through traffic on neighborhood roads.",
       "body": "Planning Board",
       "importance": "high",
       "video_id": "c-n3rBM75do",
       "start_seconds": 73
     },
     {
-      "title": "Public Shade Tree Policy rescinded",
-      "why": "The Select Board voted 4-1 to repeal the town's 2024 shade tree regulations after public works and tree officials stated the policy added administrative burdens beyond state law that delayed hazardous tree work.",
+      "title": "Town governance study recommendations",
+      "why": "A five-month study proposed centralizing administration under a Chief Administrative Officer, grouping 35 committees into 24 to 26 commissions, and changing several elected regulatory boards into appointed bodies.",
+      "body": "Select Board",
+      "importance": "high",
+      "video_id": "1FcL2FTZbw8",
+      "start_seconds": 4275
+    },
+    {
+      "title": "Public Shade Tree Policy rescission",
+      "why": "The Select Board voted 4-1 to rescind the 2024 local tree policy following DPW concerns that local rules added duplicative administrative hurdles beyond state law.",
       "body": "Select Board",
       "importance": "high",
       "video_id": "1FcL2FTZbw8",
       "start_seconds": 2172
     },
     {
-      "title": "FY28 operating budget update and tax forecast",
-      "why": "A preliminary budget update projected a 3.81% residential tax rate increase driven by debt service payments, with officials warning of an approximate $500,000 deficit if voters reject a proposed Stormwater Enterprise Fund.",
+      "title": "FY28 operating budget and revenue projections",
+      "why": "Finance officials projected a 3.81 percent residential tax increase driven primarily by rising debt service payments and reduced available free cash.",
       "body": "Select Board",
       "importance": "high",
       "video_id": "1FcL2FTZbw8",
       "start_seconds": 12885
     },
     {
-      "title": "55-plus housing bylaw zoning revisions",
-      "why": "The Planning Board opened a hearing on Town Meeting zoning amendments that would remove the 7% townwide cap on 55-plus housing, raise allowable density to 8 units per acre, and mandate 12.5% affordable units.",
+      "title": "55-plus housing zoning bylaw revisions",
+      "why": "The Planning Board reviewed warrant proposals to eliminate the 7 percent development cap on 55-plus housing, raise allowable density to eight units per acre, and increase required affordable units to 12.5 percent.",
       "body": "Planning Board",
       "importance": "high",
       "video_id": "c-n3rBM75do",
       "start_seconds": 6928
     },
     {
-      "title": "Municipal governance study proposals",
-      "why": "A consultant study recommended centralizing administration under a Chief Administrative Officer, consolidating 35 standing committees into 24 to 26 commissions, and shifting elected boards to appointed roles.",
-      "body": "Select Board",
-      "importance": "high",
-      "video_id": "1FcL2FTZbw8",
-      "start_seconds": 4275
+      "title": "2026 Resident Satisfaction Survey results preview",
+      "why": "Survey results showed 85 percent of respondents rated Southborough positively as a place to live, but satisfaction with value received for taxes and fees fell to 28 percent.",
+      "body": "Municipal Technology Committee",
+      "importance": "medium",
+      "video_id": "JtM1xPOd-T0",
+      "start_seconds": 1180
     }
   ],
   "looking_ahead": [
     {
-      "what": "First Day 2027 Tricentennial kickoff celebration and drone show at Woodward School",
+      "what": "First Day 2027 Tricentennial Celebration kickoff and drone show at Woodward School",
       "when": "2027-01-01",
-      "body": "Select Board"
+      "body": "Tricentennial Committee"
     },
     {
-      "what": "Planning Board continued hearings on Costco, 0 Southville Road, and Chapter 40A zoning revisions",
+      "what": "Public hearing continuation on Costco warehouse and fueling station",
       "when": "2027-01-04",
       "body": "Planning Board"
     },
     {
-      "what": "Select Board vote on formal FY28 operating budget recommendations",
+      "what": "Formal vote on FY28 operating budget recommendations",
       "when": "2027-01-05",
       "body": "Select Board"
     },
     {
-      "what": "Planning Board continued hearing on the 55-plus housing zoning bylaw",
+      "what": "Public hearing continuation on 55-plus housing zoning bylaw amendment",
       "when": "2027-01-25",
       "body": "Planning Board"
     }
   ],
   "week": "2026-12-14",
-  "fingerprint": "07b93f6ad5014e93",
+  "fingerprint": "05fd5967e09cc3a6",
   "video_ids": [
     "1FcL2FTZbw8",
+    "JtM1xPOd-T0",
     "RIKw7I9HwOc",
-    "c-n3rBM75do"
+    "_7GSDHgJZfU",
+    "bHr_mjV2-Wk",
+    "c-n3rBM75do",
+    "zZDS3phm9t8"
   ],
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-16T20:28:40Z"
+  "generated_at": "2026-12-17T17:26:35Z"
 }

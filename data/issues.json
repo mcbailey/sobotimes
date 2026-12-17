@@ -496,44 +496,70 @@
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
+    "25-walnut-drive-variance": {
+      "id": "25-walnut-drive-variance",
+      "name": "25 Walnut Drive shed setback variance",
+      "description": "Side setback variance application to construct a 12-by-8-foot storage shed within five feet of the property line at 25 Walnut Drive.",
+      "category": "Zoning & development",
+      "first_seen": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "status": "The Zoning Board of Appeals unanimously approved the variance on December 16, 2026, allowing a 12-by-8-foot storage shed within five feet of the property line instead of the required 10 feet. The board determined that the property's nonconforming lot dimensions, topography, and wetlands presented a sufficient hardship. The public hearing is closed and no further municipal approvals are pending.",
+      "status_as_of": "2026-12-16",
+      "positions": [
+        {
+          "body": "Zoning Board of Appeals",
+          "stance": "support",
+          "detail": "Voted 5-0 on Dec 16 to approve the variance based on lot shape, topography, and wetland constraints."
+        },
+        {
+          "body": "Public comment",
+          "stance": "support",
+          "detail": "Neighbors submitted letters and spoke in favor, confirming immediate abutters have no objections to the proposed shed."
+        }
+      ],
+      "next": "",
+      "significance": 2,
+      "status_fingerprint": "1f60835e7c2a4b2d",
+      "status_model": "gemini-3.8-flash"
+    },
     "250-turnpike-road": {
       "id": "250-turnpike-road",
       "name": "250 Turnpike Road 40B development",
       "description": "Comprehensive permit application under Chapter 40B for residential development at 250 Turnpike Road.",
       "category": "Housing",
       "first_seen": "2026-04-27",
-      "last_seen": "2026-12-14",
-      "status": "The Zoning Board of Appeals approved a Chapter 40B comprehensive permit for the 32-unit rental townhome development in May 2026, but vertical construction cannot proceed without wastewater and conservation approvals. The project is currently under review before the Conservation Commission, where members raised serious concerns about a proposed septic leaching field sited within 51 feet of a vernal pool and inside the 20-foot wetland buffer. The applicant must submit an engineering alternatives analysis before hearings resume in January 2027.",
-      "status_as_of": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "status": "The Zoning Board of Appeals approved a Chapter 40B comprehensive permit in May 2026 for 32 rental townhouses, but implementation remains stalled by pending environmental reviews. The developer is seeking Conservation Commission approval to place a replacement septic system within a vernal pool mitigation area designated under the permit, which would require returning to the ZBA for a formal 40B project modification. The Planning Board has endorsed a lot division for the site, while the Conservation Commission is demanding an engineering alternatives analysis before allowing work near the wetlands.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Zoning Board of Appeals",
           "stance": "support",
-          "detail": "Voted unanimously on May 6, 2026, to approve the comprehensive permit and waivers for the 32-unit development."
+          "detail": "Voted unanimously in May 2026 to approve the comprehensive permit, but confirmed in December 2026 that alterations to vernal pool mitigation will require a formal modification hearing."
         },
         {
           "body": "Conservation Commission",
           "stance": "undecided",
-          "detail": "Expressed serious concern over septic leaching within the 20-foot no-disturb buffer and near a vernal pool, demanding a comprehensive alternatives analysis."
+          "detail": "Voiced serious concerns on December 10, 2026, about placing a septic leaching field within 51 feet of a vernal pool and required an alternatives analysis."
         },
         {
           "body": "Planning Board",
           "stance": "support",
-          "detail": "Voted 4-0 on Dec 14, 2026, to endorse an Approval Not Required plan creating three lots, including an access drive for the 40B development."
+          "detail": "Voted 4-0 on December 14, 2026, to endorse an ANR plan dividing the property into lots for self-storage, a contractor yard, and the 40B access drive."
         },
         {
           "body": "Board of Health",
           "stance": "support",
-          "detail": "Voted 2-1 on Sep 15, 2026, to grant a foundation setback variance for the replacement septic pump chamber."
+          "detail": "Voted 2-1 on September 15, 2026, to grant a foundation setback variance for the site's septic pump chamber."
         },
         {
           "body": "Public comment",
           "stance": "oppose",
-          "detail": "Abutters voiced concerns regarding stormwater and septic impacts on vernal pools and the Sudbury Reservoir watershed, urging unit reductions and buffer fencing."
+          "detail": "An abutter expressed concern on December 10, 2026, over vernal pool certification and the cumulative runoff and septic impacts on the Sudbury Reservoir watershed."
         }
       ],
-      "next": "Conservation Commission public hearings on January 7, 2027.",
-      "status_fingerprint": "de237beb915897f6",
+      "next": "Conservation Commission continued public hearings on January 7, 2027.",
+      "status_fingerprint": "909b903e650edb87",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -1313,7 +1339,7 @@
       "description": "Annual Town Meeting appropriations for Community Preservation Act statutory reserves, debt service, and administrative expenses.",
       "category": "Town Meeting & elections",
       "first_seen": "2026-03-09",
-      "last_seen": "2026-11-18",
+      "last_seen": "2026-12-14",
       "status": "The Community Preservation Committee is currently preparing its statutory allocations and project recommendations for the 2027 Annual Town Meeting ahead of the February 18, 2027 warrant deadline. During the 2026 cycle, the Select Board initially opposed CPA administrative funding due to open legacy projects, but reversed course to support the statutory appropriations article 4-0-1 after receiving updates on state matching funds and closeout requirements. The committee is conducting project reviews through the winter before voting on its final warrant articles in February 2027.",
       "status_as_of": "2026-11-18",
       "positions": [
@@ -1854,58 +1880,68 @@
       "description": "Operating budget planning, multi-year deficit forecasting, and consideration of a Proposition 2 1/2 operational override for fiscal year 2028.",
       "category": "Budget & taxes",
       "first_seen": "2026-07-06",
-      "last_seen": "2026-12-15",
-      "status": "The preliminary FY28 operating budget model balances within the levy limit with approximately $166,000 in excess capacity, holding municipal operating growth to 1.1% and school growth to 2.2%, though residential tax rates are projected to increase 3.81% due to debt service and lower free cash. Maintaining this balance relies heavily on shifting $600,000 in costs into a proposed Stormwater Enterprise Fund; if Town Meeting rejects that fund, the town faces an estimated $500,000 deficit that would require service cuts or a Proposition 2 1/2 override vote. The Select Board is scheduled to vote on its final FY28 budget recommendations on January 5, 2027, before submitting the plan to the Advisory Committee.",
-      "status_as_of": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "status": "The preliminary FY28 operating budget is currently projected within the town's levy limit with roughly $166,000 in excess capacity, though it yields an estimated 3.81% residential tax rate increase driven by debt service and lower free cash. The balanced projection hinges on Town Meeting approving a new Stormwater Enterprise Fund to absorb $600,000 in costs; if rejected, the town faces an estimated $500,000 shortfall requiring operational cuts or a Proposition 2 1/2 override vote. The Select Board has spent late autumn reviewing departmental scenarios and plans to take a final vote on its budget recommendations in early January.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Select Board",
           "stance": "undecided",
-          "detail": "Reviewing a balanced model that avoids an immediate override by using enterprise funding and stabilization reserves, with a formal vote set for January 5, 2027."
+          "detail": "Reviewed updated model scenarios on Dec 15 and scheduled a formal vote on FY28 budget recommendations for Jan 5."
         },
         {
           "body": "Advisory Committee",
           "stance": "mixed",
-          "detail": "Urged caution regarding multi-year operational overrides and advocated for tighter fiscal measures, including vacancy reviews and a potential hiring freeze."
+          "detail": "Urged caution regarding multi-year operational overrides, recommending department productivity reviews and exploring a hiring freeze or debt exclusions."
         },
         {
           "body": "Southborough School Committee",
           "stance": "support",
-          "detail": "Voted 5-0 on Oct 14 to approve FY28 budget priorities supporting a 2.2% preliminary budget increase."
+          "detail": "Voted 5-0 on Oct 14 to approve the FY28 budget priorities to guide administrative budget building."
         },
         {
           "body": "Board of Health",
-          "stance": "mixed",
-          "detail": "Voted 3-0 on Oct 20 to approve its budget requests alongside a memo warning of office closures and delayed septic reviews if forced into contingency cuts."
+          "stance": "support",
+          "detail": "Voted 3-0 on Oct 20 to submit its full $329,835 budget request alongside an alternate level-funded scenario warning of reduced clinic services and staff hours."
         },
         {
           "body": "Library Board of Trustees",
           "stance": "support",
-          "detail": "Voted 6-0 on Oct 5 to approve its FY28 budget request while warning that contingency cuts would eliminate programming and threaten state certification standards."
+          "detail": "Voted 6-0 on Oct 5 to approve its FY28 operating budget request while balancing state collection spending thresholds."
         },
         {
           "body": "Personnel Board",
           "stance": "support",
-          "detail": "Approved its department requests and recommended a town-wide 5% total salary adjustment consisting of a 3% COLA and a 2% step increase."
+          "detail": "Voted unanimously on Oct 30 to approve its departmental requests and recommended a 5% total salary adjustment."
         },
         {
           "body": "Recreation Commission",
           "stance": "support",
-          "detail": "Voted unanimously on Oct 7 to approve its $4,250 operating budget request."
+          "detail": "Voted unanimously on Oct 7 to approve a $4,250 operating budget request covering trail mowing contracts."
         },
         {
           "body": "Youth Commission",
           "stance": "support",
-          "detail": "Agreed on Dec 8 to reduce its INTERFACE mental health contract request to $13,000 to maintain direct resident access without internal staff screening."
+          "detail": "Agreed to reduce its INTERFACE mental health referral contract line to $13,000 to maintain direct resident access without internal staff screening."
+        },
+        {
+          "body": "Municipal Technology Committee",
+          "stance": "support",
+          "detail": "Expressed support for IT operations while reviewing options to reduce roughly $20,000 from hardware replacement and board email lines."
         },
         {
           "body": "Conservation Commission",
           "stance": "oppose",
-          "detail": "Postponed a vote on its budget after strongly objecting to town guidance requiring small departments to prepare contingency cuts that would reduce staff hours."
+          "detail": "Voiced strong objections in September to mandated level-funded cuts that would reduce the conservation agent's hours by 125 hours annually."
+        },
+        {
+          "body": "Public comment",
+          "stance": "oppose",
+          "detail": "A Planning Board member spoke on Dec 15 against proposed cuts to the Planning Department operating budget."
         }
       ],
-      "next": "Select Board vote on FY28 operating budget recommendations on January 5, 2027",
-      "status_fingerprint": "e5a75792eb9c13a3",
+      "next": "Select Board formal vote on FY28 budget recommendations to the Advisory Committee on January 5, 2027.",
+      "status_fingerprint": "bc00b1d3c45a04db",
       "status_model": "gemini-3.8-flash",
       "significance": 5
     },
@@ -1962,23 +1998,23 @@
       "description": "Funding and municipal installation of holiday lighting displays and kickoff event for the Tricentennial.",
       "category": "Library, arts & community",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-18",
-      "status": "The Tricentennial Committee and Library Board of Trustees have both approved exterior lighting and permanent outdoor electrical installations for the Glow SoBo winter celebration. The installation scope is currently being adjusted and re-priced after a planned tree at the Town House was removed, shifting work to two entrance shrubs and three library trees. A working group is obtaining updated pricing while electrical service connections are inspected ahead of the early December event.",
-      "status_as_of": "2026-11-18",
+      "last_seen": "2026-12-16",
+      "status": "The Glow SoBo lighting initiative is currently undergoing proposal revisions after adjustments were made to the lighting scope at the Town House and library. The Tricentennial Committee previously approved $10,456 for the contract, and the Library Board of Trustees approved lighting installations and permanent exterior electrical outlets on library grounds. A refined proposal from a lighting vendor will go before the Tricentennial Committee for review in January 2027.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Voted 6-0 on Aug 12 to authorize $10,456 for exterior lighting, and is now obtaining updated pricing to reflect an adjusted lighting scope."
+          "detail": "Voted 6-0 in August 2026 to allocate $10,456 for the lighting contract and is currently reviewing revised vendor proposals."
         },
         {
           "body": "Library Board of Trustees",
           "stance": "support",
-          "detail": "Voted unanimously on Sep 14 to approve exterior lighting displays and committee-funded permanent outdoor electrical outlets."
+          "detail": "Voted unanimously on Sep 14, 2026 to approve decorative exterior lighting and the installation of permanent outdoor electrical outlets."
         }
       ],
-      "next": "",
-      "status_fingerprint": "0b2e8a9bfba35b87",
+      "next": "Tricentennial Committee review of the refined lighting proposal in January 2027",
+      "status_fingerprint": "518e20f334efc47f",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -2194,18 +2230,23 @@
       "description": "Safety concerns and mitigation options regarding errant golf balls striking residential properties on Latisquama Road from the Southborough Golf Club.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-07-13",
-      "last_seen": "2026-11-10",
-      "status": "The Golf Committee is evaluating options to prevent errant golf balls from the 7th hole from striking neighboring homes and vehicles along Latisquama Road. Potential mitigations include shortening the hole to approximately 100 yards, relocating the green, or installing high netting, though netting presents concerns about preserving mature oak trees. Town counsel has advised that the town cannot pay for private property damage caused by golf balls. The committee has taken no formal action and will continue discussions at upcoming meetings.",
-      "status_as_of": "2026-11-10",
+      "last_seen": "2026-12-15",
+      "status": "The Golf Committee is reviewing mitigation options to prevent errant golf balls from Hole 7 from striking residences and vehicles on Latisquama Road. The committee is considering a proposed two-week trial of a shortened forward tee box to track ball strike data with neighbors, though a golf course architect previously warned that shortening the hole might not stop errant slices. Other debated options include relocating the green or installing protective netting, which faces complications from mature oak trees, while town counsel has advised the town cannot pay for private property damage. The idea of testing a temporary tee box remains under consideration for future discussion with course management.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Golf Committee",
           "stance": "undecided",
-          "detail": "Weighing various mitigation measures, including altering the layout of hole 7 or adding netting, but has not agreed on a plan."
+          "detail": "Weighing mitigation measures such as a temporary shortened tee box, green relocation, or protective netting while balancing tree preservation and architect advice."
+        },
+        {
+          "body": "Public comment",
+          "stance": "support",
+          "detail": "Abutting residents on Latisquama Road reported extensive damage to house windows, car windshields, and sunroofs, with one homeowner noting over 500 golf balls hitting their property."
         }
       ],
       "next": "",
-      "status_fingerprint": "f4d8e012e387fa12",
+      "status_fingerprint": "c06e6cae22aa1517",
       "status_model": "gemini-3.8-flash",
       "significance": 3
     },
@@ -2595,19 +2636,19 @@
       "description": "Capital request and transition of municipal facilities from an unsupported on-premise PBX phone system to a cloud-based solution.",
       "category": "Staffing & operations",
       "first_seen": "2026-03-02",
-      "last_seen": "2026-10-27",
-      "status": "The municipal phone system transition to a cloud-based solution is moving forward following committee backing for a $25,000 capital request. The upgrade replaces an unsupported 15-year-old PBX system across municipal facilities, with estimated ongoing maintenance between $32,000 and $33,000 annually. The system cutover and staff training were scheduled for November 13, 2026.",
-      "status_as_of": "2026-03-03",
+      "last_seen": "2026-12-15",
+      "status": "The migration to the town's new cloud-based phone system is complete across all municipal departments following vendor cutover and staff training. The Municipal Technology Committee reported that call routing and voicemail setups transitioned smoothly. Minor administrative troubleshooting and department-specific messaging adjustments remain ongoing.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Municipal Technology Committee",
           "stance": "support",
-          "detail": "Voted 4-0 on March 3, 2026, to support the $25,000 Annual Town Meeting capital request to replace the aging, unsupported phone system."
+          "detail": "Voted 4-0 in March to recommend the $25,000 capital request and reported in December that the system migration transitioned smoothly."
         }
       ],
       "next": "",
-      "significance": 2,
-      "status_fingerprint": "24873e278a0bf12e",
+      "significance": 3,
+      "status_fingerprint": "6a9d467b6f64fbc1",
       "status_model": "gemini-3.8-flash"
     },
     "national-grid-vegetation-plan": {
@@ -3636,25 +3677,30 @@
       "description": "Consultant RFP and environmental management plan to achieve Audubon International certification for the Southborough Golf Club.",
       "category": "Environment & conservation",
       "first_seen": "2026-05-18",
-      "last_seen": "2026-11-10",
-      "status": "The town is moving to finalize a contract with Conservation Works for an $18,400 environmental management plan to achieve Audubon International certification for the Southborough Golf Club. The Golf Committee voted in October to commit up to $4,500 from its revolving fund to cover the shortfall beyond the remaining 2018 Community Preservation Act funding, and on November 10 approved $950 for renewed annual dues. The committee plans to work with the vendor to trim costs as town procurement staff formalizes the agreement.",
-      "status_as_of": "2026-11-10",
+      "last_seen": "2026-12-15",
+      "status": "The town is preparing to contract with a consultant for the Southborough Golf Club's Audubon International certification plan after a required re-bid yielded a single proposal from the prior consultant. The Golf Committee is working to coordinate the environmental plan with upcoming course irrigation work, though questions remain regarding procurement oversight and liaison review before contracts are executed. The committee plans to meet with the consultant in January to clarify administrative roles and the project's scope.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Golf Committee",
           "stance": "support",
-          "detail": "Voted unanimously to authorize up to $4,500 from the golf revolving fund to bridge the consultant contract deficit and approved paying updated annual dues."
+          "detail": "Voted unanimously in late 2026 to pay membership dues and authorize up to $4,500 from its revolving fund to cover the consultant contract."
+        },
+        {
+          "body": "Community Preservation Committee",
+          "stance": "support",
+          "detail": "Oversees the $15,000 grant approved at the 2018 Town Meeting, though its liaison raised procedural concerns in December 2026 regarding contract review and procurement transparency."
         },
         {
           "body": "Public comment",
           "stance": "mixed",
-          "detail": "A resident criticized the eight-year span without completing the project and emphasized the need for clear project plans with measurable milestones."
+          "detail": "A resident expressed frustration that the project had stretched eight years without completion and called for clear milestones."
         }
       ],
       "next": "",
-      "status_fingerprint": "74d42e5025ee6a1d",
+      "status_fingerprint": "2d2793a2bc434f25",
       "status_model": "gemini-3.8-flash",
-      "significance": 2
+      "significance": 3
     },
     "southborough-golf-club-irrigation": {
       "id": "southborough-golf-club-irrigation",
@@ -3662,43 +3708,43 @@
       "description": "Planning, value engineering, and Community Preservation Act funding for replacing the irrigation system at Southborough Golf Club.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-06-01",
-      "last_seen": "2026-11-10",
-      "status": "Following Town Meeting approval of the $1.09 million irrigation overhaul, the project is moving through procurement and administrative setup. Before Community Preservation Act funds can be released, the project must satisfy several article conditions, including Conservation Commission signoffs and Audubon International certification. Town procurement is handling the contract for an Audubon consultant, while the Golf Committee chair is coordinating with the town administrator to establish project oversight responsibilities.",
-      "status_as_of": "2026-11-10",
+      "last_seen": "2026-12-15",
+      "status": "Following Town Meeting approval of $433,546 in additional Community Preservation Act funding, the $1.087 million Southborough Golf Club irrigation replacement project is in engineering redesign. Consultants are currently updating AutoCAD drawings to include pump station and bore locations, which must receive approval from the Conservation Commission and Sudbury Valley Trustees. Release of project funds also remains contingent on meeting warrant article conditions, including Audubon International certification criteria. Bid documents are targeted for distribution to contractors in April 2027.",
+      "status_as_of": "2026-12-15",
       "positions": [
-        {
-          "body": "Golf Committee",
-          "stance": "support",
-          "detail": "Advocated for the full funding article at Town Meeting and is now coordinating procurement and project administration with town staff."
-        },
         {
           "body": "Select Board",
           "stance": "support",
-          "detail": "Voted 5-0 on Sep 24 to recommend approval of the funding article at Special Town Meeting."
-        },
-        {
-          "body": "Community Preservation Committee",
-          "stance": "support",
-          "detail": "Voted 4-1 on Sep 14 to approve the warrant article with environmental and conservation compliance conditions."
+          "detail": "Voted 5-0 on Sep 24 to recommend approval of the Special Town Meeting funding article."
         },
         {
           "body": "Advisory Committee",
           "stance": "oppose",
-          "detail": "Voted 0-7 on Sep 16 against recommending approval, maintaining the golf course should fund improvements through player surcharges rather than CPA funds."
+          "detail": "Voted 0-7 on Sep 16 against the article, arguing golf course capital costs should be funded through player surcharges rather than CPA dollars."
+        },
+        {
+          "body": "Community Preservation Committee",
+          "stance": "support",
+          "detail": "Voted 4-1 on Sep 14 to approve the warrant article subject to Audubon International certification and conservation restriction compliance."
+        },
+        {
+          "body": "Golf Committee",
+          "stance": "support",
+          "detail": "Supported the funding request and is working with the Department of Public Works to prepare design revisions for bidding."
         },
         {
           "body": "Conservation Commission",
           "stance": "support",
-          "detail": "Reached consensus supporting the design, confirming the planned pump station and directional boring meet conservation restriction terms."
+          "detail": "Reached consensus in August endorsing the design plan for a low-profile pump station and directional boring beneath streams."
         },
         {
           "body": "Public comment",
-          "stance": "mixed",
-          "detail": "Town Meeting speakers split between viewing the course as a vital community recreational space and arguing capital costs should be paid by users rather than CPA funds."
+          "stance": "support",
+          "detail": "A resident speaking at Special Town Meeting supported the project, describing the golf course as a vital community recreational asset."
         }
       ],
-      "next": "",
-      "status_fingerprint": "e4c3859fa8d1eeb1",
+      "next": "Distribution of project bid documents targeted for April 2027.",
+      "status_fingerprint": "1c6350f8887b6827",
       "status_model": "gemini-3.8-flash",
       "significance": 4
     },
@@ -3926,18 +3972,28 @@
       "description": "Repair and restoration of the historic fence and railings at the Town Common funded by the Community Preservation Act.",
       "category": "Parks, trails & recreation",
       "first_seen": "2026-06-01",
-      "last_seen": "2026-06-24",
-      "status": "The project is under contract after the Select Board voted in June 2026 to award a $70,500 base restoration bid to Kneeland Construction, with construction required to finish by the end of the year. Procurement rules prevented awarding an add-alternate to replace a section of fence lost during state highway work. The town plans to either pursue funding or replacement from MassDOT or bid that missing section separately at a later date.",
-      "status_as_of": "2026-06-02",
+      "last_seen": "2026-12-14",
+      "status": "Restoration of the historic Town Common granite post and iron rail fence is mostly complete following the award of a base contract in June 2026. The primary remaining piece is a final 30-foot section near the Town House, which awaits repair by a MassDOT contractor following earlier sidewalk project damage. The project proceeded within Community Preservation Act funds after the town restructured the bid specifications to control costs.",
+      "status_as_of": "2026-12-14",
       "positions": [
         {
           "body": "Select Board",
           "stance": "support",
-          "detail": "Voted 4-1 on June 2, 2026, to award the base restoration bid to Kneeland Construction."
+          "detail": "Voted 4-1 on June 2, 2026, to award the $70,500 base restoration bid to Kneeland Construction."
+        },
+        {
+          "body": "Historical Commission",
+          "stance": "support",
+          "detail": "Tracks the CPA-funded project and reported in December 2026 that the restoration is largely finished aside from state-related repairs."
+        },
+        {
+          "body": "Community Preservation Committee",
+          "stance": "support",
+          "detail": "Allocated grant funding for the fence restoration and reviewed restructured bid alternatives in March 2026 to keep the project within budget."
         }
       ],
       "next": "",
-      "status_fingerprint": "c4f6ec9a70de4841",
+      "status_fingerprint": "755c057d2093a1ca",
       "status_model": "gemini-3.8-flash",
       "significance": 3
     },
@@ -3999,28 +4055,28 @@
       "description": "Design, public outreach, and execution of the townwide resident satisfaction survey conducted by the Municipal Technology Committee.",
       "category": "Governance & committees",
       "first_seen": "2026-09-21",
-      "last_seen": "2026-11-17",
-      "status": "The 2026 Resident Satisfaction Survey closed at the end of November after gathering roughly 200 responses. Results are currently being compiled and analyzed by a volunteer data scientist, including sectioned paper copies from the Senior Center transcribed via AI vision models. The final findings are expected to be presented to town leadership early next year.",
-      "status_as_of": "2026-11-17",
+      "last_seen": "2026-12-15",
+      "status": "The Municipal Technology Committee has completed data collection for the biennial 2026 Resident Satisfaction Survey, drawing 877 responses across October and November. Preliminary results reviewed in December showed high marks for overall quality of life and emergency services, balanced by declining satisfaction with tax value and town leadership, as well as strong support for affordable housing. The committee is finalizing its report ahead of a presentation to the Select Board.",
+      "status_as_of": "2026-12-15",
       "positions": [
         {
           "body": "Municipal Technology Committee",
           "stance": "support",
-          "detail": "Led survey design and townwide outreach, incorporating questions on delivery drones and affordable housing before closing the survey in late November."
+          "detail": "Administered the townwide survey, partnering with a volunteer analyst and the Senior Center, and is preparing a final findings report."
         },
         {
           "body": "Affordable Housing Trust",
           "stance": "support",
-          "detail": "Drafted and submitted questions assessing resident preferences on workforce housing, senior living needs, and development locations."
+          "detail": "Submitted tailored questions and wording adjustments to assess resident preferences on housing types and target demographics."
         },
         {
-          "body": "Public comment",
-          "stance": "neutral",
-          "detail": "Residents requested that future survey questions address data centers and the town's use of Flock safety cameras."
+          "body": "Select Board",
+          "stance": "support",
+          "detail": "Endorsed the committee's survey-driven prioritization framework in September and is scheduled to review the 2026 survey findings."
         }
       ],
-      "next": "Presentation of annual town survey results to the Select Board in January 2027.",
-      "status_fingerprint": "d2c4b1558b5fddac",
+      "next": "Joint presentation of the final survey results to the Select Board in January 2027",
+      "status_fingerprint": "25bba73a6057cacd",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -4098,23 +4154,23 @@
       "description": "Planning for Southborough's January 1, 2027 Tricentennial kickoff celebration featuring family activities, a drone show, and a bonfire.",
       "category": "Library, arts & community",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-12-15",
-      "status": "Preparations are underway for Southborough's Tricentennial kickoff on January 1, 2027, featuring family activities, a historical trail walk, Boy Scout barrel fires, and an evening drone light show. Organizers have coordinated site logistics, student artwork integration, and public safety details with town emergency services. All anniversary events across 2027 are being funded through private donations and corporate sponsorships via Friends of Southborough 300. The full day of kickoff activities is scheduled to take place on January 1, 2027.",
-      "status_as_of": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "status": "Preparations for Southborough's January 1, 2027 Tricentennial kickoff celebration are finalized, with public safety, traffic, and site logistics forwarded to town departments. The schedule features a guided historic trail walk, history talks at Woodward School, family activities, and an evening 300-drone light show. Festivities are funded through private donations and corporate sponsorships, with all events set to take place on New Year's Day.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Authorized contracts, police details, and activity logistics for the New Year's Day kickoff and drone show."
+          "detail": "Approved final event logistics and safety arrangements on Dec 16 for the kickoff activities and drone light show."
         },
         {
           "body": "Trails Committee",
           "stance": "support",
-          "detail": "Organizing a two-mile guided historical walk departing from the Senior Center on January 1, capped at approximately 30 participants."
+          "detail": "Coordinating a two-mile guided historical trail walk departing from the Senior Center to open the day's events."
         }
       ],
-      "next": "First Day 2027 kickoff celebration on January 1, 2027.",
-      "status_fingerprint": "e2e32210bd9eda15",
+      "next": "First Day 2027 celebration on January 1, 2027",
+      "status_fingerprint": "4e2c0f2d7333b305",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -4145,18 +4201,18 @@
       "description": "Planning for an expanded Heritage Day Parade in October 2027 featuring marching units, community floats, and a historic cannon.",
       "category": "Library, arts & community",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-18",
-      "status": "Planning for an expanded October 2027 Heritage Day Parade is currently underway with the Tricentennial Committee. Organizers are evaluating staging adjustments, a proposed 1:00 PM Sunday kickoff, and live blank cannon firings from high ground near Route 85. The committee's next steps involve reviewing route logistics, staging areas, and noise and safety protocols with local police and fire officials.",
-      "status_as_of": "2026-11-18",
+      "last_seen": "2026-12-16",
+      "status": "Planning is underway for Southborough's October 2027 Tricentennial Heritage Day Parade, with organizers securing marching and reenactment units. A participation contract has been confirmed with the Concord Minute Men, and agreements with artillery units and oxen teams are scheduled for completion in January 2027. Logistics under review include safety coordination with police and fire officials and public warnings regarding noise from planned blank cannon firings off Route 85.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Actively planning an expanded 2027 parade featuring historical artillery while coordinating site logistics and safety with town officials."
+          "detail": "Actively planning the expanded parade lineup and coordinating safety and contracts with reenactment groups."
         }
       ],
-      "next": "",
-      "status_fingerprint": "f8acc50d1245f602",
+      "next": "Finalization of participant contracts and agreements with artillery units and oxen teams in January 2027.",
+      "status_fingerprint": "7899517d9ab93881",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -4187,33 +4243,33 @@
       "description": "Permitting and installation of celebratory banners on utility poles across Southborough's historic villages.",
       "category": "Roads, water & infrastructure",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-18",
-      "status": "Following Town Meeting approval of a sign bylaw amendment permitting temporary celebratory banners through January 2028, the Tricentennial Committee is working through utility permitting and logistics. The committee capped its pole list at 50 to avoid utility inspection fees and is ordering two sample banners for a test installation behind the Town House. Next steps involve conducting an in-person pole inspection with Verizon and securing DPW or contractor bucket truck assistance to hang banners on busy roadways.",
-      "status_as_of": "2026-11-18",
+      "last_seen": "2026-12-16",
+      "status": "The tricentennial banner project is moving into installation after utility companies approved 48 of 50 proposed utility pole locations and standard banners and brackets arrived in December 2026. Town Meeting, the Planning Board, and the Select Board previously supported the initiative, which temporarily amends town sign bylaws through January 2028 for Southborough's 300th anniversary. The Tricentennial Committee is currently arranging labor and bucket truck equipment to mount the hardware while additional village and historical scene banner designs are finalized.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Promoting the 50-banner installation across town villages, ordering two test samples, and coordinating required utility pole walk-throughs."
-        },
-        {
-          "body": "Select Board",
-          "stance": "support",
-          "detail": "Reviewed the 50-banner plan in June 2026 and directed town administration to assist with utility coordination."
-        },
-        {
-          "body": "Planning Board",
-          "stance": "support",
-          "detail": "Supported Article 32 at Town Meeting to amend the sign code to allow temporary tricentennial banners."
+          "detail": "Is scheduling labor and equipment to install mounting hardware on 48 approved utility poles following delivery of the standard banners."
         },
         {
           "body": "Town Meeting",
           "stance": "support",
-          "detail": "Approved Article 32 by a two-thirds majority on April 11, 2026, authorizing temporary promotional banners through January 31, 2028."
+          "detail": "Passed Article 32 by a two-thirds majority on April 11, 2026, amending the sign bylaw to permit commemorative banners through January 2028."
+        },
+        {
+          "body": "Planning Board",
+          "stance": "support",
+          "detail": "Supported the temporary zoning amendment to permit promotional banners prior to the Town Meeting vote."
+        },
+        {
+          "body": "Select Board",
+          "stance": "support",
+          "detail": "Reviewed the banner proposal in June 2026 and directed town administration to assist in securing utility pole attachment permits."
         }
       ],
       "next": "",
-      "status_fingerprint": "cd76b70af90f3af7",
+      "status_fingerprint": "baf19cc3156fc7a9",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -4244,18 +4300,18 @@
       "description": "Selection, preservation, and public placement of a commemorative time capsule for Southborough's 300th anniversary.",
       "category": "Library, arts & community",
       "first_seen": "2026-08-10",
-      "last_seen": "2026-11-18",
-      "status": "The Tricentennial Committee is preparing plans for a 300th anniversary time capsule measuring approximately two feet cubed, slated for indoor storage at the Harvard Depository. A working group is drafting submission criteria that combine physical artifacts, archival-grade digital media, and an oral history project. Next steps include outreach to historic local businesses and community groups, alongside setting a formal acquisition schedule.",
-      "status_as_of": "2026-11-18",
+      "last_seen": "2026-12-16",
+      "status": "Plans for Southborough's tricentennial time capsule are moving forward following formal approval by the Tricentennial Committee. The committee voted on Dec 16 to build a 2-by-2-by-4-foot wooden capsule and store it in a secure, climate-controlled vault at the Harvard Depository in town. Boy Scout Troop 1 will assist in gathering letters, photographs, and artifact suggestions from local residents and businesses. Planned contents will also include an oral history component, a commemorative stone marking 1727 to 2027, and historical data on Blu-ray discs.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Tricentennial Committee",
           "stance": "support",
-          "detail": "Actively planning an indoor-stored commemorative capsule featuring physical artifacts, archival digital media, and oral history contributions."
+          "detail": "Voted 7-0 on Dec 16, 2026, to build the wooden capsule box and store it at the Harvard Depository."
         }
       ],
-      "next": "Time capsule working group first formal meeting by December 2, 2026",
-      "status_fingerprint": "36064e742ee23c25",
+      "next": "",
+      "status_fingerprint": "96647bbf060b42a4",
       "status_model": "gemini-3.8-flash",
       "significance": 2
     },
@@ -4430,29 +4486,29 @@
       "description": "Proposed local zoning bylaw amendments aligning Southborough bylaws with state Zoning Act changes regarding non-conforming structures and variances.",
       "category": "Zoning & development",
       "first_seen": "2026-09-14",
-      "last_seen": "2026-12-14",
-      "status": "Proposed zoning bylaw amendments aligning Southborough bylaws with state Chapter 40A changes are currently under review by the Planning Board for the 2027 Annual Town Meeting warrant. While the Zoning Board of Appeals initiated and drafted the changes, Planning Board members have raised concerns about losing local control over residential use variances and unintentionally broadening commercial expansion rights. The board is working with town counsel to clarify and simplify the draft text before concluding its review.",
-      "status_as_of": "2026-12-14",
+      "last_seen": "2026-12-16",
+      "status": "Draft zoning bylaw amendments aligning Southborough's regulations with updated state Chapter 40A statutes are currently under joint review ahead of the 2027 Annual Town Meeting. While the Zoning Board of Appeals is preparing warrant language that conforms to state rules, it is working to explicitly prohibit commercial use variances and preserve special permit oversight over lot alterations. The Planning Board has voiced concern about losing local control over residential use variances and potentially expanding commercial rights. The Planning Board will continue its public hearing on January 4, 2027, with the ZBA scheduled to vote on final warrant language later in January.",
+      "status_as_of": "2026-12-16",
       "positions": [
         {
           "body": "Zoning Board of Appeals",
           "stance": "support",
-          "detail": "Drafted and forwarded the amendments to align local rules with state statutory changes regarding nonconforming structures and variance standards."
+          "detail": "Crafted the compliance amendments and agreed on revisions to strictly prohibit commercial use variances while aligning with state law."
         },
         {
           "body": "Planning Board",
-          "stance": "undecided",
-          "detail": "Continued its hearing to consult town counsel on draft wording, citing concerns over state-mandated residential use variances and the scope of development rights."
+          "stance": "mixed",
+          "detail": "Reviewing the draft bylaws but raised concerns regarding reduced local control over residential use variances and potential commercial expansions."
         },
         {
           "body": "Public comment",
           "stance": "oppose",
-          "detail": "Residents cautioned against easing use variance rules and urged narrowing nonconforming structure provisions to prevent commercial properties from expanding by right."
+          "detail": "Speakers cautioned against easing use variance rules and urged narrowing nonconforming structure protections to prevent commercial expansion by right."
         }
       ],
-      "next": "Planning Board continued public hearing on January 4, 2027 at 6:50 PM.",
+      "next": "Planning Board public hearing continuation on January 4, 2027",
       "significance": 5,
-      "status_fingerprint": "406186aa918f682f",
+      "status_fingerprint": "8a3827aba9de8893",
       "status_model": "gemini-3.8-flash"
     }
   }

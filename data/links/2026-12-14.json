@@ -1,6 +1,6 @@
 {
   "week": "2026-12-14",
-  "fingerprint": "29138b51827bfc3a",
+  "fingerprint": "0a762fe3ebff6e68",
   "topics": {
     "1FcL2FTZbw8#0": {
       "issue": null,
@@ -38,6 +38,22 @@
       "issue": "fy28-operating-budget",
       "category": "Budget & taxes"
     },
+    "JtM1xPOd-T0#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "JtM1xPOd-T0#1": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "JtM1xPOd-T0#2": {
+      "issue": "municipal-phone-system-upgrade",
+      "category": "Staffing & operations"
+    },
+    "JtM1xPOd-T0#3": {
+      "issue": "town-satisfaction-survey",
+      "category": "Governance & committees"
+    },
     "RIKw7I9HwOc#0": {
       "issue": null,
       "category": "Governance & committees"
@@ -51,7 +67,7 @@
       "category": "Library, arts & community"
     },
     "RIKw7I9HwOc#3": {
-      "issue": "rural-cemetery-water-tower",
+      "issue": "town-common-fence-restoration",
       "category": "Parks, trails & recreation"
     },
     "RIKw7I9HwOc#4": {
@@ -67,12 +83,92 @@
       "category": "Library, arts & community"
     },
     "RIKw7I9HwOc#7": {
-      "issue": null,
+      "issue": "community-preservation-appropriations",
       "category": "Town Meeting & elections"
     },
     "RIKw7I9HwOc#8": {
       "issue": null,
       "category": "Governance & committees"
+    },
+    "_7GSDHgJZfU#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "_7GSDHgJZfU#1": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#2": {
+      "issue": "tricentennial-first-day",
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#3": {
+      "issue": "tricentennial-heritage-day-parade",
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#4": {
+      "issue": "tricentennial-time-capsule",
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#5": {
+      "issue": "glow-sobo-holiday-lighting",
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#6": {
+      "issue": "tricentennial-street-banners",
+      "category": "Roads, water & infrastructure"
+    },
+    "_7GSDHgJZfU#7": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#8": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#9": {
+      "issue": null,
+      "category": "Library, arts & community"
+    },
+    "_7GSDHgJZfU#10": {
+      "issue": null,
+      "category": "Budget & taxes"
+    },
+    "_7GSDHgJZfU#11": {
+      "issue": null,
+      "category": "Budget & taxes"
+    },
+    "bHr_mjV2-Wk#0": {
+      "issue": null,
+      "category": "Governance & committees"
+    },
+    "bHr_mjV2-Wk#1": {
+      "issue": null,
+      "category": "Parks, trails & recreation"
+    },
+    "bHr_mjV2-Wk#2": {
+      "issue": "southborough-golf-club-audubon-plan",
+      "category": "Environment & conservation"
+    },
+    "bHr_mjV2-Wk#3": {
+      "issue": null,
+      "category": "Parks, trails & recreation"
+    },
+    "bHr_mjV2-Wk#4": {
+      "issue": "southborough-golf-club-irrigation",
+      "category": "Parks, trails & recreation"
+    },
+    "bHr_mjV2-Wk#5": {
+      "issue": "latisquama-road-errant-golf-balls",
+      "category": "Parks, trails & recreation"
+    },
+    "bHr_mjV2-Wk#6": {
+      "issue": null,
+      "category": "Budget & taxes"
+    },
+    "bHr_mjV2-Wk#7": {
+      "issue": null,
+      "category": "Parks, trails & recreation"
     },
     "c-n3rBM75do#0": {
       "issue": "21-coslin-drive-costco",
@@ -96,11 +192,31 @@
     },
     "c-n3rBM75do#5": {
       "issue": "250-turnpike-road",
-      "category": "Zoning & development"
+      "category": "Housing"
     },
     "c-n3rBM75do#6": {
       "issue": null,
-      "category": "Staffing & operations"
+      "category": "Governance & committees"
+    },
+    "zZDS3phm9t8#0": {
+      "issue": "25-walnut-drive-variance",
+      "category": "Zoning & development"
+    },
+    "zZDS3phm9t8#1": {
+      "issue": "zoning-act-conformance-amendments",
+      "category": "Zoning & development"
+    },
+    "zZDS3phm9t8#2": {
+      "issue": "250-turnpike-road",
+      "category": "Housing"
+    },
+    "zZDS3phm9t8#3": {
+      "issue": "fy28-operating-budget",
+      "category": "Budget & taxes"
+    },
+    "zZDS3phm9t8#4": {
+      "issue": null,
+      "category": "Governance & committees"
     }
   },
   "votes": {
@@ -134,6 +250,15 @@
     "RIKw7I9HwOc#v3": {
       "issue": null
     },
+    "_7GSDHgJZfU#v0": {
+      "issue": "tricentennial-time-capsule"
+    },
+    "bHr_mjV2-Wk#v0": {
+      "issue": null
+    },
+    "bHr_mjV2-Wk#v1": {
+      "issue": null
+    },
     "c-n3rBM75do#v0": {
       "issue": "21-coslin-drive-costco"
     },
@@ -154,6 +279,12 @@
     },
     "c-n3rBM75do#v6": {
       "issue": "250-turnpike-road"
+    },
+    "zZDS3phm9t8#v0": {
+      "issue": "25-walnut-drive-variance"
+    },
+    "zZDS3phm9t8#v1": {
+      "issue": "25-walnut-drive-variance"
     }
   },
   "upcoming": {
@@ -173,6 +304,22 @@
       "date": "2027-05-11",
       "issue": null
     },
+    "JtM1xPOd-T0#u0": {
+      "date": "2027-01-07",
+      "issue": "town-website-redesign"
+    },
+    "JtM1xPOd-T0#u1": {
+      "date": "2027-01-12",
+      "issue": null
+    },
+    "JtM1xPOd-T0#u2": {
+      "date": null,
+      "issue": "town-satisfaction-survey"
+    },
+    "JtM1xPOd-T0#u3": {
+      "date": "2027-02-09",
+      "issue": null
+    },
     "RIKw7I9HwOc#u0": {
       "date": "2027-01-01",
       "issue": "tricentennial-first-day"
@@ -180,6 +327,30 @@
     "RIKw7I9HwOc#u1": {
       "date": "2027-01-27",
       "issue": null
+    },
+    "_7GSDHgJZfU#u0": {
+      "date": "2027-01-01",
+      "issue": "tricentennial-first-day"
+    },
+    "_7GSDHgJZfU#u1": {
+      "date": "2027-01-13",
+      "issue": null
+    },
+    "_7GSDHgJZfU#u2": {
+      "date": "2027-01-30",
+      "issue": null
+    },
+    "_7GSDHgJZfU#u3": {
+      "date": "2027-02-07",
+      "issue": null
+    },
+    "bHr_mjV2-Wk#u0": {
+      "date": "2027-01-12",
+      "issue": null
+    },
+    "bHr_mjV2-Wk#u1": {
+      "date": "2027-04-01",
+      "issue": "southborough-golf-club-irrigation"
     },
     "c-n3rBM75do#u0": {
       "date": "2027-01-04",
@@ -212,8 +383,20 @@
     "c-n3rBM75do#u7": {
       "date": "2027-03-20",
       "issue": null
+    },
+    "zZDS3phm9t8#u0": {
+      "date": "2027-01-04",
+      "issue": "zoning-act-conformance-amendments"
+    },
+    "zZDS3phm9t8#u1": {
+      "date": "2027-01-05",
+      "issue": "fy28-operating-budget"
+    },
+    "zZDS3phm9t8#u2": {
+      "date": "2027-01-20",
+      "issue": null
     }
   },
   "model": "gemini-3.8-flash",
-  "generated_at": "2026-12-16T20:32:00Z"
+  "generated_at": "2026-12-17T17:30:53Z"
 }

@@ -1,0 +1,158 @@
+{
+  "video": {
+    "id": "zZDS3phm9t8",
+    "title": "Zoning Board of Appeals Meeting 12/16/26",
+    "published_at": "2026-12-17T13:45:56Z",
+    "duration_s": 5114
+  },
+  "summary": {
+    "is_public_meeting": true,
+    "body": "Zoning Board of Appeals",
+    "meeting_date": "2026-12-16",
+    "headline": "The Southborough Zoning Board of Appeals approved a side-setback variance for a residential shed and refined proposed Town Meeting zoning amendments.",
+    "summary": "The Zoning Board of Appeals held a public hearing and approved a side-setback variance allowing a 12-by-8-foot shed at 25 Walnut Drive. The board conducted an extensive review of proposed zoning bylaw amendments intended for Town Meeting warrant articles, incorporating recommendations from Town Counsel and the Planning Board regarding nonconforming lots and residential use variances. Members also received updates on potential modifications to the 250 Turnpike Road 40B development and discussed proposed FY28 departmental budget reductions.",
+    "topics": [
+      {
+        "title": "Variance hearing for 25 Walnut Drive shed",
+        "category": "Development & zoning",
+        "importance": "medium",
+        "summary": "Property owner Andrew Ghobrial requested a variance from side-setback requirements under Section 174-8.2(D)(3)(c) and Section 174-25 to construct a 12-by-8-foot storage shed five feet from the property line instead of the required 10 feet. The applicant explained that the 1951 lot lacks a garage and has constrained layout due to topography and wetlands. Neighbors submitted written and oral testimony in favor, and the board unanimously approved the request based on the hardship presented by lot dimensions.",
+        "key_details": [
+          "Location: 25 Walnut Drive (Map 31, Lot 1) in Residence A district.",
+          "Proposed structure: 12-by-8-foot prefabricated shed set on cinder blocks.",
+          "Relief granted: 5-foot side setback where 10 feet is required.",
+          "Lot frontage is 80 feet, which is legally nonconforming under current zoning standards.",
+          "Neighboring abutters submitted letters and spoke in favor of the application."
+        ],
+        "outcome": "Approved unanimously (5-0).",
+        "why_it_matters": null,
+        "start_seconds": 28,
+        "end_seconds": null
+      },
+      {
+        "title": "Zoning bylaw legislative updates for Town Meeting warrant",
+        "category": "Development & zoning",
+        "importance": "high",
+        "summary": "The board reviewed proposed draft amendments to the town zoning bylaws to align local regulations with state Chapter 40A statutes. Members discussed feedback from Planning Board members and Town Counsel regarding nonconforming lots, permit expiration timelines, and restrictions on use variances. The board agreed to maintain language specifying that use variances are permitted exclusively for residential uses and are prohibited for commercial uses.",
+        "key_details": [
+          "Retained 'lots' in Section 174-9.E to maintain special permit jurisdiction over lot dimensional alterations.",
+          "Affirmed Section 174-17 adjustments aligning nonconforming lot protections with state statutes.",
+          "Maintained board authority to impose conditions on variances despite state statutory omissions.",
+          "Agreed on wording to explicitly limit use variances strictly to residential uses.",
+          "Staff will provide a revised draft for the Planning Board hearing on January 4 before the ZBA votes on final warrant language."
+        ],
+        "outcome": "Draft revisions directed to Town Counsel and staff; final board vote planned for January.",
+        "why_it_matters": "These proposed amendments alter zoning enforcement and variance authorities town-wide and will go before voters at Annual Town Meeting.",
+        "start_seconds": 1450,
+        "end_seconds": null
+      },
+      {
+        "title": "Comprehensive permit update for 250 Turnpike Road / 0 Parkerville Road",
+        "category": "Development & zoning",
+        "importance": "medium",
+        "summary": "Staff provided an informational update regarding the 250 Turnpike Road and 0 Parkerville Road comprehensive permit site. The applicant obtained an Approval Not Required endorsement from the Planning Board to separate the self-storage facility parcel from a planned contractor yard parcel. The applicant is seeking Conservation Commission approval to place a new septic system within a vernal pool mitigation area; if approved, the developer must return to the Zoning Board of Appeals for a formal Chapter 40B project modification.",
+        "key_details": [
+          "Planning Board endorsed an ANR plan dividing the self-storage and contractor yard parcels.",
+          "Proposed septic system for self-storage is located within a vernal pool mitigation area designated under the 40B permit.",
+          "Matter is currently under review by the Conservation Commission.",
+          "Any approved alteration affecting the 40B conditions will require a formal modification hearing before the ZBA."
+        ],
+        "outcome": "Informational update only; no board action taken.",
+        "why_it_matters": null,
+        "start_seconds": 4170,
+        "end_seconds": null
+      },
+      {
+        "title": "FY28 departmental budget preview",
+        "category": "Budget & taxes",
+        "importance": "medium",
+        "summary": "Staff reported on municipal budget guidance from the Select Board requiring departments to prepare two scenarios for FY28 operating budgets due to town financial pressures. The Zoning Board of Appeals non-salary budget totals roughly $1,300, covering legal advertising, office supplies, and board training. The level-funded Budget A scenario cuts non-salary lines by roughly 40% and completely eliminates the $500 member and staff training budget.",
+        "key_details": [
+          "ZBA non-personnel operating budget is approximately $1,300 annually.",
+          "Mandated Budget A scenario reduces non-salary spending to FY26 levels, cutting roughly 40%.",
+          "The proposed reduction zeros out all funding for board member and staff education and training.",
+          "A stricter Budget B scenario would hold net department spending flat, though supervisory staff agreed not to cut administrative hours.",
+          "Town-wide budget reviews continue before the Select Board in January."
+        ],
+        "outcome": "Informational review; no formal vote required.",
+        "why_it_matters": null,
+        "start_seconds": 4310,
+        "end_seconds": null
+      },
+      {
+        "title": "Routine business",
+        "category": "Town administration",
+        "importance": "low",
+        "summary": "The board reviewed and approved the meeting minutes from November, noted member Doug Mills's resignation which leaves two alternate vacancies, and set the next meeting date.",
+        "key_details": [
+          "Approved meeting minutes from the November meeting by a 4-0-1 vote.",
+          "Announced the resignation of board member Doug Mills, creating a second alternate seat vacancy on the ZBA.",
+          "Confirmed the next regular meeting for January 20, 2027, via Zoom."
+        ],
+        "outcome": "Minutes approved; meeting adjourned.",
+        "why_it_matters": null,
+        "start_seconds": 4845,
+        "end_seconds": null
+      }
+    ],
+    "votes": [
+      {
+        "motion": "Close the public hearing for the variance application at 25 Walnut Drive.",
+        "result": "passed",
+        "tally": "5-0",
+        "start_seconds": 1108
+      },
+      {
+        "motion": "Approve the variance application for 25 Walnut Drive as drafted.",
+        "result": "passed",
+        "tally": "5-0",
+        "start_seconds": 1207
+      }
+    ],
+    "public_comment": [
+      {
+        "summary": "A resident of 20 Walnut Drive spoke in full support of the variance request at 25 Walnut Drive, stating immediate neighbors have no objections to the proposed shed.",
+        "start_seconds": 1053
+      }
+    ],
+    "upcoming": [
+      {
+        "what": "Planning Board public hearing on proposed zoning bylaw amendments",
+        "when": "January 4"
+      },
+      {
+        "what": "Select Board discussion on municipal FY28 budgets",
+        "when": "January 5"
+      },
+      {
+        "what": "Zoning Board of Appeals regular meeting",
+        "when": "January 20"
+      }
+    ],
+    "caveats": null
+  },
+  "model": "gemini-3.8-flash",
+  "processing": "static",
+  "fallback_reason": null,
+  "prompt_version": "2026-10-16",
+  "processed_at": "2026-12-17T17:21:49Z",
+  "usage": {
+    "total_tokens": 200034,
+    "total_input_tokens": 196346,
+    "input_tokens_by_modality": [
+      {
+        "modality": "text",
+        "tokens": 987
+      },
+      {
+        "modality": "video",
+        "tokens": 195359
+      }
+    ],
+    "total_cached_tokens": 0,
+    "total_output_tokens": 1902,
+    "total_tool_use_tokens": 0,
+    "total_thought_tokens": 1786,
+    "initial_input_tokens": 196346
+  }
+}
