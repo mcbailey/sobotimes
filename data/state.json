@@ -4738,10 +4738,10 @@
       "published_at": "2026-12-14T15:21:48Z",
       "duration_s": 9106,
       "live": "none",
-      "status": "queued",
+      "status": "failed",
       "reason": "no include patterns configured",
       "channel": "UCWOnY_sfze_J5tIE6lkVy7w",
-      "attempts": 1,
+      "attempts": 2,
       "discovered_at": "2026-12-15T08:57:20Z",
       "week": "2026-12-14",
       "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
@@ -4912,21 +4912,30 @@
       "status": "queued",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
-      "attempts": 0,
+      "attempts": 1,
       "discovered_at": "2026-12-18T16:56:56Z",
       "meeting_date": "2026-12-17",
-      "week": "2026-12-14"
+      "week": "2026-12-14",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+    },
+    "h4YoEg_7NGs": {
+      "id": "h4YoEg_7NGs",
+      "title": "Southborough K-8 School Committee and Elementary School Building Committee December 17, 2026",
+      "description": "",
+      "published_at": "2026-12-19T02:17:43Z",
+      "duration_s": 4235,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs4MKkThBjpiU4LnmlP37Bg",
+      "attempts": 1,
+      "discovered_at": "2026-12-19T16:03:37Z",
+      "meeting_date": "2026-12-17",
+      "week": "2026-12-14",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
     }
   },
   "usage": {
-    "2026-10-18": {
-      "video_minutes": 413,
-      "calls": 8,
-      "input_tokens": 1012283,
-      "output_tokens": 15748,
-      "thought_tokens": 12498,
-      "tool_use_tokens": 0
-    },
     "2026-10-19": {
       "video_minutes": 1876,
       "calls": 129,
@@ -5398,13 +5407,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-19": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-18T16:56:55Z",
+    "at": "2026-12-19T16:03:36Z",
     "discovered": 30,
     "summarized": 0,
     "refreshed": 0,
-    "errors": 7
+    "errors": 9
   }
 }
