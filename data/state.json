@@ -4909,10 +4909,10 @@
       "published_at": "2026-12-18T15:29:16Z",
       "duration_s": 7592,
       "live": "none",
-      "status": "queued",
+      "status": "failed",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
-      "attempts": 1,
+      "attempts": 2,
       "discovered_at": "2026-12-18T16:56:56Z",
       "meeting_date": "2026-12-17",
       "week": "2026-12-14",
@@ -4925,10 +4925,10 @@
       "published_at": "2026-12-19T02:17:43Z",
       "duration_s": 4235,
       "live": "none",
-      "status": "queued",
+      "status": "failed",
       "reason": "no include patterns configured",
       "channel": "UCs4MKkThBjpiU4LnmlP37Bg",
-      "attempts": 1,
+      "attempts": 2,
       "discovered_at": "2026-12-19T16:03:37Z",
       "meeting_date": "2026-12-17",
       "week": "2026-12-14",
@@ -4936,14 +4936,6 @@
     }
   },
   "usage": {
-    "2026-10-19": {
-      "video_minutes": 1876,
-      "calls": 129,
-      "input_tokens": 5455708,
-      "output_tokens": 160441,
-      "thought_tokens": 463179,
-      "tool_use_tokens": 0
-    },
     "2026-10-20": {
       "video_minutes": 0,
       "calls": 4,
@@ -5415,13 +5407,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-20": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-19T16:03:36Z",
+    "at": "2026-12-20T16:19:59Z",
     "discovered": 30,
     "summarized": 0,
     "refreshed": 0,
-    "errors": 9
+    "errors": 8
   }
 }
