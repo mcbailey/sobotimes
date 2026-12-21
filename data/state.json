@@ -4936,14 +4936,6 @@
     }
   },
   "usage": {
-    "2026-10-20": {
-      "video_minutes": 0,
-      "calls": 4,
-      "input_tokens": 6696,
-      "output_tokens": 833,
-      "thought_tokens": 4837,
-      "tool_use_tokens": 0
-    },
     "2026-10-21": {
       "video_minutes": 234,
       "calls": 17,
@@ -5415,13 +5407,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-21": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-20T16:19:59Z",
+    "at": "2026-12-21T20:27:44Z",
     "discovered": 30,
     "summarized": 0,
     "refreshed": 0,
-    "errors": 8
+    "errors": 6
   }
 }
