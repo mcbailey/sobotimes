@@ -4933,17 +4933,24 @@
       "meeting_date": "2026-12-17",
       "week": "2026-12-14",
       "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+    },
+    "ZxurCCng13o": {
+      "id": "ZxurCCng13o",
+      "title": "Select Board Meeting 12/22/26",
+      "description": "",
+      "published_at": "2026-12-22T15:41:44Z",
+      "duration_s": 397,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 0,
+      "discovered_at": "2026-12-22T18:18:03Z",
+      "meeting_date": "2026-12-22",
+      "week": "2026-12-21"
     }
   },
   "usage": {
-    "2026-10-21": {
-      "video_minutes": 234,
-      "calls": 17,
-      "input_tokens": 658488,
-      "output_tokens": 15646,
-      "thought_tokens": 43694,
-      "tool_use_tokens": 0
-    },
     "2026-10-22": {
       "video_minutes": 56,
       "calls": 11,
@@ -5415,10 +5422,18 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-22": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-21T20:27:44Z",
+    "at": "2026-12-22T18:18:03Z",
     "discovered": 30,
     "summarized": 0,
     "refreshed": 0,
