@@ -4944,21 +4944,62 @@
       "status": "queued",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
-      "attempts": 0,
+      "attempts": 1,
       "discovered_at": "2026-12-22T18:18:03Z",
       "meeting_date": "2026-12-22",
-      "week": "2026-12-21"
+      "week": "2026-12-21",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+    },
+    "P6lY1T7uexg": {
+      "id": "P6lY1T7uexg",
+      "title": "Board of Health 12/22/26",
+      "description": "",
+      "published_at": "2026-12-22T21:10:16Z",
+      "duration_s": 1237,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 1,
+      "discovered_at": "2026-12-23T18:14:50Z",
+      "meeting_date": "2026-12-22",
+      "week": "2026-12-21",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+    },
+    "t0mESiMTK2s": {
+      "id": "t0mESiMTK2s",
+      "title": "Select Board Meeting 12/22/26",
+      "description": "",
+      "published_at": "2026-12-22T21:04:02Z",
+      "duration_s": 195,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 1,
+      "discovered_at": "2026-12-23T18:14:50Z",
+      "meeting_date": "2026-12-22",
+      "week": "2026-12-21",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+    },
+    "ZY495jkMhLo": {
+      "id": "ZY495jkMhLo",
+      "title": "Trails Committee 12/21/26",
+      "description": "",
+      "published_at": "2026-12-22T20:50:57Z",
+      "duration_s": 4857,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 1,
+      "discovered_at": "2026-12-23T18:14:50Z",
+      "meeting_date": "2026-12-21",
+      "week": "2026-12-21",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
     }
   },
   "usage": {
-    "2026-10-22": {
-      "video_minutes": 56,
-      "calls": 11,
-      "input_tokens": 239402,
-      "output_tokens": 11514,
-      "thought_tokens": 34594,
-      "tool_use_tokens": 0
-    },
     "2026-10-23": {
       "video_minutes": 46,
       "calls": 6,
@@ -5430,13 +5471,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-23": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-22T18:18:03Z",
-    "discovered": 30,
+    "at": "2026-12-23T18:14:49Z",
+    "discovered": 32,
     "summarized": 0,
     "refreshed": 0,
-    "errors": 6
+    "errors": 10
   }
 }
