@@ -4997,17 +4997,25 @@
       "meeting_date": "2026-12-21",
       "week": "2026-12-21",
       "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
+    },
+    "q8R_LAkJNcA": {
+      "id": "q8R_LAkJNcA",
+      "title": "Affordable Housing Trust (AHT) 12/23/26",
+      "description": "",
+      "published_at": "2026-12-30T20:22:31Z",
+      "duration_s": 1489,
+      "live": "none",
+      "status": "queued",
+      "reason": "no include patterns configured",
+      "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
+      "attempts": 1,
+      "discovered_at": "2026-12-31T19:03:14Z",
+      "meeting_date": "2026-12-23",
+      "week": "2026-12-21",
+      "last_error": "static processing: 402: Your prepayment credits are depleted. Please go to AI Studio at https://aistudio.google.com/projects to manage your project and billing. Adding funds can also move you to a higher tier with higher rate limits. See your progress at https://aistudio.google.com/billing. For billing questions, contact Cloud Billing support. Learn more at https://aistudio.google.com/docs/billing#prepay. "
     }
   },
   "usage": {
-    "2026-10-30": {
-      "video_minutes": 190,
-      "calls": 19,
-      "input_tokens": 598055,
-      "output_tokens": 19026,
-      "thought_tokens": 49834,
-      "tool_use_tokens": 0
-    },
     "2026-10-31": {
       "video_minutes": 28,
       "calls": 7,
@@ -5479,13 +5487,21 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2026-12-31": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-30T18:43:51Z",
-    "discovered": 29,
+    "at": "2026-12-31T19:03:13Z",
+    "discovered": 23,
     "summarized": 0,
     "refreshed": 0,
-    "errors": 6
+    "errors": 7
   }
 }
