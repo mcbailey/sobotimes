@@ -5005,10 +5005,10 @@
       "published_at": "2026-12-30T20:22:31Z",
       "duration_s": 1489,
       "live": "none",
-      "status": "queued",
+      "status": "failed",
       "reason": "no include patterns configured",
       "channel": "UCs0DhUSnY9VXN3gfsNEhvuw",
-      "attempts": 1,
+      "attempts": 2,
       "discovered_at": "2026-12-31T19:03:14Z",
       "meeting_date": "2026-12-23",
       "week": "2026-12-21",
@@ -5016,14 +5016,6 @@
     }
   },
   "usage": {
-    "2026-10-31": {
-      "video_minutes": 28,
-      "calls": 7,
-      "input_tokens": 156214,
-      "output_tokens": 8370,
-      "thought_tokens": 8605,
-      "tool_use_tokens": 0
-    },
     "2026-11-01": {
       "video_minutes": 0,
       "calls": 0,
@@ -5495,11 +5487,19 @@
       "output_tokens": 0,
       "thought_tokens": 0,
       "tool_use_tokens": 0
+    },
+    "2027-01-01": {
+      "video_minutes": 0,
+      "calls": 0,
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thought_tokens": 0,
+      "tool_use_tokens": 0
     }
   },
   "last_run": {
-    "at": "2026-12-31T19:03:13Z",
-    "discovered": 23,
+    "at": "2027-01-01T19:04:00Z",
+    "discovered": 21,
     "summarized": 0,
     "refreshed": 0,
     "errors": 7
